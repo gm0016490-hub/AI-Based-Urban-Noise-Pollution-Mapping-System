@@ -1,0 +1,1001 @@
+record_id,location_name,zone_type,latitude,longitude,timestamp,decibel_db,mfcc_1,mfcc_2,mfcc_3,mfcc_4,mfcc_5,noise_source,risk_level
+1,Ranichak Flyover Construction,Industrial,22.04037,88.09617,2026-11-18 20:31:00,87.9,-90.81,103.69,-22.08,28.19,-12.74,Heavy_Machinery,Critical
+2,Chiranjibpur Market Area,Commercial,22.03474,88.07741,2026-11-19 16:36:00,85.4,-125.33,86.43,-22.58,22.39,-14.41,Traffic_Horn,Critical
+3,BC Roy Hospital Road,Silence_Zone,22.05831,88.07445,2026-11-16 07:28:00,44.7,-248.99,37.1,-5.11,8.7,-0.05,Ambient_Calm,Safe
+4,Ranichak Flyover Construction,Industrial,22.0429,88.09596,2026-11-20 23:06:00,88.8,-87.43,104.54,-34.7,32.41,-16.74,Construction_Drilling,Critical
+5,Haldia Dock Complex Gate,Industrial,22.02883,88.06252,2026-11-20 13:09:00,80.9,-108.22,80.13,-22.52,23.12,-9.61,Traffic_Horn,High
+6,Chiranjibpur Market Area,Commercial,22.03334,88.07988,2026-11-18 21:56:00,78.3,-95.44,95.19,-17.89,21.98,-11.66,Traffic_Horn,High
+7,Ranichak Flyover Construction,Industrial,22.04095,88.09715,2026-11-17 09:44:00,63.3,-171.32,78.91,-9.16,17.75,-5.39,Crowd_Speech,Moderate
+8,Durgachak Crossing,Commercial,22.0658,88.11968,2026-11-21 13:02:00,46.9,-249.67,32.03,-5.09,10.05,-0.94,Ambient_Calm,Safe
+9,City Centre Mall Junction,Commercial,22.05447,88.07974,2026-11-20 00:52:00,83.3,-92.47,90.76,-17.99,22.67,-11.67,Traffic_Horn,High
+10,Chiranjibpur Market Area,Commercial,22.03481,88.07957,2026-11-19 00:50:00,59.9,-163.96,69.81,-12.02,13.28,-9.03,Crowd_Speech,Moderate
+11,Haldia Institute of Technology Campus,Silence_Zone,22.04642,88.07262,2026-11-17 20:28:00,48.2,-268.08,37.86,-5.7,4.97,-0.64,Ambient_Calm,Safe
+12,Haldia Township Market,Commercial,22.06143,88.08207,2026-11-20 11:54:00,70.9,-90.81,70.36,-12.54,17.88,-9.3,Crowd_Speech,High
+13,Haldia Institute of Technology Campus,Silence_Zone,22.05155,88.07038,2026-11-15 09:22:00,55.1,-264.91,43.32,-4.55,13.25,-2.29,Ambient_Calm,Moderate
+14,Haldia Township Market,Commercial,22.06274,88.0815,2026-11-16 23:51:00,50.7,-241.02,41.06,-5.27,11.82,-3.12,Ambient_Calm,Safe
+15,City Centre Mall Junction,Commercial,22.05458,88.08013,2026-11-19 21:34:00,89.9,-83.74,101.72,-28.67,38.82,-16.32,Construction_Drilling,Critical
+16,Haldia Petrochemicals Sector,Industrial,22.04423,88.10838,2026-11-19 00:23:00,89.5,-72.32,100.49,-32.03,38.2,-16.39,Construction_Drilling,Critical
+17,City Centre Mall Junction,Commercial,22.05518,88.07972,2026-11-16 09:28:00,72.0,-126.36,73.49,-17.39,21.67,-4.81,Crowd_Speech,High
+18,Haldia Petrochemicals Sector,Industrial,22.0448,88.10816,2026-11-21 23:59:00,82.4,-76.71,90.23,-23.64,25.66,-14.58,Heavy_Machinery,High
+19,Haldia Institute of Technology Campus,Silence_Zone,22.05038,88.07272,2026-11-19 08:15:00,49.6,-231.74,39.28,1.21,11.76,-2.76,Ambient_Calm,Safe
+20,BC Roy Hospital Road,Silence_Zone,22.06032,88.0751,2026-11-20 13:59:00,48.6,-243.58,44.08,-4.65,8.08,-3.41,Ambient_Calm,Safe
+21,Ranichak Flyover Construction,Industrial,22.04103,88.09278,2026-11-16 12:16:00,81.3,-71.32,90.3,-26.57,31.97,-14.13,Heavy_Machinery,High
+22,Haldia Petrochemicals Sector,Industrial,22.04536,88.11027,2026-11-19 03:16:00,73.5,-94.13,90.97,-23.51,27.94,-13.68,Heavy_Machinery,High
+23,BC Roy Hospital Road,Silence_Zone,22.05637,88.07225,2026-11-19 08:39:00,49.3,-263.55,29.37,-3.75,9.16,-1.82,Ambient_Calm,Safe
+24,City Centre Mall Junction,Commercial,22.05181,88.07984,2026-11-17 10:04:00,70.2,-133.59,68.67,-12.1,23.82,-8.53,Crowd_Speech,High
+25,Kshudiram Nagar Colony,Residential,22.05746,88.08918,2026-11-18 13:12:00,56.2,-261.94,36.24,-5.71,9.86,-2.69,Ambient_Calm,Moderate
+26,Chiranjibpur Market Area,Commercial,22.0338,88.0783,2026-11-15 14:32:00,80.0,-106.86,90.63,-14.21,22.14,-8.31,Traffic_Horn,High
+27,Ranichak Flyover Construction,Industrial,22.04133,88.09451,2026-11-17 16:26:00,93.3,-65.48,98.87,-30.14,27.25,-18.33,Construction_Drilling,Critical
+28,Haldia Township Market,Commercial,22.06587,88.08255,2026-11-19 08:01:00,79.4,-102.17,97.65,-24.52,27.99,-11.18,Traffic_Horn,High
+29,Durgachak Crossing,Commercial,22.06866,88.12082,2026-11-21 04:07:00,75.8,-109.39,89.68,-18.65,29.26,-13.06,Traffic_Horn,High
+30,Haldia Township Market,Commercial,22.06342,88.084,2026-11-18 23:47:00,63.8,-158.7,70.23,-15.08,15.94,-5.67,Crowd_Speech,Moderate
+31,City Centre Mall Junction,Commercial,22.05324,88.08119,2026-11-15 12:52:00,51.4,-256.26,26.59,-1.58,14.88,-0.21,Ambient_Calm,Safe
+32,BC Roy Hospital Road,Silence_Zone,22.05542,88.07267,2026-11-16 17:43:00,58.5,-262.03,38.35,-3.95,10.23,-0.97,Ambient_Calm,Moderate
+33,Haldia Petrochemicals Sector,Industrial,22.04782,88.10773,2026-11-15 12:35:00,89.9,-63.18,104.02,-29.36,32.38,-21.37,Construction_Drilling,Critical
+34,Durgachak Crossing,Commercial,22.0675,88.11729,2026-11-19 03:08:00,78.5,-95.2,88.93,-23.01,24.73,-12.22,Traffic_Horn,High
+35,Durgachak Crossing,Commercial,22.06769,88.12101,2026-11-20 19:30:00,73.2,-157.4,65.01,-12.72,18.86,-8.11,Crowd_Speech,High
+36,Manjushree More Bus Stand,Commercial,22.06053,88.08115,2026-11-21 18:49:00,61.1,-175.96,65.89,-14.18,19.09,-4.54,Crowd_Speech,Moderate
+37,Sutahata Road Residential,Residential,22.07731,88.12224,2026-11-18 05:08:00,40.6,-255.77,49.26,-2.88,11.43,-1.81,Ambient_Calm,Safe
+38,Chiranjibpur Market Area,Commercial,22.03664,88.0782,2026-11-18 17:49:00,74.9,-95.61,87.99,-19.7,23.08,-10.87,Traffic_Horn,High
+39,Haldia Petrochemicals Sector,Industrial,22.04575,88.10675,2026-11-17 17:44:00,92.9,-85.8,107.04,-26.02,27.15,-14.34,Heavy_Machinery,Critical
+40,Manjushree More Bus Stand,Commercial,22.05717,88.08066,2026-11-15 14:59:00,70.2,-103.72,80.08,-15.35,14.86,-6.31,Crowd_Speech,High
+41,BC Roy Hospital Road,Silence_Zone,22.05921,88.07671,2026-11-15 06:09:00,81.1,-107.95,90.77,-23.57,25.52,-11.33,Traffic_Horn,High
+42,Sutahata Road Residential,Residential,22.07746,88.12416,2026-11-20 07:06:00,50.9,-224.42,43.08,-4.09,14.19,-1.3,Ambient_Calm,Safe
+43,Manjushree More Bus Stand,Commercial,22.05852,88.08243,2026-11-20 06:45:00,62.5,-165.6,74.83,-14.33,5.83,-7.68,Crowd_Speech,Moderate
+44,BC Roy Hospital Road,Silence_Zone,22.05987,88.0746,2026-11-15 23:57:00,72.8,-68.45,97.38,-21.59,27.95,-10.41,Traffic_Horn,High
+45,Ranichak Flyover Construction,Industrial,22.04279,88.09276,2026-11-20 01:41:00,81.6,-93.45,83.84,-19.1,28.76,-12.75,Heavy_Machinery,High
+46,Manjushree More Bus Stand,Commercial,22.05664,88.08142,2026-11-18 03:24:00,77.2,-74.98,96.98,-28.39,36.99,-18.22,Construction_Drilling,High
+47,Kshudiram Nagar Colony,Residential,22.05937,88.09141,2026-11-16 13:27:00,45.4,-246.94,37.55,-6.17,9.93,-2.94,Ambient_Calm,Safe
+48,Manjushree More Bus Stand,Commercial,22.05737,88.07976,2026-11-20 01:37:00,72.1,-101.0,88.33,-21.12,26.34,-10.06,Traffic_Horn,High
+49,City Centre Mall Junction,Commercial,22.05398,88.07736,2026-11-21 07:17:00,78.5,-134.69,94.11,-23.27,24.59,-9.75,Traffic_Horn,High
+50,Chiranjibpur Market Area,Commercial,22.03541,88.07737,2026-11-20 00:42:00,63.9,-155.75,74.21,-17.63,12.54,-6.83,Crowd_Speech,Moderate
+51,City Centre Mall Junction,Commercial,22.05153,88.07861,2026-11-15 09:52:00,84.4,-116.06,98.14,-18.99,21.39,-11.49,Traffic_Horn,High
+52,Haldia Petrochemicals Sector,Industrial,22.04787,88.10777,2026-11-16 11:21:00,74.0,-104.3,85.3,-24.02,28.07,-11.26,Traffic_Horn,High
+53,Kshudiram Nagar Colony,Residential,22.05675,88.08993,2026-11-21 13:51:00,51.1,-256.36,42.54,-3.93,8.39,-2.43,Ambient_Calm,Safe
+54,BC Roy Hospital Road,Silence_Zone,22.05895,88.07575,2026-11-19 15:16:00,64.3,-167.05,74.38,-22.27,16.39,-7.75,Crowd_Speech,Moderate
+55,Manjushree More Bus Stand,Commercial,22.05888,88.08171,2026-11-16 13:57:00,86.1,-180.44,70.74,-14.8,15.89,-5.83,Crowd_Speech,Critical
+56,Durgachak Crossing,Commercial,22.07078,88.11759,2026-11-17 16:10:00,69.1,-143.03,76.15,-8.44,17.58,-7.0,Crowd_Speech,Moderate
+57,Haldia Petrochemicals Sector,Industrial,22.04794,88.10916,2026-11-21 20:26:00,86.6,-89.51,75.75,-19.49,23.69,-9.78,Traffic_Horn,Critical
+58,Kshudiram Nagar Colony,Residential,22.06316,88.0883,2026-11-20 01:43:00,47.9,-268.5,30.73,-4.47,9.6,-1.08,Ambient_Calm,Safe
+59,Durgachak Crossing,Commercial,22.06755,88.11966,2026-11-16 14:50:00,87.3,-116.33,83.71,-19.06,24.46,-9.62,Traffic_Horn,Critical
+60,Ranichak Flyover Construction,Industrial,22.04244,88.09691,2026-11-15 21:50:00,84.7,-116.73,98.85,-20.61,24.76,-12.62,Traffic_Horn,High
+61,City Centre Mall Junction,Commercial,22.05819,88.0778,2026-11-17 11:48:00,71.6,-109.4,96.98,-14.9,26.65,-8.85,Traffic_Horn,High
+62,City Centre Mall Junction,Commercial,22.05213,88.08144,2026-11-15 19:34:00,75.5,-140.32,79.38,-16.5,14.94,-6.83,Crowd_Speech,High
+63,City Centre Mall Junction,Commercial,22.05661,88.08021,2026-11-19 10:24:00,84.9,-102.6,88.46,-18.31,32.12,-10.41,Traffic_Horn,High
+64,Durgachak Crossing,Commercial,22.0693,88.11746,2026-11-21 01:53:00,79.6,-136.49,87.62,-18.74,28.31,-12.43,Traffic_Horn,High
+65,Haldia Township Market,Commercial,22.06203,88.08342,2026-11-16 02:05:00,44.5,-146.19,70.04,-11.27,24.47,-5.17,Crowd_Speech,Safe
+66,Chiranjibpur Market Area,Commercial,22.03572,88.07657,2026-11-18 16:24:00,90.4,-86.17,116.37,-29.86,36.04,-17.03,Construction_Drilling,Critical
+67,Sutahata Road Residential,Residential,22.07765,88.12569,2026-11-17 03:17:00,43.4,-263.69,36.37,-4.28,9.56,-0.4,Ambient_Calm,Safe
+68,Haldia Dock Complex Gate,Industrial,22.0262,88.06539,2026-11-19 06:37:00,90.3,-81.87,104.05,-30.44,37.39,-17.38,Construction_Drilling,Critical
+69,Haldia Dock Complex Gate,Industrial,22.02796,88.0611,2026-11-20 13:23:00,90.5,-62.73,95.39,-29.18,36.07,-18.83,Construction_Drilling,Critical
+70,Kshudiram Nagar Colony,Residential,22.06065,88.0887,2026-11-19 22:02:00,89.7,-97.83,96.5,-19.32,23.67,-12.79,Traffic_Horn,Critical
+71,Ranichak Flyover Construction,Industrial,22.0387,88.09805,2026-11-21 07:05:00,85.5,-61.47,101.21,-27.39,39.2,-17.87,Construction_Drilling,Critical
+72,Haldia Petrochemicals Sector,Industrial,22.04417,88.10738,2026-11-19 03:39:00,84.1,-71.17,104.92,-29.91,32.4,-17.16,Construction_Drilling,High
+73,Haldia Dock Complex Gate,Industrial,22.03173,88.06221,2026-11-20 08:48:00,75.3,-102.59,79.22,-18.95,30.52,-10.12,Traffic_Horn,High
+74,Manjushree More Bus Stand,Commercial,22.05836,88.08197,2026-11-15 11:41:00,81.0,-110.45,63.47,-11.87,17.45,-5.75,Crowd_Speech,High
+75,Chiranjibpur Market Area,Commercial,22.03497,88.08098,2026-11-18 04:25:00,59.7,-140.63,59.81,-11.64,12.67,-8.64,Crowd_Speech,Moderate
+76,City Centre Mall Junction,Commercial,22.05334,88.08078,2026-11-21 19:22:00,96.1,-75.3,103.25,-32.69,36.8,-19.24,Construction_Drilling,Critical
+77,BC Roy Hospital Road,Silence_Zone,22.05724,88.07468,2026-11-20 04:21:00,77.3,-118.68,76.28,-21.48,21.36,-13.87,Traffic_Horn,High
+78,Sutahata Road Residential,Residential,22.07708,88.12745,2026-11-20 18:50:00,74.6,-123.6,77.29,-18.52,15.46,-7.65,Crowd_Speech,High
+79,Sutahata Road Residential,Residential,22.07883,88.12692,2026-11-18 02:27:00,45.1,-245.23,44.64,-2.23,12.28,-1.44,Ambient_Calm,Safe
+80,Haldia Petrochemicals Sector,Industrial,22.0472,88.1093,2026-11-18 00:33:00,60.0,-142.45,61.37,-5.16,15.43,-7.85,Crowd_Speech,Moderate
+81,Ranichak Flyover Construction,Industrial,22.04187,88.09508,2026-11-16 07:21:00,89.5,-78.5,94.63,-25.66,35.63,-13.02,Heavy_Machinery,Critical
+82,Kshudiram Nagar Colony,Residential,22.05985,88.08844,2026-11-15 08:10:00,76.2,-164.68,70.41,-14.91,23.06,-6.85,Crowd_Speech,High
+83,Haldia Petrochemicals Sector,Industrial,22.04702,88.11077,2026-11-21 06:44:00,86.9,-75.21,92.15,-20.48,35.94,-14.01,Heavy_Machinery,Critical
+84,Kshudiram Nagar Colony,Residential,22.05948,88.08662,2026-11-20 03:49:00,50.1,-263.37,38.27,-5.09,6.84,-2.82,Ambient_Calm,Safe
+85,City Centre Mall Junction,Commercial,22.0558,88.08162,2026-11-21 05:43:00,43.4,-251.25,51.08,-6.6,12.66,-2.11,Ambient_Calm,Safe
+86,Kshudiram Nagar Colony,Residential,22.06396,88.0879,2026-11-20 17:18:00,98.7,-56.17,95.65,-29.82,34.6,-17.78,Construction_Drilling,Critical
+87,Haldia Township Market,Commercial,22.06347,88.08509,2026-11-15 18:06:00,82.2,-120.43,93.78,-17.56,25.53,-11.76,Traffic_Horn,High
+88,Haldia Institute of Technology Campus,Silence_Zone,22.05247,88.07313,2026-11-18 11:55:00,49.4,-261.2,42.86,-3.8,11.85,0.11,Ambient_Calm,Safe
+89,Sutahata Road Residential,Residential,22.07705,88.12272,2026-11-18 02:53:00,43.4,-226.29,37.64,-4.03,10.16,-0.71,Ambient_Calm,Safe
+90,BC Roy Hospital Road,Silence_Zone,22.05737,88.07607,2026-11-19 13:03:00,52.0,-260.75,44.84,-2.17,12.25,-1.39,Ambient_Calm,Safe
+91,Haldia Petrochemicals Sector,Industrial,22.04541,88.10909,2026-11-15 15:16:00,90.0,-83.17,100.05,-28.81,37.13,-16.48,Construction_Drilling,Critical
+92,Chiranjibpur Market Area,Commercial,22.03589,88.07887,2026-11-16 16:24:00,66.6,-140.83,82.08,-14.26,13.85,-7.92,Crowd_Speech,Moderate
+93,Durgachak Crossing,Commercial,22.06653,88.11879,2026-11-15 23:20:00,74.4,-78.14,85.48,-15.15,27.81,-8.61,Traffic_Horn,High
+94,Chiranjibpur Market Area,Commercial,22.0354,88.07575,2026-11-21 22:45:00,81.9,-87.68,85.74,-18.04,25.89,-10.33,Traffic_Horn,High
+95,City Centre Mall Junction,Commercial,22.05288,88.08051,2026-11-17 06:16:00,84.1,-80.23,109.32,-32.23,33.89,-16.17,Construction_Drilling,High
+96,Haldia Township Market,Commercial,22.06082,88.08547,2026-11-18 23:50:00,69.7,-101.84,88.05,-23.82,23.39,-11.17,Traffic_Horn,Moderate
+97,Chiranjibpur Market Area,Commercial,22.03747,88.07954,2026-11-17 11:44:00,58.9,-230.98,43.38,-7.82,8.77,-2.36,Ambient_Calm,Moderate
+98,Haldia Institute of Technology Campus,Silence_Zone,22.04801,88.07295,2026-11-19 01:03:00,51.7,-261.16,43.14,-4.65,12.45,-0.63,Ambient_Calm,Safe
+99,Haldia Petrochemicals Sector,Industrial,22.04736,88.10892,2026-11-15 18:58:00,87.8,-92.84,108.21,-24.06,30.97,-11.01,Heavy_Machinery,Critical
+100,Haldia Dock Complex Gate,Industrial,22.02881,88.05814,2026-11-16 14:29:00,66.8,-161.1,73.66,-16.9,21.46,-6.08,Crowd_Speech,Moderate
+101,Haldia Dock Complex Gate,Industrial,22.02865,88.06079,2026-11-16 13:35:00,94.7,-83.7,97.16,-22.3,27.88,-11.98,Heavy_Machinery,Critical
+102,Sutahata Road Residential,Residential,22.08167,88.12369,2026-11-15 09:27:00,51.2,-233.92,43.61,0.08,9.28,-1.7,Ambient_Calm,Safe
+103,Haldia Institute of Technology Campus,Silence_Zone,22.053,88.07371,2026-11-16 08:00:00,61.3,-156.64,77.26,-9.89,28.38,-7.37,Crowd_Speech,Moderate
+104,Haldia Dock Complex Gate,Industrial,22.02653,88.063,2026-11-21 03:43:00,81.0,-67.79,100.99,-29.49,38.95,-17.14,Construction_Drilling,High
+105,Manjushree More Bus Stand,Commercial,22.05848,88.08386,2026-11-21 21:39:00,96.4,-99.14,104.56,-19.35,24.25,-11.76,Traffic_Horn,Critical
+106,City Centre Mall Junction,Commercial,22.05235,88.07834,2026-11-16 05:14:00,53.7,-179.07,82.59,-13.91,20.62,-8.49,Crowd_Speech,Safe
+107,City Centre Mall Junction,Commercial,22.05529,88.07876,2026-11-18 11:28:00,69.5,-121.63,53.01,-12.75,13.96,-6.63,Crowd_Speech,Moderate
+108,Sutahata Road Residential,Residential,22.07719,88.12156,2026-11-21 19:24:00,59.2,-230.4,31.86,-5.66,11.28,-2.2,Ambient_Calm,Moderate
+109,Haldia Institute of Technology Campus,Silence_Zone,22.05052,88.07018,2026-11-19 08:17:00,48.8,-273.32,44.82,-4.26,8.34,-3.2,Ambient_Calm,Safe
+110,Chiranjibpur Market Area,Commercial,22.03512,88.08192,2026-11-17 17:28:00,89.3,-106.26,98.5,-14.04,23.54,-11.88,Traffic_Horn,Critical
+111,Manjushree More Bus Stand,Commercial,22.0603,88.08138,2026-11-20 02:20:00,73.2,-128.02,67.91,-21.36,12.59,-6.29,Crowd_Speech,High
+112,Sutahata Road Residential,Residential,22.08163,88.12379,2026-11-19 14:54:00,54.2,-271.64,44.98,-6.71,8.64,0.01,Ambient_Calm,Safe
+113,Durgachak Crossing,Commercial,22.06705,88.11846,2026-11-20 14:25:00,79.3,-103.06,90.19,-19.24,21.27,-10.2,Traffic_Horn,High
+114,Durgachak Crossing,Commercial,22.06846,88.12122,2026-11-20 21:25:00,81.2,-99.4,90.93,-19.32,29.34,-10.52,Traffic_Horn,High
+115,City Centre Mall Junction,Commercial,22.05663,88.08024,2026-11-16 09:47:00,86.9,-94.18,87.21,-16.65,24.05,-11.01,Traffic_Horn,Critical
+116,Haldia Institute of Technology Campus,Silence_Zone,22.04839,88.07385,2026-11-20 06:32:00,56.2,-268.55,34.56,-9.02,8.6,-3.22,Ambient_Calm,Moderate
+117,Chiranjibpur Market Area,Commercial,22.03566,88.07845,2026-11-20 04:37:00,64.7,-113.56,89.35,-17.35,23.14,-11.23,Traffic_Horn,Moderate
+118,Manjushree More Bus Stand,Commercial,22.05675,88.08176,2026-11-20 23:14:00,78.4,-92.05,93.55,-19.71,24.81,-11.29,Traffic_Horn,High
+119,City Centre Mall Junction,Commercial,22.05452,88.08003,2026-11-19 10:12:00,93.8,-100.11,89.35,-18.34,22.01,-10.95,Traffic_Horn,Critical
+120,Haldia Dock Complex Gate,Industrial,22.02897,88.0611,2026-11-16 17:37:00,86.6,-117.56,89.63,-24.24,22.7,-10.72,Traffic_Horn,Critical
+121,Manjushree More Bus Stand,Commercial,22.05797,88.08127,2026-11-22 05:17:00,76.1,-110.01,89.73,-18.98,24.65,-11.14,Traffic_Horn,High
+122,Haldia Petrochemicals Sector,Industrial,22.04767,88.10994,2026-11-19 05:52:00,84.4,-65.73,107.24,-31.68,38.17,-17.73,Construction_Drilling,High
+123,Chiranjibpur Market Area,Commercial,22.03714,88.07965,2026-11-18 17:30:00,94.7,-121.33,92.15,-22.56,23.44,-10.52,Traffic_Horn,Critical
+124,Haldia Township Market,Commercial,22.06188,88.08189,2026-11-15 22:27:00,59.4,-128.44,67.35,-12.98,16.48,-8.44,Crowd_Speech,Moderate
+125,Ranichak Flyover Construction,Industrial,22.03999,88.09786,2026-11-19 23:00:00,87.8,-56.09,101.6,-30.49,34.43,-18.32,Construction_Drilling,Critical
+126,Sutahata Road Residential,Residential,22.08024,88.12167,2026-11-16 12:04:00,50.5,-279.89,43.15,-2.75,5.22,-1.53,Ambient_Calm,Safe
+127,BC Roy Hospital Road,Silence_Zone,22.05585,88.07251,2026-11-17 22:34:00,46.5,-255.89,44.63,-4.34,11.55,-2.82,Ambient_Calm,Safe
+128,Haldia Petrochemicals Sector,Industrial,22.04631,88.10642,2026-11-19 23:33:00,77.2,-73.17,101.0,-22.48,26.44,-13.94,Heavy_Machinery,High
+129,Durgachak Crossing,Commercial,22.0685,88.11965,2026-11-16 21:28:00,92.6,-98.49,90.15,-21.37,24.9,-11.43,Traffic_Horn,Critical
+130,Haldia Institute of Technology Campus,Silence_Zone,22.04996,88.07149,2026-11-22 01:13:00,38.4,-266.5,49.52,-4.42,10.68,-2.0,Ambient_Calm,Safe
+131,Haldia Dock Complex Gate,Industrial,22.02975,88.06125,2026-11-18 07:57:00,86.6,-117.62,99.88,-29.73,33.63,-11.98,Heavy_Machinery,Critical
+132,Manjushree More Bus Stand,Commercial,22.0596,88.08198,2026-11-20 14:13:00,60.3,-152.77,63.19,-9.3,18.18,-6.89,Crowd_Speech,Moderate
+133,Haldia Petrochemicals Sector,Industrial,22.04572,88.11214,2026-11-18 04:59:00,78.2,-76.82,90.6,-23.12,32.16,-18.24,Heavy_Machinery,High
+134,City Centre Mall Junction,Commercial,22.05516,88.07775,2026-11-21 07:34:00,77.0,-106.02,81.74,-18.82,29.09,-9.37,Traffic_Horn,High
+135,BC Roy Hospital Road,Silence_Zone,22.05982,88.07148,2026-11-19 18:08:00,49.6,-261.57,38.61,-5.98,10.96,-2.53,Ambient_Calm,Safe
+136,Chiranjibpur Market Area,Commercial,22.03788,88.08082,2026-11-19 04:31:00,68.1,-91.23,92.0,-14.09,21.37,-11.51,Traffic_Horn,Moderate
+137,City Centre Mall Junction,Commercial,22.05737,88.07761,2026-11-16 07:49:00,70.7,-147.24,67.18,-14.75,22.79,-7.89,Crowd_Speech,High
+138,Durgachak Crossing,Commercial,22.06638,88.11909,2026-11-19 02:22:00,80.0,-110.91,81.83,-19.06,20.34,-12.34,Traffic_Horn,High
+139,Sutahata Road Residential,Residential,22.08029,88.12376,2026-11-20 18:41:00,50.4,-246.14,48.1,-3.38,12.73,-1.58,Ambient_Calm,Safe
+140,Manjushree More Bus Stand,Commercial,22.05963,88.08181,2026-11-18 04:00:00,65.0,-141.33,74.76,-14.03,20.83,-8.48,Crowd_Speech,Moderate
+141,Chiranjibpur Market Area,Commercial,22.03772,88.08062,2026-11-20 00:29:00,72.4,-101.64,81.85,-20.32,24.77,-8.62,Traffic_Horn,High
+142,Durgachak Crossing,Commercial,22.06839,88.12034,2026-11-21 05:19:00,62.1,-156.94,65.46,-20.77,14.23,-10.4,Crowd_Speech,Moderate
+143,Durgachak Crossing,Commercial,22.06898,88.11958,2026-11-19 00:39:00,75.6,-115.87,90.04,-19.81,21.92,-12.52,Traffic_Horn,High
+144,Haldia Petrochemicals Sector,Industrial,22.04748,88.11145,2026-11-18 05:25:00,82.4,-78.08,98.45,-30.16,38.25,-17.04,Construction_Drilling,High
+145,Chiranjibpur Market Area,Commercial,22.03594,88.07744,2026-11-19 06:24:00,53.9,-123.57,67.65,-15.93,18.74,-6.28,Crowd_Speech,Safe
+146,BC Roy Hospital Road,Silence_Zone,22.05856,88.07572,2026-11-22 00:39:00,42.0,-246.21,54.84,-3.05,11.13,-0.3,Ambient_Calm,Safe
+147,Ranichak Flyover Construction,Industrial,22.03964,88.09615,2026-11-21 08:29:00,92.7,-92.89,100.8,-29.25,34.37,-16.64,Construction_Drilling,Critical
+148,Haldia Dock Complex Gate,Industrial,22.02855,88.05896,2026-11-18 03:43:00,87.2,-93.95,98.63,-20.41,29.96,-14.7,Heavy_Machinery,Critical
+149,Haldia Petrochemicals Sector,Industrial,22.04587,88.10892,2026-11-21 04:33:00,83.2,-78.77,93.05,-22.47,30.19,-13.78,Heavy_Machinery,High
+150,Haldia Dock Complex Gate,Industrial,22.02889,88.0591,2026-11-18 00:07:00,91.7,-63.6,106.93,-35.31,39.23,-16.89,Construction_Drilling,Critical
+151,Manjushree More Bus Stand,Commercial,22.05703,88.07984,2026-11-16 11:38:00,85.1,-150.92,87.27,-23.14,28.13,-10.27,Traffic_Horn,Critical
+152,Haldia Institute of Technology Campus,Silence_Zone,22.04785,88.07429,2026-11-19 03:08:00,41.8,-261.59,31.61,-7.99,10.27,-0.82,Ambient_Calm,Safe
+153,BC Roy Hospital Road,Silence_Zone,22.05829,88.07347,2026-11-19 20:43:00,58.8,-239.7,36.94,-2.76,10.18,-0.59,Ambient_Calm,Moderate
+154,BC Roy Hospital Road,Silence_Zone,22.05784,88.07382,2026-11-15 15:01:00,89.0,-93.93,82.33,-23.08,30.51,-14.31,Heavy_Machinery,Critical
+155,Haldia Township Market,Commercial,22.06258,88.08312,2026-11-17 04:50:00,79.2,-91.65,83.73,-22.01,24.31,-7.79,Traffic_Horn,High
+156,Sutahata Road Residential,Residential,22.07978,88.12531,2026-11-17 15:51:00,51.0,-254.22,44.33,-6.3,14.42,-0.23,Ambient_Calm,Safe
+157,Haldia Institute of Technology Campus,Silence_Zone,22.04756,88.07236,2026-11-20 01:00:00,41.8,-246.54,36.51,-9.17,3.41,-2.7,Ambient_Calm,Safe
+158,Durgachak Crossing,Commercial,22.06856,88.12064,2026-11-20 10:22:00,92.0,-110.4,85.39,-19.19,21.5,-10.75,Traffic_Horn,Critical
+159,City Centre Mall Junction,Commercial,22.05533,88.07938,2026-11-16 05:51:00,55.7,-164.63,75.02,-14.21,15.06,-8.86,Crowd_Speech,Moderate
+160,Haldia Institute of Technology Campus,Silence_Zone,22.05214,88.07174,2026-11-15 15:41:00,47.3,-255.22,41.66,-6.88,5.79,-2.93,Ambient_Calm,Safe
+161,Haldia Dock Complex Gate,Industrial,22.02903,88.06373,2026-11-19 03:11:00,73.5,-94.35,99.37,-27.14,30.32,-15.4,Heavy_Machinery,High
+162,BC Roy Hospital Road,Silence_Zone,22.05856,88.0743,2026-11-19 19:48:00,50.2,-263.67,45.11,-5.44,12.74,0.76,Ambient_Calm,Safe
+163,Haldia Dock Complex Gate,Industrial,22.03002,88.05777,2026-11-19 19:26:00,90.7,-73.05,98.14,-37.01,37.18,-15.82,Construction_Drilling,Critical
+164,Haldia Dock Complex Gate,Industrial,22.02832,88.06288,2026-11-17 20:30:00,89.1,-96.74,93.99,-20.56,27.69,-14.62,Heavy_Machinery,Critical
+165,City Centre Mall Junction,Commercial,22.05717,88.07961,2026-11-19 06:14:00,65.7,-133.75,74.7,-13.6,17.79,-8.52,Crowd_Speech,Moderate
+166,Kshudiram Nagar Colony,Residential,22.05936,88.08663,2026-11-16 19:54:00,56.4,-246.91,49.51,-5.69,5.62,-1.7,Ambient_Calm,Moderate
+167,Chiranjibpur Market Area,Commercial,22.03438,88.0802,2026-11-20 06:39:00,85.2,-106.69,81.69,-20.17,27.45,-10.22,Traffic_Horn,Critical
+168,Ranichak Flyover Construction,Industrial,22.03885,88.09735,2026-11-15 10:42:00,86.5,-94.19,96.64,-22.1,28.94,-15.13,Heavy_Machinery,Critical
+169,Haldia Institute of Technology Campus,Silence_Zone,22.05091,88.07129,2026-11-20 05:43:00,75.7,-88.49,89.93,-21.07,27.09,-12.99,Heavy_Machinery,High
+170,Durgachak Crossing,Commercial,22.06898,88.12238,2026-11-17 22:24:00,79.0,-121.6,91.9,-21.16,25.36,-11.84,Traffic_Horn,High
+171,Haldia Petrochemicals Sector,Industrial,22.04878,88.10802,2026-11-16 23:44:00,86.3,-88.27,89.5,-25.26,31.85,-12.73,Heavy_Machinery,Critical
+172,Haldia Township Market,Commercial,22.06185,88.08268,2026-11-19 17:30:00,87.7,-86.4,79.89,-17.02,24.19,-9.36,Traffic_Horn,Critical
+173,Sutahata Road Residential,Residential,22.07714,88.12449,2026-11-19 10:49:00,50.0,-251.78,42.84,-5.04,11.67,-2.37,Ambient_Calm,Safe
+174,Ranichak Flyover Construction,Industrial,22.04086,88.09451,2026-11-15 13:21:00,82.0,-96.13,97.83,-23.55,30.48,-12.82,Heavy_Machinery,High
+175,BC Roy Hospital Road,Silence_Zone,22.05939,88.07502,2026-11-19 16:02:00,48.9,-270.59,48.2,-4.75,4.77,-1.05,Ambient_Calm,Safe
+176,Sutahata Road Residential,Residential,22.0777,88.12386,2026-11-20 02:39:00,45.8,-240.84,47.52,-0.18,11.62,0.33,Ambient_Calm,Safe
+177,BC Roy Hospital Road,Silence_Zone,22.05865,88.07726,2026-11-15 10:45:00,44.9,-246.55,45.85,-6.36,8.56,-1.75,Ambient_Calm,Safe
+178,Chiranjibpur Market Area,Commercial,22.03624,88.08015,2026-11-20 15:49:00,76.1,-142.48,67.26,-18.91,20.98,-8.43,Crowd_Speech,High
+179,Durgachak Crossing,Commercial,22.0661,88.11855,2026-11-21 20:11:00,81.7,-146.85,67.64,-13.41,16.19,-6.77,Crowd_Speech,High
+180,Haldia Institute of Technology Campus,Silence_Zone,22.05261,88.07157,2026-11-19 22:28:00,49.2,-244.85,44.77,-1.98,8.17,-1.51,Ambient_Calm,Safe
+181,City Centre Mall Junction,Commercial,22.05442,88.0756,2026-11-15 09:13:00,72.8,-145.44,66.7,-18.46,18.37,-8.05,Crowd_Speech,High
+182,Sutahata Road Residential,Residential,22.07786,88.12296,2026-11-20 12:56:00,59.1,-263.11,24.64,-7.54,16.41,-2.6,Ambient_Calm,Moderate
+183,Haldia Institute of Technology Campus,Silence_Zone,22.05085,88.07253,2026-11-18 12:17:00,43.4,-260.07,37.7,-4.74,12.27,-2.48,Ambient_Calm,Safe
+184,Haldia Township Market,Commercial,22.06137,88.0837,2026-11-17 05:46:00,73.4,-103.03,87.24,-20.18,26.77,-11.33,Traffic_Horn,High
+185,Haldia Township Market,Commercial,22.06492,88.08224,2026-11-19 12:12:00,60.2,-122.36,77.85,-12.16,16.68,-6.16,Crowd_Speech,Moderate
+186,City Centre Mall Junction,Commercial,22.05355,88.07589,2026-11-15 15:53:00,75.4,-96.62,70.26,-10.75,21.97,-8.66,Crowd_Speech,High
+187,Haldia Dock Complex Gate,Industrial,22.03034,88.06294,2026-11-16 23:37:00,85.7,-45.98,101.99,-30.76,39.59,-16.01,Construction_Drilling,Critical
+188,Haldia Institute of Technology Campus,Silence_Zone,22.05124,88.07348,2026-11-16 23:06:00,42.7,-267.3,39.86,-7.62,12.82,-2.24,Ambient_Calm,Safe
+189,City Centre Mall Junction,Commercial,22.05301,88.08058,2026-11-18 01:00:00,68.7,-97.49,83.43,-26.54,28.99,-10.51,Traffic_Horn,Moderate
+190,Ranichak Flyover Construction,Industrial,22.04239,88.09278,2026-11-16 01:01:00,81.6,-57.7,102.23,-32.91,33.4,-17.56,Construction_Drilling,High
+191,Manjushree More Bus Stand,Commercial,22.06117,88.08359,2026-11-19 02:26:00,64.8,-115.82,82.39,-13.14,23.3,-3.54,Crowd_Speech,Moderate
+192,City Centre Mall Junction,Commercial,22.05313,88.07935,2026-11-20 16:33:00,49.1,-260.92,39.32,-1.14,11.6,-2.2,Ambient_Calm,Safe
+193,Durgachak Crossing,Commercial,22.06706,88.11884,2026-11-19 23:09:00,68.1,-124.81,92.17,-26.21,25.05,-12.97,Traffic_Horn,Moderate
+194,Haldia Dock Complex Gate,Industrial,22.02773,88.06019,2026-11-15 21:46:00,88.9,-77.81,95.17,-27.31,26.38,-12.46,Heavy_Machinery,Critical
+195,Sutahata Road Residential,Residential,22.07553,88.12512,2026-11-16 09:07:00,67.1,-132.57,78.04,-10.76,14.33,-9.36,Crowd_Speech,Moderate
+196,Kshudiram Nagar Colony,Residential,22.05866,88.08965,2026-11-17 00:47:00,54.6,-279.05,42.65,-3.52,12.91,-1.8,Ambient_Calm,Safe
+197,Durgachak Crossing,Commercial,22.06769,88.12094,2026-11-20 14:04:00,84.5,-109.17,91.26,-20.58,27.88,-11.28,Traffic_Horn,High
+198,Ranichak Flyover Construction,Industrial,22.03903,88.09414,2026-11-20 21:25:00,92.5,-100.62,117.08,-30.65,39.22,-17.44,Construction_Drilling,Critical
+199,City Centre Mall Junction,Commercial,22.05464,88.08129,2026-11-16 13:03:00,87.1,-106.86,88.19,-17.69,31.5,-10.91,Traffic_Horn,Critical
+200,Ranichak Flyover Construction,Industrial,22.04117,88.09482,2026-11-17 15:00:00,68.5,-121.25,84.12,-9.31,16.15,-5.37,Crowd_Speech,Moderate
+201,BC Roy Hospital Road,Silence_Zone,22.05953,88.07527,2026-11-21 07:33:00,52.5,-246.74,36.83,-3.59,12.2,-1.15,Ambient_Calm,Safe
+202,Haldia Petrochemicals Sector,Industrial,22.04768,88.10887,2026-11-17 10:55:00,84.7,-76.3,97.59,-28.64,32.57,-10.87,Heavy_Machinery,High
+203,Haldia Dock Complex Gate,Industrial,22.02909,88.06239,2026-11-19 06:16:00,89.5,-76.75,86.16,-25.91,27.35,-14.82,Heavy_Machinery,Critical
+204,Kshudiram Nagar Colony,Residential,22.05932,88.08819,2026-11-19 04:46:00,74.2,-132.05,92.81,-23.97,24.68,-10.78,Traffic_Horn,High
+205,Durgachak Crossing,Commercial,22.06942,88.11778,2026-11-15 09:02:00,94.5,-122.07,85.11,-19.97,21.18,-10.03,Traffic_Horn,Critical
+206,Chiranjibpur Market Area,Commercial,22.03445,88.07725,2026-11-20 00:06:00,63.5,-135.6,62.45,-14.54,14.62,-5.52,Crowd_Speech,Moderate
+207,Haldia Township Market,Commercial,22.06176,88.08332,2026-11-17 10:47:00,84.9,-91.38,76.56,-21.7,25.05,-12.78,Traffic_Horn,High
+208,Haldia Dock Complex Gate,Industrial,22.03004,88.0602,2026-11-21 12:10:00,85.5,-78.93,94.64,-19.05,33.89,-15.36,Heavy_Machinery,Critical
+209,Kshudiram Nagar Colony,Residential,22.05924,88.08952,2026-11-17 21:16:00,69.2,-143.5,63.03,-10.11,18.71,-7.71,Crowd_Speech,Moderate
+210,Chiranjibpur Market Area,Commercial,22.03196,88.07875,2026-11-21 15:35:00,74.6,-106.93,80.57,-24.47,28.21,-11.68,Traffic_Horn,High
+211,Haldia Dock Complex Gate,Industrial,22.02943,88.05949,2026-11-17 22:53:00,94.2,-85.79,95.73,-28.04,37.02,-18.17,Construction_Drilling,Critical
+212,Haldia Dock Complex Gate,Industrial,22.02871,88.06069,2026-11-16 06:21:00,91.0,-81.79,96.26,-20.3,30.34,-14.39,Heavy_Machinery,Critical
+213,Durgachak Crossing,Commercial,22.06746,88.11862,2026-11-15 17:14:00,87.7,-137.74,88.54,-20.46,26.11,-11.26,Traffic_Horn,Critical
+214,Chiranjibpur Market Area,Commercial,22.03772,88.07797,2026-11-18 04:14:00,76.1,-82.33,87.57,-19.96,27.44,-12.31,Traffic_Horn,High
+215,Manjushree More Bus Stand,Commercial,22.06014,88.07966,2026-11-19 12:35:00,53.7,-276.62,45.36,-3.08,4.52,-2.84,Ambient_Calm,Safe
+216,City Centre Mall Junction,Commercial,22.05525,88.08005,2026-11-16 18:44:00,81.4,-147.37,66.09,-13.63,19.88,-7.11,Crowd_Speech,High
+217,Chiranjibpur Market Area,Commercial,22.03459,88.07974,2026-11-20 13:39:00,76.0,-117.15,89.13,-19.44,27.87,-10.42,Traffic_Horn,High
+218,City Centre Mall Junction,Commercial,22.05666,88.07785,2026-11-22 01:04:00,74.0,-101.88,83.99,-14.65,19.68,-10.92,Traffic_Horn,High
+219,Manjushree More Bus Stand,Commercial,22.05841,88.08184,2026-11-17 02:05:00,69.2,-101.32,102.73,-24.86,24.33,-9.52,Traffic_Horn,Moderate
+220,Sutahata Road Residential,Residential,22.07724,88.1246,2026-11-19 17:54:00,67.7,-132.05,58.42,-12.02,25.09,-9.65,Crowd_Speech,Moderate
+221,Ranichak Flyover Construction,Industrial,22.03997,88.09738,2026-11-16 03:36:00,87.2,-73.79,100.29,-28.83,40.87,-17.25,Construction_Drilling,Critical
+222,Haldia Township Market,Commercial,22.06493,88.08297,2026-11-17 19:07:00,84.0,-82.13,92.71,-21.08,26.39,-13.1,Traffic_Horn,High
+223,Kshudiram Nagar Colony,Residential,22.05977,88.0896,2026-11-17 18:38:00,69.5,-164.2,71.83,-15.06,15.21,-6.59,Crowd_Speech,Moderate
+224,Haldia Petrochemicals Sector,Industrial,22.04679,88.10912,2026-11-21 08:32:00,86.1,-91.64,104.74,-29.64,36.27,-16.24,Construction_Drilling,Critical
+225,Haldia Township Market,Commercial,22.06167,88.08449,2026-11-15 17:32:00,62.6,-128.92,72.12,-16.55,16.58,-5.96,Crowd_Speech,Moderate
+226,City Centre Mall Junction,Commercial,22.05249,88.08218,2026-11-15 17:00:00,80.1,-90.59,93.68,-21.31,28.73,-11.81,Traffic_Horn,High
+227,Manjushree More Bus Stand,Commercial,22.05937,88.08297,2026-11-17 11:00:00,81.4,-118.37,86.8,-19.26,24.53,-10.14,Traffic_Horn,High
+228,BC Roy Hospital Road,Silence_Zone,22.05712,88.07632,2026-11-17 09:15:00,52.5,-238.16,37.28,-8.0,11.93,-4.46,Ambient_Calm,Safe
+229,Durgachak Crossing,Commercial,22.0659,88.11947,2026-11-17 10:36:00,74.9,-170.27,77.66,-12.02,11.96,-8.42,Crowd_Speech,High
+230,Durgachak Crossing,Commercial,22.0685,88.11937,2026-11-15 09:25:00,61.6,-155.21,74.16,-8.48,16.76,-9.07,Crowd_Speech,Moderate
+231,Ranichak Flyover Construction,Industrial,22.0439,88.09597,2026-11-18 09:38:00,81.1,-86.4,93.21,-18.25,30.83,-13.7,Heavy_Machinery,High
+232,Haldia Petrochemicals Sector,Industrial,22.04706,88.10661,2026-11-17 04:40:00,70.1,-86.12,100.95,-21.51,31.79,-13.6,Heavy_Machinery,High
+233,Ranichak Flyover Construction,Industrial,22.04089,88.0953,2026-11-15 17:20:00,77.8,-121.11,95.35,-17.87,26.4,-11.07,Traffic_Horn,High
+234,Haldia Township Market,Commercial,22.06243,88.08035,2026-11-17 10:51:00,80.6,-83.78,88.64,-19.23,26.82,-12.7,Traffic_Horn,High
+235,BC Roy Hospital Road,Silence_Zone,22.05856,88.07726,2026-11-18 22:07:00,57.1,-254.36,39.45,-3.94,10.81,-0.51,Ambient_Calm,Moderate
+236,Chiranjibpur Market Area,Commercial,22.03623,88.07835,2026-11-20 06:56:00,60.7,-167.27,75.2,-10.91,15.73,-5.81,Crowd_Speech,Moderate
+237,Kshudiram Nagar Colony,Residential,22.06054,88.08905,2026-11-18 10:35:00,71.0,-159.07,63.48,-17.03,22.37,-9.93,Crowd_Speech,High
+238,Haldia Township Market,Commercial,22.06421,88.08302,2026-11-20 06:36:00,63.4,-124.5,87.41,-15.6,16.49,-7.49,Crowd_Speech,Moderate
+239,Ranichak Flyover Construction,Industrial,22.04144,88.09615,2026-11-17 20:45:00,95.1,-77.96,105.87,-26.79,35.93,-17.35,Construction_Drilling,Critical
+240,Manjushree More Bus Stand,Commercial,22.05885,88.08011,2026-11-16 15:08:00,59.2,-136.76,65.22,-13.38,19.37,-2.78,Crowd_Speech,Moderate
+241,BC Roy Hospital Road,Silence_Zone,22.05672,88.07299,2026-11-19 15:09:00,78.0,-101.52,85.72,-21.26,29.52,-9.19,Traffic_Horn,High
+242,Haldia Dock Complex Gate,Industrial,22.03028,88.06272,2026-11-18 03:55:00,74.9,-118.1,81.22,-19.08,26.29,-9.25,Traffic_Horn,High
+243,Haldia Petrochemicals Sector,Industrial,22.04701,88.10745,2026-11-18 07:16:00,85.0,-107.48,94.4,-22.76,28.42,-12.91,Heavy_Machinery,Critical
+244,Haldia Institute of Technology Campus,Silence_Zone,22.05036,88.07184,2026-11-17 16:10:00,69.7,-138.46,48.03,-11.64,24.88,-6.23,Crowd_Speech,Moderate
+245,Haldia Dock Complex Gate,Industrial,22.02775,88.0616,2026-11-21 04:40:00,85.2,-76.66,102.27,-28.33,32.2,-17.48,Construction_Drilling,Critical
+246,Haldia Township Market,Commercial,22.06183,88.08366,2026-11-21 20:39:00,68.7,-125.36,56.47,-13.68,16.34,-4.81,Crowd_Speech,Moderate
+247,Haldia Institute of Technology Campus,Silence_Zone,22.0517,88.07343,2026-11-15 17:30:00,61.6,-152.47,66.93,-10.06,16.53,-4.75,Crowd_Speech,Moderate
+248,Manjushree More Bus Stand,Commercial,22.06045,88.07997,2026-11-16 16:01:00,76.0,-102.41,86.62,-16.59,29.0,-11.2,Traffic_Horn,High
+249,Manjushree More Bus Stand,Commercial,22.05816,88.08151,2026-11-20 19:23:00,76.9,-167.14,71.76,-13.99,23.21,-7.05,Crowd_Speech,High
+250,Chiranjibpur Market Area,Commercial,22.03679,88.07931,2026-11-17 02:28:00,82.0,-107.35,100.22,-26.06,27.07,-12.5,Traffic_Horn,High
+251,Manjushree More Bus Stand,Commercial,22.05992,88.08232,2026-11-17 01:11:00,78.2,-86.74,80.54,-22.69,22.28,-12.84,Traffic_Horn,High
+252,Haldia Petrochemicals Sector,Industrial,22.04726,88.10497,2026-11-15 07:26:00,93.2,-67.32,113.78,-32.71,37.28,-18.2,Construction_Drilling,Critical
+253,City Centre Mall Junction,Commercial,22.05417,88.07876,2026-11-19 02:00:00,76.0,-88.31,84.94,-17.8,18.32,-10.37,Traffic_Horn,High
+254,Sutahata Road Residential,Residential,22.07936,88.12452,2026-11-18 12:49:00,48.6,-259.94,56.77,-3.59,6.76,-2.46,Ambient_Calm,Safe
+255,Chiranjibpur Market Area,Commercial,22.03599,88.07886,2026-11-21 00:48:00,81.9,-136.63,95.52,-17.55,24.5,-13.15,Traffic_Horn,High
+256,BC Roy Hospital Road,Silence_Zone,22.06145,88.07658,2026-11-18 03:48:00,44.6,-269.67,38.82,-6.16,11.28,-2.71,Ambient_Calm,Safe
+257,Ranichak Flyover Construction,Industrial,22.04164,88.09476,2026-11-18 19:26:00,98.1,-70.48,98.97,-25.9,35.29,-16.53,Construction_Drilling,Critical
+258,Manjushree More Bus Stand,Commercial,22.05962,88.08414,2026-11-17 23:04:00,74.2,-99.29,86.67,-22.39,27.63,-6.52,Traffic_Horn,High
+259,BC Roy Hospital Road,Silence_Zone,22.0569,88.0744,2026-11-18 11:17:00,46.4,-256.4,45.31,-3.53,11.1,-1.87,Ambient_Calm,Safe
+260,Haldia Dock Complex Gate,Industrial,22.0303,88.06046,2026-11-16 21:42:00,77.9,-105.31,93.23,-16.33,21.84,-9.01,Traffic_Horn,High
+261,Chiranjibpur Market Area,Commercial,22.03695,88.08071,2026-11-19 13:59:00,52.2,-273.2,39.69,-4.51,11.7,-1.23,Ambient_Calm,Safe
+262,Haldia Petrochemicals Sector,Industrial,22.04431,88.11093,2026-11-19 17:37:00,97.0,-67.14,97.78,-29.86,38.9,-15.02,Construction_Drilling,Critical
+263,Sutahata Road Residential,Residential,22.07784,88.12328,2026-11-21 02:11:00,41.4,-266.03,32.8,-0.32,11.52,-1.49,Ambient_Calm,Safe
+264,Durgachak Crossing,Commercial,22.06565,88.1191,2026-11-22 02:57:00,71.6,-82.92,81.47,-19.51,27.6,-10.77,Traffic_Horn,High
+265,Chiranjibpur Market Area,Commercial,22.03701,88.08009,2026-11-19 00:55:00,56.1,-111.58,76.34,-10.2,15.7,-5.66,Crowd_Speech,Moderate
+266,Haldia Institute of Technology Campus,Silence_Zone,22.05368,88.0729,2026-11-19 13:24:00,46.1,-264.75,34.41,-3.03,6.39,-1.28,Ambient_Calm,Safe
+267,Ranichak Flyover Construction,Industrial,22.04212,88.09619,2026-11-20 13:27:00,87.7,-58.22,101.2,-30.16,35.1,-16.36,Construction_Drilling,Critical
+268,Durgachak Crossing,Commercial,22.06867,88.11903,2026-11-17 20:39:00,74.9,-151.43,68.01,-11.44,15.52,-6.97,Crowd_Speech,High
+269,Sutahata Road Residential,Residential,22.07964,88.12492,2026-11-16 06:34:00,87.4,-76.68,103.3,-30.32,36.9,-15.14,Construction_Drilling,Critical
+270,Chiranjibpur Market Area,Commercial,22.0338,88.07984,2026-11-15 08:45:00,50.5,-247.25,35.99,-5.34,9.69,-1.9,Ambient_Calm,Safe
+271,BC Roy Hospital Road,Silence_Zone,22.05955,88.075,2026-11-15 07:07:00,90.1,-56.8,99.41,-26.32,37.35,-18.82,Construction_Drilling,Critical
+272,Kshudiram Nagar Colony,Residential,22.05827,88.0868,2026-11-17 01:07:00,46.1,-240.84,37.15,-4.24,15.09,-2.41,Ambient_Calm,Safe
+273,Ranichak Flyover Construction,Industrial,22.0415,88.09638,2026-11-17 14:54:00,91.1,-71.9,90.92,-25.21,32.95,-11.14,Heavy_Machinery,Critical
+274,Kshudiram Nagar Colony,Residential,22.0599,88.09163,2026-11-20 04:06:00,42.7,-275.29,53.39,-5.47,10.81,-1.18,Ambient_Calm,Safe
+275,Manjushree More Bus Stand,Commercial,22.05755,88.08103,2026-11-21 11:56:00,80.9,-100.93,86.48,-19.8,29.38,-10.07,Traffic_Horn,High
+276,Kshudiram Nagar Colony,Residential,22.06075,88.08874,2026-11-16 21:47:00,83.1,-92.81,91.57,-21.46,24.0,-10.88,Traffic_Horn,High
+277,Durgachak Crossing,Commercial,22.06757,88.11879,2026-11-16 19:39:00,76.1,-109.63,76.95,-13.0,16.45,-6.61,Crowd_Speech,High
+278,Chiranjibpur Market Area,Commercial,22.03611,88.07926,2026-11-21 13:56:00,63.7,-148.91,66.39,-15.76,11.95,-7.62,Crowd_Speech,Moderate
+279,Manjushree More Bus Stand,Commercial,22.05903,88.08034,2026-11-17 10:35:00,87.2,-79.09,100.44,-27.48,33.26,-17.99,Construction_Drilling,Critical
+280,Chiranjibpur Market Area,Commercial,22.03493,88.08044,2026-11-20 12:27:00,79.7,-99.35,94.29,-21.56,18.75,-11.43,Traffic_Horn,High
+281,Chiranjibpur Market Area,Commercial,22.034,88.07935,2026-11-16 03:29:00,77.2,-118.06,88.43,-25.47,24.26,-12.45,Traffic_Horn,High
+282,Manjushree More Bus Stand,Commercial,22.05742,88.07802,2026-11-18 20:48:00,89.4,-94.46,86.52,-18.24,28.17,-10.99,Traffic_Horn,Critical
+283,Haldia Township Market,Commercial,22.06272,88.08277,2026-11-15 20:04:00,68.0,-124.56,86.45,-17.6,23.68,-9.62,Traffic_Horn,Moderate
+284,Ranichak Flyover Construction,Industrial,22.04013,88.09794,2026-11-17 00:15:00,84.6,-81.24,102.31,-20.95,25.39,-13.47,Traffic_Horn,High
+285,Haldia Petrochemicals Sector,Industrial,22.04548,88.10964,2026-11-17 12:22:00,83.9,-98.05,91.66,-25.35,27.96,-12.33,Heavy_Machinery,High
+286,Haldia Institute of Technology Campus,Silence_Zone,22.0505,88.07277,2026-11-21 19:01:00,57.2,-269.03,28.96,-2.75,10.54,-3.57,Ambient_Calm,Moderate
+287,City Centre Mall Junction,Commercial,22.05354,88.07787,2026-11-18 11:00:00,81.2,-102.17,81.08,-22.2,25.66,-13.7,Traffic_Horn,High
+288,Haldia Township Market,Commercial,22.0612,88.08212,2026-11-19 07:30:00,45.6,-265.68,42.9,-4.89,4.6,-4.02,Ambient_Calm,Safe
+289,Haldia Petrochemicals Sector,Industrial,22.0481,88.11048,2026-11-15 18:01:00,90.6,-85.98,103.04,-26.18,35.17,-13.89,Heavy_Machinery,Critical
+290,Durgachak Crossing,Commercial,22.0674,88.11789,2026-11-19 22:51:00,88.9,-106.49,90.83,-23.05,26.67,-11.88,Traffic_Horn,Critical
+291,Haldia Petrochemicals Sector,Industrial,22.04637,88.10863,2026-11-17 04:26:00,82.9,-86.36,111.16,-30.46,36.61,-16.37,Construction_Drilling,High
+292,Sutahata Road Residential,Residential,22.07782,88.12589,2026-11-20 16:50:00,69.8,-176.4,73.72,-12.81,17.3,-6.06,Crowd_Speech,Moderate
+293,Haldia Institute of Technology Campus,Silence_Zone,22.0527,88.07231,2026-11-18 06:02:00,45.3,-274.72,48.85,-0.92,7.46,-1.35,Ambient_Calm,Safe
+294,Chiranjibpur Market Area,Commercial,22.0361,88.0796,2026-11-19 15:20:00,74.4,-122.16,62.75,-17.59,17.62,-8.64,Crowd_Speech,High
+295,Haldia Township Market,Commercial,22.06319,88.08334,2026-11-18 10:07:00,63.4,-138.44,71.53,-11.95,12.23,-7.18,Crowd_Speech,Moderate
+296,Haldia Institute of Technology Campus,Silence_Zone,22.05221,88.07327,2026-11-20 19:22:00,51.2,-231.34,38.43,-3.29,12.02,-1.46,Ambient_Calm,Safe
+297,Haldia Dock Complex Gate,Industrial,22.0302,88.05954,2026-11-15 08:08:00,87.2,-87.08,100.6,-23.27,28.33,-12.92,Heavy_Machinery,Critical
+298,Haldia Township Market,Commercial,22.06322,88.0822,2026-11-20 22:25:00,59.1,-101.28,79.75,-13.16,22.42,-8.72,Crowd_Speech,Moderate
+299,City Centre Mall Junction,Commercial,22.05343,88.07948,2026-11-17 04:13:00,71.9,-80.75,92.99,-20.25,23.96,-11.66,Traffic_Horn,High
+300,Durgachak Crossing,Commercial,22.0661,88.11813,2026-11-17 23:32:00,63.2,-139.14,79.54,-8.65,16.73,-6.34,Crowd_Speech,Moderate
+301,Ranichak Flyover Construction,Industrial,22.04159,88.09354,2026-11-19 11:18:00,86.9,-106.31,91.16,-22.11,29.57,-14.15,Heavy_Machinery,Critical
+302,Haldia Institute of Technology Campus,Silence_Zone,22.05123,88.0701,2026-11-17 23:04:00,46.2,-250.11,39.35,-4.19,10.55,-1.71,Ambient_Calm,Safe
+303,Haldia Township Market,Commercial,22.06108,88.08234,2026-11-21 09:28:00,87.3,-107.35,81.26,-19.75,25.19,-12.82,Traffic_Horn,Critical
+304,Sutahata Road Residential,Residential,22.07743,88.12535,2026-11-15 22:55:00,83.1,-76.6,88.84,-21.94,21.06,-11.67,Traffic_Horn,High
+305,Haldia Dock Complex Gate,Industrial,22.02859,88.06187,2026-11-18 11:01:00,91.1,-82.39,111.25,-29.83,36.21,-17.23,Construction_Drilling,Critical
+306,BC Roy Hospital Road,Silence_Zone,22.05917,88.07143,2026-11-20 20:55:00,83.4,-108.09,94.47,-20.9,24.31,-10.41,Traffic_Horn,High
+307,City Centre Mall Junction,Commercial,22.0574,88.07791,2026-11-16 14:36:00,60.2,-153.7,74.7,-14.57,17.67,-8.15,Crowd_Speech,Moderate
+308,Chiranjibpur Market Area,Commercial,22.03838,88.07904,2026-11-15 18:37:00,76.3,-155.93,71.57,-15.55,12.69,-8.99,Crowd_Speech,High
+309,BC Roy Hospital Road,Silence_Zone,22.05769,88.0736,2026-11-18 22:36:00,60.4,-191.55,74.57,-11.09,16.61,-7.68,Crowd_Speech,Moderate
+310,Ranichak Flyover Construction,Industrial,22.03693,88.09543,2026-11-16 06:07:00,88.7,-91.37,96.86,-24.63,33.0,-13.18,Heavy_Machinery,Critical
+311,Sutahata Road Residential,Residential,22.08076,88.12296,2026-11-15 18:05:00,63.5,-148.81,84.65,-18.2,23.2,-7.64,Crowd_Speech,Moderate
+312,Haldia Petrochemicals Sector,Industrial,22.04927,88.10981,2026-11-15 09:44:00,84.7,-95.49,94.42,-30.76,30.02,-14.98,Heavy_Machinery,High
+313,Haldia Petrochemicals Sector,Industrial,22.04778,88.1095,2026-11-19 23:02:00,47.9,-228.51,37.86,-5.79,11.43,-2.26,Ambient_Calm,Safe
+314,Chiranjibpur Market Area,Commercial,22.03502,88.07672,2026-11-19 07:54:00,68.5,-154.05,71.24,-13.62,11.94,-4.51,Crowd_Speech,Moderate
+315,Ranichak Flyover Construction,Industrial,22.04484,88.09735,2026-11-16 13:42:00,81.3,-91.71,91.15,-26.67,28.46,-13.8,Heavy_Machinery,High
+316,Manjushree More Bus Stand,Commercial,22.05903,88.08016,2026-11-22 05:56:00,70.7,-117.62,96.28,-24.0,25.59,-10.42,Traffic_Horn,High
+317,BC Roy Hospital Road,Silence_Zone,22.06101,88.07427,2026-11-19 02:35:00,49.1,-249.99,37.06,-3.54,9.05,-2.59,Ambient_Calm,Safe
+318,City Centre Mall Junction,Commercial,22.05332,88.07883,2026-11-20 04:28:00,67.0,-91.02,85.26,-18.41,20.71,-12.84,Traffic_Horn,Moderate
+319,Haldia Petrochemicals Sector,Industrial,22.0461,88.10606,2026-11-19 16:22:00,92.1,-86.41,105.84,-25.0,36.66,-20.84,Construction_Drilling,Critical
+320,City Centre Mall Junction,Commercial,22.05614,88.08194,2026-11-18 22:28:00,73.4,-132.91,98.24,-17.4,31.18,-11.18,Traffic_Horn,High
+321,Ranichak Flyover Construction,Industrial,22.04148,88.09604,2026-11-16 18:16:00,85.0,-115.81,78.98,-20.05,21.9,-16.06,Traffic_Horn,Critical
+322,Haldia Township Market,Commercial,22.06447,88.08426,2026-11-20 00:14:00,67.9,-135.07,82.06,-17.27,23.84,-4.46,Crowd_Speech,Moderate
+323,Haldia Dock Complex Gate,Industrial,22.02592,88.06394,2026-11-20 16:45:00,81.4,-109.2,88.03,-19.37,28.22,-9.23,Traffic_Horn,High
+324,Durgachak Crossing,Commercial,22.06545,88.11941,2026-11-21 01:36:00,74.1,-133.61,87.75,-19.01,23.55,-11.23,Traffic_Horn,High
+325,Haldia Petrochemicals Sector,Industrial,22.04519,88.11107,2026-11-16 05:29:00,81.3,-76.75,95.07,-16.83,24.83,-12.02,Heavy_Machinery,High
+326,Manjushree More Bus Stand,Commercial,22.0576,88.08108,2026-11-18 02:51:00,89.0,-66.28,107.87,-31.19,39.52,-14.61,Construction_Drilling,Critical
+327,Ranichak Flyover Construction,Industrial,22.04218,88.09369,2026-11-19 07:54:00,91.7,-102.95,84.16,-22.23,27.37,-13.1,Heavy_Machinery,Critical
+328,City Centre Mall Junction,Commercial,22.05278,88.08058,2026-11-16 19:33:00,62.1,-161.67,72.21,-14.46,20.13,-2.22,Crowd_Speech,Moderate
+329,Haldia Institute of Technology Campus,Silence_Zone,22.04973,88.07389,2026-11-16 15:05:00,43.7,-264.52,39.16,-5.8,10.12,-1.63,Ambient_Calm,Safe
+330,Haldia Institute of Technology Campus,Silence_Zone,22.05232,88.07261,2026-11-20 12:44:00,56.5,-270.13,33.5,-2.11,11.05,-2.84,Ambient_Calm,Moderate
+331,BC Roy Hospital Road,Silence_Zone,22.05692,88.07502,2026-11-16 09:24:00,50.6,-233.72,45.42,-2.2,8.31,-0.85,Ambient_Calm,Safe
+332,Durgachak Crossing,Commercial,22.06625,88.11956,2026-11-18 01:19:00,78.6,-159.13,64.75,-13.23,22.13,-3.1,Crowd_Speech,High
+333,Sutahata Road Residential,Residential,22.08016,88.12471,2026-11-17 02:17:00,38.9,-241.64,46.94,-7.75,14.17,-1.33,Ambient_Calm,Safe
+334,Kshudiram Nagar Colony,Residential,22.05945,88.09064,2026-11-16 09:32:00,53.3,-252.19,45.07,-4.11,7.22,-0.81,Ambient_Calm,Safe
+335,Chiranjibpur Market Area,Commercial,22.03593,88.07733,2026-11-21 03:44:00,60.8,-155.88,61.37,-13.43,10.77,-8.43,Crowd_Speech,Moderate
+336,Kshudiram Nagar Colony,Residential,22.06277,88.09112,2026-11-21 02:35:00,35.0,-274.1,36.78,-3.64,8.9,-2.39,Ambient_Calm,Safe
+337,Haldia Petrochemicals Sector,Industrial,22.04898,88.11091,2026-11-19 11:46:00,87.7,-99.57,97.78,-25.82,35.56,-11.83,Heavy_Machinery,Critical
+338,Haldia Petrochemicals Sector,Industrial,22.04552,88.10666,2026-11-21 11:07:00,76.1,-141.94,58.6,-16.07,17.74,-7.34,Crowd_Speech,High
+339,Sutahata Road Residential,Residential,22.08056,88.12169,2026-11-17 18:22:00,86.4,-83.15,102.63,-21.63,25.97,-10.35,Traffic_Horn,Critical
+340,Durgachak Crossing,Commercial,22.06809,88.11697,2026-11-15 13:21:00,87.6,-91.81,109.84,-28.96,29.27,-18.28,Construction_Drilling,Critical
+341,Durgachak Crossing,Commercial,22.0678,88.11777,2026-11-15 20:21:00,49.5,-241.49,39.86,-6.75,7.04,-0.37,Ambient_Calm,Safe
+342,Haldia Institute of Technology Campus,Silence_Zone,22.05007,88.0717,2026-11-22 04:03:00,60.3,-174.99,66.56,-16.12,15.32,-7.19,Crowd_Speech,Moderate
+343,Haldia Dock Complex Gate,Industrial,22.02917,88.06285,2026-11-17 09:36:00,88.5,-86.54,93.72,-24.1,28.35,-13.53,Heavy_Machinery,Critical
+344,Haldia Institute of Technology Campus,Silence_Zone,22.05062,88.07118,2026-11-19 04:33:00,44.2,-235.28,50.31,-7.53,8.05,-1.09,Ambient_Calm,Safe
+345,BC Roy Hospital Road,Silence_Zone,22.05791,88.07366,2026-11-15 15:48:00,79.8,-95.95,88.3,-24.4,27.67,-7.07,Traffic_Horn,High
+346,BC Roy Hospital Road,Silence_Zone,22.05834,88.07604,2026-11-20 11:00:00,40.9,-233.38,46.93,-8.14,5.04,-3.85,Ambient_Calm,Safe
+347,Haldia Dock Complex Gate,Industrial,22.02836,88.06108,2026-11-16 10:09:00,90.3,-68.51,104.29,-30.88,38.62,-18.57,Construction_Drilling,Critical
+348,Haldia Petrochemicals Sector,Industrial,22.04656,88.10757,2026-11-18 04:06:00,84.8,-66.04,97.91,-23.86,29.43,-14.93,Heavy_Machinery,High
+349,Durgachak Crossing,Commercial,22.06813,88.12006,2026-11-16 15:58:00,75.3,-159.64,89.09,-16.67,21.47,-6.44,Crowd_Speech,High
+350,Ranichak Flyover Construction,Industrial,22.04195,88.09488,2026-11-21 22:43:00,92.6,-79.06,94.06,-23.9,30.99,-14.23,Heavy_Machinery,Critical
+351,Chiranjibpur Market Area,Commercial,22.03817,88.07618,2026-11-17 07:22:00,78.9,-74.91,95.22,-16.2,22.5,-11.04,Traffic_Horn,High
+352,Chiranjibpur Market Area,Commercial,22.03415,88.08124,2026-11-17 06:07:00,64.2,-170.83,70.32,-6.88,11.59,-9.09,Crowd_Speech,Moderate
+353,Sutahata Road Residential,Residential,22.07663,88.12291,2026-11-16 14:20:00,58.3,-229.49,45.41,-6.21,10.08,-2.06,Ambient_Calm,Moderate
+354,Haldia Dock Complex Gate,Industrial,22.02857,88.06104,2026-11-21 21:22:00,92.7,-84.24,98.78,-20.33,26.39,-13.55,Heavy_Machinery,Critical
+355,Durgachak Crossing,Commercial,22.06581,88.11935,2026-11-21 23:53:00,74.5,-99.52,87.37,-22.21,22.49,-11.03,Traffic_Horn,High
+356,BC Roy Hospital Road,Silence_Zone,22.05938,88.07768,2026-11-20 03:16:00,46.7,-275.82,40.72,-8.26,10.77,-2.88,Ambient_Calm,Safe
+357,Haldia Dock Complex Gate,Industrial,22.03027,88.06193,2026-11-20 05:52:00,86.1,-64.91,100.64,-31.9,34.3,-17.97,Construction_Drilling,Critical
+358,Haldia Dock Complex Gate,Industrial,22.03152,88.05915,2026-11-16 16:28:00,83.2,-85.6,86.81,-23.76,27.49,-15.69,Heavy_Machinery,High
+359,Haldia Petrochemicals Sector,Industrial,22.04442,88.11042,2026-11-16 01:51:00,80.0,-76.01,105.47,-22.11,30.84,-13.22,Heavy_Machinery,High
+360,Manjushree More Bus Stand,Commercial,22.05795,88.08251,2026-11-18 12:32:00,80.2,-97.69,86.16,-21.52,24.5,-9.47,Traffic_Horn,High
+361,Chiranjibpur Market Area,Commercial,22.03665,88.07843,2026-11-20 23:44:00,71.6,-127.7,92.36,-19.97,27.51,-12.25,Traffic_Horn,High
+362,Ranichak Flyover Construction,Industrial,22.04094,88.09514,2026-11-21 11:39:00,90.7,-97.86,97.92,-19.94,29.56,-15.55,Heavy_Machinery,Critical
+363,Manjushree More Bus Stand,Commercial,22.05864,88.08082,2026-11-21 18:47:00,87.9,-103.36,91.79,-19.25,22.62,-9.62,Traffic_Horn,Critical
+364,BC Roy Hospital Road,Silence_Zone,22.05759,88.07506,2026-11-17 06:37:00,48.4,-247.59,38.66,0.76,12.15,-1.82,Ambient_Calm,Safe
+365,Ranichak Flyover Construction,Industrial,22.04181,88.09623,2026-11-18 00:32:00,83.9,-75.67,97.8,-28.28,33.84,-18.38,Construction_Drilling,High
+366,Chiranjibpur Market Area,Commercial,22.03616,88.07927,2026-11-19 13:41:00,82.7,-111.95,86.64,-18.56,26.39,-10.32,Traffic_Horn,High
+367,Haldia Township Market,Commercial,22.06156,88.08357,2026-11-20 22:21:00,67.6,-143.4,72.62,-13.98,22.17,-7.35,Crowd_Speech,Moderate
+368,Chiranjibpur Market Area,Commercial,22.03636,88.07808,2026-11-19 00:17:00,78.4,-115.91,103.91,-19.76,28.33,-11.43,Traffic_Horn,High
+369,BC Roy Hospital Road,Silence_Zone,22.05721,88.07497,2026-11-21 00:27:00,45.4,-251.49,38.19,-6.16,10.99,-2.91,Ambient_Calm,Safe
+370,Haldia Institute of Technology Campus,Silence_Zone,22.05051,88.07238,2026-11-20 01:47:00,47.5,-231.79,41.39,-3.77,10.67,-3.57,Ambient_Calm,Safe
+371,Haldia Dock Complex Gate,Industrial,22.02829,88.05931,2026-11-18 00:38:00,72.3,-105.81,85.36,-27.25,27.73,-11.41,Traffic_Horn,High
+372,City Centre Mall Junction,Commercial,22.0569,88.07863,2026-11-20 18:31:00,80.0,-98.36,90.21,-18.98,21.98,-9.55,Traffic_Horn,High
+373,Haldia Petrochemicals Sector,Industrial,22.04799,88.10802,2026-11-16 07:51:00,82.9,-56.22,98.83,-16.79,31.82,-14.29,Heavy_Machinery,High
+374,Haldia Institute of Technology Campus,Silence_Zone,22.05129,88.07265,2026-11-20 04:24:00,39.2,-237.29,40.45,-4.61,12.36,-0.9,Ambient_Calm,Safe
+375,Manjushree More Bus Stand,Commercial,22.05904,88.08082,2026-11-17 03:41:00,74.4,-158.32,81.68,-13.41,17.26,-4.49,Crowd_Speech,High
+376,BC Roy Hospital Road,Silence_Zone,22.05722,88.07601,2026-11-20 18:22:00,72.1,-180.76,74.45,-15.3,13.03,-8.13,Crowd_Speech,High
+377,BC Roy Hospital Road,Silence_Zone,22.05609,88.07474,2026-11-18 18:37:00,49.2,-281.63,46.98,-5.13,10.16,-0.98,Ambient_Calm,Safe
+378,Haldia Petrochemicals Sector,Industrial,22.04864,88.1084,2026-11-20 08:05:00,61.1,-168.29,64.18,-15.08,16.65,-6.68,Crowd_Speech,Moderate
+379,Kshudiram Nagar Colony,Residential,22.05906,88.0871,2026-11-21 23:37:00,77.8,-110.55,84.17,-20.26,23.89,-10.87,Traffic_Horn,High
+380,Haldia Institute of Technology Campus,Silence_Zone,22.05041,88.07161,2026-11-15 15:45:00,49.7,-251.11,47.86,-4.48,15.54,-3.16,Ambient_Calm,Safe
+381,Haldia Dock Complex Gate,Industrial,22.02773,88.05985,2026-11-16 13:01:00,94.4,-99.4,93.66,-26.36,27.73,-12.57,Heavy_Machinery,Critical
+382,Haldia Township Market,Commercial,22.06213,88.08311,2026-11-21 07:58:00,65.4,-139.08,71.62,-12.92,15.65,-5.09,Crowd_Speech,Moderate
+383,BC Roy Hospital Road,Silence_Zone,22.05753,88.074,2026-11-17 03:28:00,76.8,-91.93,81.5,-23.6,20.29,-9.22,Traffic_Horn,High
+384,Ranichak Flyover Construction,Industrial,22.04201,88.09679,2026-11-19 14:29:00,83.7,-105.02,93.7,-15.12,24.91,-10.16,Traffic_Horn,High
+385,Sutahata Road Residential,Residential,22.07717,88.12492,2026-11-18 10:33:00,53.4,-292.52,32.45,-5.3,8.4,-2.05,Ambient_Calm,Safe
+386,Manjushree More Bus Stand,Commercial,22.05865,88.08127,2026-11-16 19:03:00,65.8,-149.3,68.16,-16.03,17.98,-7.59,Crowd_Speech,Moderate
+387,Kshudiram Nagar Colony,Residential,22.06121,88.08858,2026-11-18 04:12:00,72.7,-131.22,69.14,-18.47,16.51,-7.6,Crowd_Speech,High
+388,Haldia Township Market,Commercial,22.06199,88.08266,2026-11-16 17:48:00,85.0,-106.23,105.07,-20.32,22.63,-11.03,Traffic_Horn,Critical
+389,Sutahata Road Residential,Residential,22.0762,88.12371,2026-11-18 11:06:00,60.2,-257.06,45.74,-7.43,9.11,-1.44,Ambient_Calm,Moderate
+390,Haldia Township Market,Commercial,22.06291,88.08457,2026-11-20 20:56:00,89.4,-117.11,92.04,-19.24,19.51,-9.63,Traffic_Horn,Critical
+391,City Centre Mall Junction,Commercial,22.05544,88.07977,2026-11-21 17:44:00,81.3,-165.74,85.73,-14.53,22.64,-9.73,Crowd_Speech,High
+392,Ranichak Flyover Construction,Industrial,22.04165,88.09783,2026-11-18 03:45:00,78.4,-88.18,90.36,-24.64,22.88,-12.5,Heavy_Machinery,High
+393,Haldia Dock Complex Gate,Industrial,22.02717,88.05732,2026-11-21 17:55:00,103.1,-66.5,109.21,-27.03,28.57,-16.45,Construction_Drilling,Critical
+394,Kshudiram Nagar Colony,Residential,22.06163,88.08712,2026-11-19 17:27:00,73.6,-160.85,84.91,-11.39,11.49,-5.64,Crowd_Speech,High
+395,Haldia Institute of Technology Campus,Silence_Zone,22.04841,88.07208,2026-11-17 09:29:00,53.6,-235.32,37.12,-9.52,9.17,-0.99,Ambient_Calm,Safe
+396,Sutahata Road Residential,Residential,22.08056,88.12235,2026-11-15 08:22:00,51.7,-268.35,55.2,-3.3,8.75,-2.51,Ambient_Calm,Safe
+397,Durgachak Crossing,Commercial,22.06822,88.11925,2026-11-18 09:17:00,80.5,-77.53,89.3,-18.35,22.68,-10.66,Traffic_Horn,High
+398,BC Roy Hospital Road,Silence_Zone,22.05706,88.07446,2026-11-21 12:57:00,51.0,-253.61,43.31,-4.1,11.47,-0.45,Ambient_Calm,Safe
+399,Kshudiram Nagar Colony,Residential,22.06027,88.08581,2026-11-19 23:15:00,35.0,-249.3,31.82,-4.31,8.9,-1.39,Ambient_Calm,Safe
+400,Manjushree More Bus Stand,Commercial,22.06209,88.08034,2026-11-20 04:44:00,74.3,-91.94,95.05,-23.17,24.96,-10.99,Traffic_Horn,High
+401,Haldia Institute of Technology Campus,Silence_Zone,22.0513,88.07175,2026-11-21 04:49:00,41.0,-252.3,48.68,-7.02,7.64,-2.42,Ambient_Calm,Safe
+402,Haldia Petrochemicals Sector,Industrial,22.04665,88.10581,2026-11-20 21:19:00,96.3,-75.64,101.89,-31.22,34.88,-15.54,Construction_Drilling,Critical
+403,Manjushree More Bus Stand,Commercial,22.05772,88.0818,2026-11-15 18:17:00,74.9,-121.09,91.28,-15.6,23.82,-12.46,Traffic_Horn,High
+404,City Centre Mall Junction,Commercial,22.05805,88.07706,2026-11-18 08:57:00,63.6,-152.0,65.36,-14.33,23.59,-5.76,Crowd_Speech,Moderate
+405,City Centre Mall Junction,Commercial,22.05549,88.08049,2026-11-18 16:37:00,77.6,-90.61,92.1,-21.12,24.43,-12.23,Traffic_Horn,High
+406,Haldia Petrochemicals Sector,Industrial,22.04495,88.10846,2026-11-21 21:14:00,87.4,-74.26,89.83,-23.91,33.34,-15.79,Heavy_Machinery,Critical
+407,Haldia Dock Complex Gate,Industrial,22.02788,88.06262,2026-11-20 07:58:00,84.2,-70.88,96.81,-21.9,30.2,-12.37,Heavy_Machinery,High
+408,Durgachak Crossing,Commercial,22.06851,88.1178,2026-11-15 18:39:00,92.4,-74.47,89.97,-25.44,29.04,-11.23,Heavy_Machinery,Critical
+409,Sutahata Road Residential,Residential,22.07897,88.12421,2026-11-17 20:14:00,47.1,-256.68,39.11,-5.26,9.18,-0.43,Ambient_Calm,Safe
+410,Durgachak Crossing,Commercial,22.06493,88.11715,2026-11-19 18:16:00,76.1,-143.24,81.69,-14.74,14.15,-4.64,Crowd_Speech,High
+411,Manjushree More Bus Stand,Commercial,22.0621,88.07989,2026-11-16 02:23:00,77.1,-100.78,87.12,-25.4,26.68,-15.89,Heavy_Machinery,High
+412,Haldia Dock Complex Gate,Industrial,22.02806,88.06323,2026-11-15 15:32:00,92.7,-55.68,97.07,-27.9,35.2,-13.66,Construction_Drilling,Critical
+413,Haldia Dock Complex Gate,Industrial,22.02724,88.06232,2026-11-19 22:11:00,77.3,-123.93,84.25,-19.55,29.89,-10.0,Traffic_Horn,High
+414,Manjushree More Bus Stand,Commercial,22.06173,88.083,2026-11-16 01:33:00,66.1,-180.72,73.01,-13.71,19.02,-7.85,Crowd_Speech,Moderate
+415,Kshudiram Nagar Colony,Residential,22.06073,88.08596,2026-11-18 01:02:00,78.5,-81.06,91.29,-19.63,19.94,-15.15,Traffic_Horn,High
+416,Chiranjibpur Market Area,Commercial,22.03803,88.07857,2026-11-20 02:37:00,78.5,-98.69,85.71,-21.75,21.94,-13.66,Traffic_Horn,High
+417,Haldia Township Market,Commercial,22.06442,88.08315,2026-11-21 05:25:00,75.8,-122.39,87.82,-22.38,18.56,-11.95,Traffic_Horn,High
+418,Ranichak Flyover Construction,Industrial,22.04105,88.09686,2026-11-16 05:01:00,81.4,-65.57,102.03,-22.37,31.39,-13.69,Heavy_Machinery,High
+419,Sutahata Road Residential,Residential,22.07826,88.1254,2026-11-18 00:56:00,85.8,-92.34,103.81,-29.78,37.83,-17.02,Construction_Drilling,Critical
+420,Kshudiram Nagar Colony,Residential,22.06196,88.08908,2026-11-16 12:12:00,61.6,-166.33,72.94,-15.5,19.73,-12.34,Crowd_Speech,Moderate
+421,Ranichak Flyover Construction,Industrial,22.04108,88.09704,2026-11-19 11:42:00,85.4,-103.17,97.88,-20.92,30.0,-12.89,Heavy_Machinery,Critical
+422,Haldia Institute of Technology Campus,Silence_Zone,22.04992,88.07214,2026-11-21 02:49:00,48.1,-240.54,53.92,0.29,7.26,-2.24,Ambient_Calm,Safe
+423,Haldia Institute of Technology Campus,Silence_Zone,22.04962,88.07165,2026-11-16 13:00:00,54.9,-264.76,38.42,-6.87,8.07,-3.81,Ambient_Calm,Safe
+424,Chiranjibpur Market Area,Commercial,22.03778,88.07868,2026-11-16 11:09:00,90.1,-117.95,92.54,-22.56,22.83,-11.82,Traffic_Horn,Critical
+425,Ranichak Flyover Construction,Industrial,22.03684,88.09629,2026-11-20 05:54:00,88.9,-70.09,101.96,-33.8,36.58,-16.25,Construction_Drilling,Critical
+426,City Centre Mall Junction,Commercial,22.05466,88.07787,2026-11-19 20:54:00,80.9,-98.72,95.63,-14.38,30.38,-10.98,Traffic_Horn,High
+427,Ranichak Flyover Construction,Industrial,22.04111,88.09614,2026-11-20 08:51:00,78.9,-114.67,87.17,-21.71,25.74,-12.1,Traffic_Horn,High
+428,Chiranjibpur Market Area,Commercial,22.03572,88.07905,2026-11-21 21:33:00,88.8,-102.93,102.27,-19.51,23.16,-9.18,Traffic_Horn,Critical
+429,Haldia Petrochemicals Sector,Industrial,22.04794,88.11049,2026-11-18 10:38:00,89.0,-90.99,103.84,-26.24,28.57,-11.73,Heavy_Machinery,Critical
+430,BC Roy Hospital Road,Silence_Zone,22.05837,88.07516,2026-11-15 14:28:00,54.6,-279.43,34.14,-4.23,7.74,-2.69,Ambient_Calm,Safe
+431,Haldia Institute of Technology Campus,Silence_Zone,22.0516,88.0735,2026-11-17 17:17:00,78.5,-116.5,98.2,-20.41,24.81,-11.04,Traffic_Horn,High
+432,Sutahata Road Residential,Residential,22.07686,88.12475,2026-11-18 23:20:00,36.3,-269.66,47.8,-2.9,12.54,-2.49,Ambient_Calm,Safe
+433,BC Roy Hospital Road,Silence_Zone,22.05981,88.07825,2026-11-18 18:25:00,53.8,-230.09,39.7,-8.21,12.35,-3.7,Ambient_Calm,Safe
+434,Ranichak Flyover Construction,Industrial,22.04148,88.09348,2026-11-18 21:15:00,77.7,-88.99,95.1,-27.36,26.27,-14.68,Heavy_Machinery,High
+435,Haldia Petrochemicals Sector,Industrial,22.04409,88.10892,2026-11-19 04:36:00,83.1,-70.5,106.75,-28.6,34.89,-16.63,Construction_Drilling,High
+436,Chiranjibpur Market Area,Commercial,22.0356,88.07795,2026-11-20 23:20:00,83.7,-138.89,89.58,-21.41,24.13,-12.41,Traffic_Horn,High
+437,Manjushree More Bus Stand,Commercial,22.05849,88.07906,2026-11-20 23:53:00,63.2,-164.66,98.29,-18.19,13.75,-5.63,Crowd_Speech,Moderate
+438,Durgachak Crossing,Commercial,22.06853,88.11904,2026-11-17 03:07:00,73.6,-112.64,92.46,-20.92,27.87,-10.65,Traffic_Horn,High
+439,Manjushree More Bus Stand,Commercial,22.06335,88.0819,2026-11-20 15:03:00,58.9,-118.11,74.73,-14.03,20.67,-6.28,Crowd_Speech,Moderate
+440,Haldia Institute of Technology Campus,Silence_Zone,22.05113,88.07371,2026-11-21 05:58:00,43.0,-241.45,40.25,-5.31,11.55,-1.02,Ambient_Calm,Safe
+441,Manjushree More Bus Stand,Commercial,22.05904,88.08055,2026-11-16 02:11:00,78.7,-106.23,92.84,-21.2,26.22,-10.11,Traffic_Horn,High
+442,Manjushree More Bus Stand,Commercial,22.05771,88.08288,2026-11-22 01:19:00,57.4,-138.44,71.96,-12.31,19.37,-6.1,Crowd_Speech,Moderate
+443,Manjushree More Bus Stand,Commercial,22.0585,88.07923,2026-11-18 22:56:00,83.0,-126.1,87.72,-17.2,26.29,-14.24,Traffic_Horn,High
+444,Manjushree More Bus Stand,Commercial,22.06044,88.08288,2026-11-20 11:32:00,71.3,-158.77,72.81,-15.4,16.12,-5.41,Crowd_Speech,High
+445,Haldia Petrochemicals Sector,Industrial,22.04671,88.10894,2026-11-16 12:40:00,93.5,-81.76,89.18,-22.43,27.07,-13.98,Heavy_Machinery,Critical
+446,Haldia Dock Complex Gate,Industrial,22.02978,88.06183,2026-11-21 17:44:00,56.6,-141.14,80.35,-18.77,21.81,-8.46,Crowd_Speech,Moderate
+447,Manjushree More Bus Stand,Commercial,22.06047,88.08227,2026-11-16 19:31:00,87.1,-104.06,86.14,-20.69,26.47,-10.16,Traffic_Horn,Critical
+448,Kshudiram Nagar Colony,Residential,22.06045,88.08651,2026-11-20 20:49:00,54.8,-267.24,43.94,-5.09,5.5,-0.97,Ambient_Calm,Safe
+449,Haldia Township Market,Commercial,22.06149,88.08492,2026-11-16 04:02:00,73.0,-91.5,93.81,-23.32,25.79,-12.74,Heavy_Machinery,High
+450,City Centre Mall Junction,Commercial,22.05579,88.0791,2026-11-18 19:47:00,80.3,-104.78,85.82,-17.63,26.1,-7.16,Traffic_Horn,High
+451,BC Roy Hospital Road,Silence_Zone,22.05747,88.07502,2026-11-17 21:19:00,47.5,-237.81,44.23,-0.14,13.15,-0.76,Ambient_Calm,Safe
+452,Ranichak Flyover Construction,Industrial,22.04081,88.09354,2026-11-18 13:26:00,72.6,-116.31,100.67,-21.47,23.09,-11.72,Traffic_Horn,High
+453,BC Roy Hospital Road,Silence_Zone,22.05783,88.07471,2026-11-20 09:16:00,66.5,-209.6,64.47,-12.98,20.41,-7.34,Crowd_Speech,Moderate
+454,Durgachak Crossing,Commercial,22.06776,88.11938,2026-11-18 01:47:00,64.7,-150.08,83.84,-10.81,21.05,-8.94,Crowd_Speech,Moderate
+455,City Centre Mall Junction,Commercial,22.05329,88.07974,2026-11-20 08:19:00,80.7,-101.35,89.59,-22.08,24.04,-12.32,Traffic_Horn,High
+456,Haldia Township Market,Commercial,22.06488,88.08332,2026-11-21 13:58:00,68.5,-148.03,59.39,-13.14,15.72,-6.09,Crowd_Speech,Moderate
+457,Haldia Petrochemicals Sector,Industrial,22.04503,88.11093,2026-11-16 01:24:00,90.6,-64.36,100.08,-28.17,35.55,-19.51,Construction_Drilling,Critical
+458,Manjushree More Bus Stand,Commercial,22.06073,88.08288,2026-11-21 09:54:00,70.5,-108.67,73.91,-16.76,21.38,-6.55,Crowd_Speech,High
+459,Haldia Institute of Technology Campus,Silence_Zone,22.05103,88.07407,2026-11-16 15:52:00,50.9,-258.29,43.48,-6.68,10.38,-2.13,Ambient_Calm,Safe
+460,Durgachak Crossing,Commercial,22.0661,88.1175,2026-11-18 06:30:00,73.8,-138.71,79.99,-9.52,19.15,-6.95,Crowd_Speech,High
+461,Manjushree More Bus Stand,Commercial,22.06073,88.07757,2026-11-20 21:13:00,56.4,-264.39,51.84,-5.36,11.88,-2.47,Ambient_Calm,Moderate
+462,Manjushree More Bus Stand,Commercial,22.05846,88.0799,2026-11-20 00:35:00,73.9,-112.62,66.45,-13.31,16.99,-6.97,Crowd_Speech,High
+463,Manjushree More Bus Stand,Commercial,22.05617,88.07725,2026-11-16 05:12:00,83.1,-94.5,84.69,-19.93,22.39,-12.39,Traffic_Horn,High
+464,Haldia Institute of Technology Campus,Silence_Zone,22.04879,88.06759,2026-11-22 02:27:00,39.0,-253.01,35.8,-5.02,7.92,0.21,Ambient_Calm,Safe
+465,Durgachak Crossing,Commercial,22.06682,88.11833,2026-11-17 10:03:00,84.9,-98.39,92.35,-27.84,20.8,-9.76,Traffic_Horn,High
+466,Haldia Township Market,Commercial,22.06187,88.08584,2026-11-15 11:28:00,62.3,-128.9,79.92,-11.16,21.61,-4.38,Crowd_Speech,Moderate
+467,Haldia Dock Complex Gate,Industrial,22.02853,88.05978,2026-11-16 03:56:00,79.8,-88.18,84.95,-22.58,22.54,-13.61,Traffic_Horn,High
+468,Manjushree More Bus Stand,Commercial,22.05889,88.08247,2026-11-19 06:31:00,74.2,-133.41,70.38,-14.13,19.79,-4.91,Crowd_Speech,High
+469,Haldia Township Market,Commercial,22.06317,88.08197,2026-11-16 05:36:00,75.1,-102.96,85.69,-20.43,25.21,-12.07,Traffic_Horn,High
+470,Sutahata Road Residential,Residential,22.07924,88.12482,2026-11-16 21:09:00,65.0,-128.08,73.07,-17.27,24.56,-5.44,Crowd_Speech,Moderate
+471,Durgachak Crossing,Commercial,22.06724,88.11904,2026-11-20 14:10:00,68.2,-151.02,73.69,-11.84,10.88,-3.4,Crowd_Speech,Moderate
+472,Haldia Institute of Technology Campus,Silence_Zone,22.04918,88.07264,2026-11-22 02:08:00,54.3,-146.1,63.11,-11.99,19.02,-5.48,Crowd_Speech,Safe
+473,Haldia Petrochemicals Sector,Industrial,22.04715,88.10719,2026-11-16 15:37:00,90.0,-95.49,77.95,-23.68,27.95,-12.97,Heavy_Machinery,Critical
+474,Haldia Dock Complex Gate,Industrial,22.03003,88.06202,2026-11-20 03:07:00,83.1,-92.44,97.15,-25.65,30.2,-14.64,Heavy_Machinery,High
+475,Sutahata Road Residential,Residential,22.07893,88.12489,2026-11-20 10:52:00,54.8,-248.85,34.54,-3.98,7.24,-2.15,Ambient_Calm,Safe
+476,Haldia Dock Complex Gate,Industrial,22.03023,88.06097,2026-11-21 05:44:00,61.3,-175.38,60.31,-17.81,26.68,-5.65,Crowd_Speech,Moderate
+477,Durgachak Crossing,Commercial,22.06229,88.11727,2026-11-20 16:30:00,68.5,-159.49,77.78,-13.06,19.39,-6.81,Crowd_Speech,Moderate
+478,Haldia Institute of Technology Campus,Silence_Zone,22.0503,88.07428,2026-11-15 15:55:00,50.4,-259.97,39.7,-7.14,11.86,-2.91,Ambient_Calm,Safe
+479,BC Roy Hospital Road,Silence_Zone,22.06132,88.07725,2026-11-17 05:30:00,43.1,-248.98,35.41,-6.2,14.16,-2.16,Ambient_Calm,Safe
+480,Haldia Dock Complex Gate,Industrial,22.02884,88.06033,2026-11-19 11:25:00,89.5,-87.31,95.87,-22.03,33.21,-13.72,Heavy_Machinery,Critical
+481,Manjushree More Bus Stand,Commercial,22.05869,88.0828,2026-11-17 02:41:00,72.6,-116.01,89.86,-25.37,23.1,-11.69,Traffic_Horn,High
+482,Kshudiram Nagar Colony,Residential,22.06152,88.0886,2026-11-21 04:09:00,43.4,-241.17,37.48,-4.61,10.74,-0.15,Ambient_Calm,Safe
+483,Durgachak Crossing,Commercial,22.06681,88.1172,2026-11-17 22:30:00,88.8,-94.39,90.3,-23.15,21.28,-10.3,Traffic_Horn,Critical
+484,Haldia Dock Complex Gate,Industrial,22.02759,88.05972,2026-11-18 03:39:00,78.8,-105.98,96.0,-19.01,17.97,-11.99,Traffic_Horn,High
+485,Sutahata Road Residential,Residential,22.07769,88.12451,2026-11-17 13:45:00,38.5,-214.22,44.45,-4.19,13.15,0.44,Ambient_Calm,Safe
+486,Durgachak Crossing,Commercial,22.06726,88.12118,2026-11-20 23:46:00,47.2,-239.82,41.85,-4.8,9.01,-2.73,Ambient_Calm,Safe
+487,Haldia Dock Complex Gate,Industrial,22.02932,88.06169,2026-11-21 12:37:00,87.9,-104.59,87.65,-21.47,24.57,-13.95,Heavy_Machinery,Critical
+488,Haldia Township Market,Commercial,22.06277,88.08519,2026-11-17 04:05:00,73.3,-110.91,94.21,-25.21,23.55,-11.56,Traffic_Horn,High
+489,Chiranjibpur Market Area,Commercial,22.03351,88.07791,2026-11-21 22:31:00,77.9,-109.8,91.67,-22.74,28.12,-10.29,Traffic_Horn,High
+490,Sutahata Road Residential,Residential,22.07707,88.12455,2026-11-16 20:41:00,65.5,-109.59,73.93,-11.46,15.12,-9.39,Crowd_Speech,Moderate
+491,Haldia Dock Complex Gate,Industrial,22.02949,88.06277,2026-11-16 18:05:00,75.9,-119.68,93.03,-18.81,23.32,-12.73,Traffic_Horn,High
+492,Manjushree More Bus Stand,Commercial,22.05977,88.08083,2026-11-17 07:43:00,62.7,-151.04,64.38,-12.53,22.66,-10.55,Crowd_Speech,Moderate
+493,Chiranjibpur Market Area,Commercial,22.0356,88.07853,2026-11-19 10:35:00,63.9,-185.38,85.64,-16.88,15.66,-8.43,Crowd_Speech,Moderate
+494,BC Roy Hospital Road,Silence_Zone,22.0594,88.07571,2026-11-15 09:29:00,52.5,-268.9,38.9,-3.25,8.31,-2.24,Ambient_Calm,Safe
+495,City Centre Mall Junction,Commercial,22.05802,88.08054,2026-11-15 09:32:00,93.3,-141.22,88.0,-24.32,23.34,-9.88,Traffic_Horn,Critical
+496,Chiranjibpur Market Area,Commercial,22.03351,88.08073,2026-11-18 14:08:00,87.4,-106.44,97.39,-16.03,24.92,-9.43,Traffic_Horn,Critical
+497,BC Roy Hospital Road,Silence_Zone,22.05701,88.07452,2026-11-19 20:43:00,56.4,-251.83,44.12,-4.65,7.36,-2.05,Ambient_Calm,Moderate
+498,BC Roy Hospital Road,Silence_Zone,22.05962,88.07268,2026-11-17 07:49:00,53.8,-266.02,36.27,-10.44,8.82,-0.59,Ambient_Calm,Safe
+499,Haldia Institute of Technology Campus,Silence_Zone,22.0499,88.0721,2026-11-16 08:09:00,47.4,-236.75,54.28,-3.89,7.88,-2.86,Ambient_Calm,Safe
+500,Chiranjibpur Market Area,Commercial,22.03601,88.07678,2026-11-16 10:41:00,84.4,-108.69,107.09,-18.75,22.49,-11.54,Traffic_Horn,High
+501,Manjushree More Bus Stand,Commercial,22.05736,88.08318,2026-11-18 17:22:00,85.5,-79.05,79.22,-20.35,22.38,-10.42,Traffic_Horn,Critical
+502,Kshudiram Nagar Colony,Residential,22.06102,88.08924,2026-11-15 18:59:00,57.6,-234.31,38.98,-1.92,9.77,-2.23,Ambient_Calm,Moderate
+503,Sutahata Road Residential,Residential,22.07689,88.12537,2026-11-15 09:11:00,49.7,-254.65,46.12,-4.23,10.31,-1.41,Ambient_Calm,Safe
+504,Haldia Petrochemicals Sector,Industrial,22.04645,88.10899,2026-11-19 01:34:00,51.6,-149.63,50.99,-18.86,11.61,-5.31,Crowd_Speech,Safe
+505,Kshudiram Nagar Colony,Residential,22.06243,88.08892,2026-11-16 10:56:00,58.8,-239.54,52.71,-4.05,11.71,-1.79,Ambient_Calm,Moderate
+506,Manjushree More Bus Stand,Commercial,22.05955,88.08285,2026-11-15 17:07:00,87.8,-99.88,89.38,-15.61,23.7,-9.39,Traffic_Horn,Critical
+507,Kshudiram Nagar Colony,Residential,22.06276,88.08812,2026-11-16 21:44:00,91.4,-93.82,100.18,-34.58,37.16,-15.92,Construction_Drilling,Critical
+508,Sutahata Road Residential,Residential,22.07906,88.12601,2026-11-19 21:11:00,48.1,-243.15,41.84,-8.67,12.55,-2.29,Ambient_Calm,Safe
+509,Haldia Township Market,Commercial,22.06213,88.08218,2026-11-17 03:35:00,62.9,-140.01,74.6,-13.49,15.57,-7.3,Crowd_Speech,Moderate
+510,Haldia Institute of Technology Campus,Silence_Zone,22.04907,88.07239,2026-11-18 01:16:00,71.8,-91.55,98.53,-18.68,29.13,-11.07,Traffic_Horn,High
+511,Sutahata Road Residential,Residential,22.07683,88.12628,2026-11-17 14:25:00,42.2,-251.46,41.56,-5.39,11.43,-1.86,Ambient_Calm,Safe
+512,Kshudiram Nagar Colony,Residential,22.05794,88.08806,2026-11-16 14:43:00,72.1,-151.1,75.84,-17.37,16.25,-7.38,Crowd_Speech,High
+513,Haldia Dock Complex Gate,Industrial,22.03134,88.06101,2026-11-17 10:59:00,85.0,-79.37,102.73,-24.6,35.25,-12.6,Heavy_Machinery,Critical
+514,City Centre Mall Junction,Commercial,22.05326,88.07927,2026-11-18 11:27:00,95.2,-108.68,92.87,-20.53,20.8,-14.05,Traffic_Horn,Critical
+515,Haldia Township Market,Commercial,22.06229,88.08309,2026-11-15 20:37:00,63.6,-191.26,70.24,-10.57,18.28,-9.3,Crowd_Speech,Moderate
+516,Ranichak Flyover Construction,Industrial,22.04112,88.09416,2026-11-19 12:34:00,59.7,-124.13,57.48,-12.02,20.15,-7.6,Crowd_Speech,Moderate
+517,Kshudiram Nagar Colony,Residential,22.06128,88.08954,2026-11-21 23:10:00,45.0,-239.11,35.85,-3.08,14.43,-1.64,Ambient_Calm,Safe
+518,City Centre Mall Junction,Commercial,22.05575,88.07827,2026-11-21 22:38:00,65.2,-121.72,73.63,-9.66,20.79,-9.32,Crowd_Speech,Moderate
+519,Sutahata Road Residential,Residential,22.08191,88.12272,2026-11-16 10:41:00,86.3,-66.34,105.54,-29.96,38.87,-15.42,Construction_Drilling,Critical
+520,Haldia Institute of Technology Campus,Silence_Zone,22.05012,88.0704,2026-11-21 06:32:00,41.6,-257.38,43.86,-8.18,10.79,-0.95,Ambient_Calm,Safe
+521,Haldia Petrochemicals Sector,Industrial,22.04931,88.10683,2026-11-16 10:19:00,95.3,-82.86,109.63,-31.89,30.74,-14.36,Construction_Drilling,Critical
+522,Kshudiram Nagar Colony,Residential,22.06119,88.08924,2026-11-16 04:43:00,43.5,-242.16,45.2,-3.97,10.21,-0.82,Ambient_Calm,Safe
+523,Haldia Institute of Technology Campus,Silence_Zone,22.0492,88.06842,2026-11-21 08:20:00,56.0,-154.43,80.75,-14.58,15.04,-5.53,Crowd_Speech,Moderate
+524,Chiranjibpur Market Area,Commercial,22.036,88.07857,2026-11-15 12:40:00,84.7,-102.94,89.62,-24.64,19.43,-11.47,Traffic_Horn,High
+525,Chiranjibpur Market Area,Commercial,22.03669,88.07889,2026-11-17 06:54:00,77.8,-92.65,83.93,-18.7,24.59,-14.69,Traffic_Horn,High
+526,BC Roy Hospital Road,Silence_Zone,22.05846,88.07162,2026-11-18 18:21:00,57.5,-252.29,43.88,-5.49,11.53,-0.07,Ambient_Calm,Moderate
+527,Ranichak Flyover Construction,Industrial,22.04314,88.09502,2026-11-22 04:54:00,90.5,-83.3,98.72,-24.67,27.27,-13.27,Heavy_Machinery,Critical
+528,Chiranjibpur Market Area,Commercial,22.03395,88.07987,2026-11-15 23:59:00,67.7,-149.33,74.63,-11.38,16.6,-5.73,Crowd_Speech,Moderate
+529,Kshudiram Nagar Colony,Residential,22.06333,88.08655,2026-11-21 16:18:00,46.1,-261.41,44.98,-8.12,5.26,-2.65,Ambient_Calm,Safe
+530,City Centre Mall Junction,Commercial,22.05383,88.08067,2026-11-15 19:09:00,66.1,-125.44,79.44,-12.4,24.79,-4.88,Crowd_Speech,Moderate
+531,Kshudiram Nagar Colony,Residential,22.06136,88.08835,2026-11-15 21:46:00,61.4,-228.86,30.58,-6.15,7.6,-1.25,Ambient_Calm,Moderate
+532,Manjushree More Bus Stand,Commercial,22.05824,88.08249,2026-11-19 19:34:00,69.5,-185.08,64.59,-9.16,12.56,-4.58,Crowd_Speech,Moderate
+533,Haldia Township Market,Commercial,22.06506,88.08399,2026-11-15 11:07:00,77.6,-151.4,66.48,-10.84,15.24,-8.53,Crowd_Speech,High
+534,City Centre Mall Junction,Commercial,22.05046,88.07907,2026-11-15 08:25:00,80.3,-88.85,88.23,-22.88,22.22,-12.67,Traffic_Horn,High
+535,Haldia Township Market,Commercial,22.0648,88.08385,2026-11-21 14:28:00,81.1,-87.91,82.17,-21.27,28.25,-9.72,Traffic_Horn,High
+536,Haldia Dock Complex Gate,Industrial,22.02828,88.06266,2026-11-17 12:07:00,82.3,-117.51,88.57,-17.33,19.67,-12.25,Traffic_Horn,High
+537,Haldia Institute of Technology Campus,Silence_Zone,22.05425,88.07291,2026-11-18 11:43:00,57.1,-257.93,34.46,-6.55,9.46,-2.2,Ambient_Calm,Moderate
+538,Haldia Dock Complex Gate,Industrial,22.02798,88.06236,2026-11-20 14:47:00,92.1,-82.95,99.4,-28.25,28.88,-15.01,Heavy_Machinery,Critical
+539,Durgachak Crossing,Commercial,22.0642,88.11855,2026-11-19 10:35:00,84.8,-87.73,85.76,-17.99,19.6,-12.56,Traffic_Horn,High
+540,Haldia Township Market,Commercial,22.06215,88.08281,2026-11-17 07:16:00,74.6,-84.82,97.77,-20.0,25.26,-9.31,Traffic_Horn,High
+541,Haldia Dock Complex Gate,Industrial,22.02686,88.0611,2026-11-17 11:23:00,89.7,-80.13,97.95,-22.62,27.19,-12.42,Heavy_Machinery,Critical
+542,Haldia Dock Complex Gate,Industrial,22.0269,88.06127,2026-11-22 04:12:00,79.0,-75.47,97.55,-24.47,25.91,-15.74,Heavy_Machinery,High
+543,Haldia Institute of Technology Campus,Silence_Zone,22.04878,88.07267,2026-11-17 13:47:00,56.2,-244.38,41.64,-0.97,12.57,-2.38,Ambient_Calm,Moderate
+544,Ranichak Flyover Construction,Industrial,22.04447,88.09371,2026-11-19 22:25:00,93.5,-99.15,90.14,-23.42,34.35,-13.42,Heavy_Machinery,Critical
+545,Haldia Petrochemicals Sector,Industrial,22.04716,88.1093,2026-11-18 11:43:00,86.4,-70.57,97.56,-30.95,37.44,-16.88,Construction_Drilling,Critical
+546,BC Roy Hospital Road,Silence_Zone,22.06053,88.07374,2026-11-16 23:03:00,42.6,-237.1,37.58,-5.6,8.29,-1.02,Ambient_Calm,Safe
+547,Haldia Petrochemicals Sector,Industrial,22.04854,88.10837,2026-11-20 04:06:00,83.2,-86.97,103.67,-32.86,38.5,-17.12,Construction_Drilling,High
+548,Haldia Dock Complex Gate,Industrial,22.02925,88.06219,2026-11-22 05:21:00,76.2,-84.28,101.02,-21.07,25.56,-9.73,Traffic_Horn,High
+549,BC Roy Hospital Road,Silence_Zone,22.05913,88.07358,2026-11-17 00:48:00,44.9,-255.96,37.09,-5.83,8.07,-2.44,Ambient_Calm,Safe
+550,Kshudiram Nagar Colony,Residential,22.06105,88.09192,2026-11-15 20:29:00,53.3,-277.51,38.13,-4.27,14.46,-3.01,Ambient_Calm,Safe
+551,Manjushree More Bus Stand,Commercial,22.05826,88.08108,2026-11-17 05:53:00,61.8,-130.49,81.27,-15.89,11.11,-7.24,Crowd_Speech,Moderate
+552,Manjushree More Bus Stand,Commercial,22.06063,88.08502,2026-11-19 01:27:00,49.9,-248.89,38.57,-5.55,9.78,-0.26,Ambient_Calm,Safe
+553,Kshudiram Nagar Colony,Residential,22.06039,88.08755,2026-11-20 13:11:00,45.8,-278.35,27.92,-4.29,9.66,-0.87,Ambient_Calm,Safe
+554,Ranichak Flyover Construction,Industrial,22.04058,88.09693,2026-11-17 05:57:00,88.9,-75.89,92.45,-22.05,28.37,-15.05,Heavy_Machinery,Critical
+555,City Centre Mall Junction,Commercial,22.05505,88.07713,2026-11-19 09:45:00,81.6,-87.53,91.07,-19.37,28.49,-12.75,Traffic_Horn,High
+556,Haldia Institute of Technology Campus,Silence_Zone,22.0506,88.07319,2026-11-21 04:09:00,81.2,-125.27,92.03,-18.75,20.78,-13.45,Traffic_Horn,High
+557,BC Roy Hospital Road,Silence_Zone,22.05638,88.0757,2026-11-19 14:25:00,56.0,-242.36,39.46,-3.78,8.03,-0.8,Ambient_Calm,Moderate
+558,BC Roy Hospital Road,Silence_Zone,22.05879,88.07645,2026-11-21 08:52:00,52.5,-231.9,37.05,-2.86,8.42,0.22,Ambient_Calm,Safe
+559,Sutahata Road Residential,Residential,22.07773,88.12509,2026-11-19 03:31:00,41.8,-244.7,42.08,0.97,10.77,-2.42,Ambient_Calm,Safe
+560,Haldia Township Market,Commercial,22.06211,88.08378,2026-11-22 05:35:00,74.0,-130.46,87.33,-25.37,24.16,-9.72,Traffic_Horn,High
+561,Haldia Township Market,Commercial,22.06126,88.07983,2026-11-18 16:33:00,81.0,-165.79,55.11,-15.46,13.13,-8.29,Crowd_Speech,High
+562,Manjushree More Bus Stand,Commercial,22.05848,88.07982,2026-11-15 21:09:00,59.2,-144.65,88.15,-10.23,23.75,-6.5,Crowd_Speech,Moderate
+563,Ranichak Flyover Construction,Industrial,22.04033,88.09313,2026-11-15 19:00:00,94.3,-69.52,91.96,-24.63,27.39,-12.96,Heavy_Machinery,Critical
+564,Chiranjibpur Market Area,Commercial,22.03394,88.07705,2026-11-17 08:36:00,51.2,-259.43,41.74,-3.54,9.73,-2.0,Ambient_Calm,Safe
+565,Manjushree More Bus Stand,Commercial,22.05973,88.0846,2026-11-18 06:28:00,83.5,-100.91,81.37,-21.56,27.2,-11.14,Traffic_Horn,High
+566,City Centre Mall Junction,Commercial,22.05381,88.07971,2026-11-15 07:48:00,74.8,-142.95,67.66,-21.67,17.41,-7.79,Crowd_Speech,High
+567,Haldia Dock Complex Gate,Industrial,22.02837,88.06146,2026-11-20 02:21:00,83.5,-73.85,108.99,-26.52,29.87,-14.17,Heavy_Machinery,High
+568,Kshudiram Nagar Colony,Residential,22.06052,88.09039,2026-11-15 11:52:00,46.9,-243.42,46.39,-5.69,10.87,0.75,Ambient_Calm,Safe
+569,Haldia Institute of Technology Campus,Silence_Zone,22.05154,88.06949,2026-11-15 20:25:00,52.0,-237.01,54.32,-6.88,7.82,-1.58,Ambient_Calm,Safe
+570,Chiranjibpur Market Area,Commercial,22.03633,88.0784,2026-11-21 16:51:00,64.6,-120.2,66.97,-6.91,12.26,-8.92,Crowd_Speech,Moderate
+571,City Centre Mall Junction,Commercial,22.05688,88.07853,2026-11-18 14:03:00,69.1,-128.6,72.33,-21.14,22.13,-3.47,Crowd_Speech,Moderate
+572,Haldia Petrochemicals Sector,Industrial,22.04799,88.10939,2026-11-20 09:27:00,89.7,-72.65,102.76,-28.78,36.15,-18.46,Construction_Drilling,Critical
+573,Haldia Township Market,Commercial,22.06185,88.08106,2026-11-18 07:02:00,83.4,-97.08,91.65,-20.37,29.1,-14.66,Traffic_Horn,High
+574,Manjushree More Bus Stand,Commercial,22.05904,88.08242,2026-11-17 09:21:00,82.4,-133.2,94.84,-19.66,22.18,-8.35,Traffic_Horn,High
+575,Kshudiram Nagar Colony,Residential,22.06292,88.09014,2026-11-21 00:02:00,38.2,-252.83,36.89,-8.44,6.87,-0.27,Ambient_Calm,Safe
+576,Haldia Township Market,Commercial,22.06205,88.08588,2026-11-21 00:50:00,59.7,-117.73,81.92,-16.14,11.04,-10.63,Crowd_Speech,Moderate
+577,Manjushree More Bus Stand,Commercial,22.0594,88.08142,2026-11-18 06:01:00,62.7,-103.43,68.51,-13.04,22.56,-7.0,Crowd_Speech,Moderate
+578,Haldia Petrochemicals Sector,Industrial,22.04415,88.10875,2026-11-18 03:11:00,84.0,-71.77,103.41,-32.34,35.88,-18.6,Construction_Drilling,High
+579,Haldia Dock Complex Gate,Industrial,22.02715,88.06171,2026-11-21 21:41:00,90.8,-96.12,84.52,-23.36,27.86,-13.76,Heavy_Machinery,Critical
+580,Haldia Institute of Technology Campus,Silence_Zone,22.049,88.07249,2026-11-18 03:43:00,76.5,-126.73,100.33,-20.96,26.59,-12.45,Traffic_Horn,High
+581,Sutahata Road Residential,Residential,22.07875,88.12268,2026-11-18 21:59:00,81.6,-94.23,81.6,-22.42,25.87,-8.05,Traffic_Horn,High
+582,City Centre Mall Junction,Commercial,22.0572,88.07792,2026-11-15 12:22:00,88.8,-89.41,90.81,-16.36,25.17,-12.0,Traffic_Horn,Critical
+583,Haldia Township Market,Commercial,22.06327,88.08434,2026-11-16 23:36:00,69.6,-110.23,84.73,-19.17,24.64,-9.45,Traffic_Horn,Moderate
+584,Sutahata Road Residential,Residential,22.08015,88.12616,2026-11-19 02:26:00,39.1,-269.28,38.22,-6.7,12.26,-3.02,Ambient_Calm,Safe
+585,BC Roy Hospital Road,Silence_Zone,22.05623,88.0741,2026-11-19 09:29:00,82.6,-117.6,76.8,-14.49,17.92,-7.33,Crowd_Speech,High
+586,Ranichak Flyover Construction,Industrial,22.04104,88.09545,2026-11-21 17:41:00,96.3,-83.08,93.55,-23.45,32.11,-15.55,Heavy_Machinery,Critical
+587,Chiranjibpur Market Area,Commercial,22.03274,88.08097,2026-11-21 14:36:00,75.8,-53.61,85.78,-21.09,24.09,-12.47,Traffic_Horn,High
+588,Chiranjibpur Market Area,Commercial,22.03271,88.07904,2026-11-20 23:23:00,71.1,-111.92,90.46,-21.82,26.34,-12.67,Traffic_Horn,High
+589,Manjushree More Bus Stand,Commercial,22.05778,88.08212,2026-11-22 03:08:00,60.0,-158.89,82.57,-9.57,16.83,-10.43,Crowd_Speech,Moderate
+590,Durgachak Crossing,Commercial,22.06913,88.11809,2026-11-18 10:48:00,80.8,-113.77,85.08,-21.58,22.59,-10.89,Traffic_Horn,High
+591,Haldia Dock Complex Gate,Industrial,22.02646,88.06304,2026-11-18 08:42:00,88.9,-68.4,101.35,-28.87,35.73,-15.74,Construction_Drilling,Critical
+592,Haldia Institute of Technology Campus,Silence_Zone,22.05187,88.07251,2026-11-16 11:42:00,46.2,-262.72,40.07,-8.05,11.98,-2.13,Ambient_Calm,Safe
+593,Chiranjibpur Market Area,Commercial,22.0335,88.07652,2026-11-21 22:11:00,74.0,-88.86,89.23,-17.44,24.29,-14.98,Traffic_Horn,High
+594,Manjushree More Bus Stand,Commercial,22.05941,88.07981,2026-11-18 12:04:00,77.2,-109.43,87.94,-28.62,29.51,-12.55,Traffic_Horn,High
+595,Haldia Township Market,Commercial,22.06334,88.08449,2026-11-19 23:26:00,78.6,-119.39,96.51,-20.05,26.43,-11.08,Traffic_Horn,High
+596,City Centre Mall Junction,Commercial,22.05557,88.07871,2026-11-16 01:44:00,90.2,-69.56,98.67,-31.91,36.28,-20.01,Construction_Drilling,Critical
+597,BC Roy Hospital Road,Silence_Zone,22.05913,88.07583,2026-11-19 07:53:00,44.0,-242.66,41.01,-7.74,11.43,-1.07,Ambient_Calm,Safe
+598,Ranichak Flyover Construction,Industrial,22.04194,88.09471,2026-11-19 04:00:00,82.0,-82.62,103.41,-25.26,29.36,-12.73,Heavy_Machinery,High
+599,Haldia Petrochemicals Sector,Industrial,22.04785,88.10741,2026-11-19 09:29:00,87.0,-63.35,90.53,-18.74,29.6,-15.43,Heavy_Machinery,Critical
+600,Haldia Institute of Technology Campus,Silence_Zone,22.05229,88.07253,2026-11-17 22:32:00,42.7,-272.65,37.58,-2.87,9.09,-1.64,Ambient_Calm,Safe
+601,City Centre Mall Junction,Commercial,22.05305,88.07941,2026-11-17 19:03:00,53.2,-274.23,43.95,-4.01,12.73,-0.69,Ambient_Calm,Safe
+602,Durgachak Crossing,Commercial,22.06862,88.12027,2026-11-19 08:34:00,77.5,-79.33,89.99,-15.61,26.0,-10.07,Traffic_Horn,High
+603,Haldia Dock Complex Gate,Industrial,22.02779,88.06296,2026-11-20 05:52:00,81.9,-80.0,100.13,-27.53,37.18,-16.27,Construction_Drilling,High
+604,Haldia Institute of Technology Campus,Silence_Zone,22.05103,88.07398,2026-11-16 23:24:00,42.6,-241.61,38.91,-7.83,13.05,-2.74,Ambient_Calm,Safe
+605,Sutahata Road Residential,Residential,22.08015,88.12372,2026-11-22 04:28:00,39.9,-234.44,34.25,-1.4,9.49,-2.98,Ambient_Calm,Safe
+606,Ranichak Flyover Construction,Industrial,22.04041,88.09553,2026-11-16 19:53:00,94.6,-85.63,102.83,-31.01,37.84,-17.99,Construction_Drilling,Critical
+607,Haldia Township Market,Commercial,22.06056,88.0834,2026-11-20 08:48:00,82.3,-90.73,92.06,-19.05,24.21,-11.31,Traffic_Horn,High
+608,Haldia Petrochemicals Sector,Industrial,22.04627,88.10836,2026-11-17 04:15:00,81.3,-86.68,103.05,-29.92,38.05,-16.33,Construction_Drilling,High
+609,Durgachak Crossing,Commercial,22.06898,88.11746,2026-11-15 22:44:00,72.9,-144.52,56.24,-12.85,18.93,-7.46,Crowd_Speech,High
+610,BC Roy Hospital Road,Silence_Zone,22.06158,88.07541,2026-11-20 09:19:00,44.6,-255.09,43.64,-6.84,11.53,-0.22,Ambient_Calm,Safe
+611,Chiranjibpur Market Area,Commercial,22.03509,88.0796,2026-11-19 17:15:00,83.5,-118.93,94.43,-23.32,29.93,-10.36,Traffic_Horn,High
+612,Ranichak Flyover Construction,Industrial,22.04128,88.09469,2026-11-18 17:15:00,85.9,-110.54,98.32,-28.07,27.28,-12.89,Heavy_Machinery,Critical
+613,BC Roy Hospital Road,Silence_Zone,22.05922,88.07464,2026-11-17 14:07:00,52.6,-253.13,40.28,-5.81,9.38,-0.07,Ambient_Calm,Safe
+614,Chiranjibpur Market Area,Commercial,22.03388,88.07893,2026-11-16 01:20:00,76.6,-114.05,85.47,-19.85,21.1,-10.68,Traffic_Horn,High
+615,Manjushree More Bus Stand,Commercial,22.05779,88.07837,2026-11-18 16:59:00,86.5,-121.71,91.88,-22.94,23.88,-12.75,Traffic_Horn,Critical
+616,Haldia Township Market,Commercial,22.06552,88.08438,2026-11-18 19:37:00,86.2,-121.26,87.78,-22.66,27.35,-9.29,Traffic_Horn,Critical
+617,Haldia Township Market,Commercial,22.06491,88.08351,2026-11-22 04:36:00,84.5,-103.51,84.19,-23.71,27.77,-12.06,Traffic_Horn,High
+618,BC Roy Hospital Road,Silence_Zone,22.05919,88.07434,2026-11-20 19:27:00,46.2,-240.66,35.98,-7.83,10.2,-0.72,Ambient_Calm,Safe
+619,Durgachak Crossing,Commercial,22.06919,88.12181,2026-11-21 05:55:00,88.1,-72.28,101.32,-30.88,37.16,-15.9,Construction_Drilling,Critical
+620,Ranichak Flyover Construction,Industrial,22.04012,88.09488,2026-11-16 13:32:00,91.7,-92.18,101.19,-28.54,40.86,-18.73,Construction_Drilling,Critical
+621,Haldia Dock Complex Gate,Industrial,22.02628,88.06064,2026-11-16 13:32:00,93.2,-73.42,96.05,-25.57,29.65,-12.64,Heavy_Machinery,Critical
+622,Ranichak Flyover Construction,Industrial,22.04065,88.09797,2026-11-22 05:57:00,84.5,-88.31,96.11,-34.03,36.53,-17.3,Construction_Drilling,High
+623,Haldia Institute of Technology Campus,Silence_Zone,22.05376,88.07069,2026-11-19 02:00:00,37.4,-262.84,36.86,-3.66,12.44,-1.43,Ambient_Calm,Safe
+624,BC Roy Hospital Road,Silence_Zone,22.05618,88.07562,2026-11-17 10:11:00,40.6,-257.39,31.7,-5.5,9.45,-2.26,Ambient_Calm,Safe
+625,Manjushree More Bus Stand,Commercial,22.05638,88.08366,2026-11-15 18:11:00,91.8,-86.07,114.96,-25.52,32.86,-14.94,Construction_Drilling,Critical
+626,City Centre Mall Junction,Commercial,22.05276,88.07649,2026-11-18 19:45:00,88.7,-102.24,86.14,-24.15,21.82,-13.66,Traffic_Horn,Critical
+627,Haldia Township Market,Commercial,22.06483,88.08333,2026-11-20 20:11:00,88.6,-104.58,88.71,-19.85,19.3,-13.59,Traffic_Horn,Critical
+628,Haldia Township Market,Commercial,22.06161,88.08199,2026-11-21 04:04:00,75.1,-106.94,94.38,-22.18,28.11,-9.89,Traffic_Horn,High
+629,Haldia Township Market,Commercial,22.06415,88.08569,2026-11-21 10:24:00,92.5,-118.9,83.88,-18.93,26.48,-11.87,Traffic_Horn,Critical
+630,Sutahata Road Residential,Residential,22.07735,88.12437,2026-11-21 06:19:00,71.3,-114.06,61.58,-16.19,18.1,-9.1,Crowd_Speech,High
+631,Haldia Institute of Technology Campus,Silence_Zone,22.05334,88.07336,2026-11-18 00:48:00,39.3,-260.3,50.21,-2.88,9.81,-1.59,Ambient_Calm,Safe
+632,City Centre Mall Junction,Commercial,22.05632,88.08023,2026-11-18 06:30:00,90.1,-97.29,86.49,-22.6,31.99,-11.25,Heavy_Machinery,Critical
+633,BC Roy Hospital Road,Silence_Zone,22.05654,88.07513,2026-11-16 01:05:00,46.9,-240.59,35.03,-3.15,11.86,-2.92,Ambient_Calm,Safe
+634,Kshudiram Nagar Colony,Residential,22.06024,88.08597,2026-11-16 20:36:00,79.8,-150.03,75.84,-10.34,15.36,-8.83,Crowd_Speech,High
+635,Haldia Dock Complex Gate,Industrial,22.0293,88.0613,2026-11-18 00:10:00,79.7,-105.35,90.84,-22.04,22.65,-10.77,Traffic_Horn,High
+636,Manjushree More Bus Stand,Commercial,22.05889,88.08019,2026-11-18 00:59:00,79.6,-119.12,101.44,-22.7,26.57,-12.83,Traffic_Horn,High
+637,Ranichak Flyover Construction,Industrial,22.04262,88.09447,2026-11-16 09:53:00,91.4,-82.53,108.26,-34.19,40.43,-17.4,Construction_Drilling,Critical
+638,Haldia Dock Complex Gate,Industrial,22.02772,88.06213,2026-11-20 06:38:00,96.8,-88.94,101.28,-30.69,35.69,-16.89,Construction_Drilling,Critical
+639,Haldia Dock Complex Gate,Industrial,22.02971,88.0603,2026-11-17 07:30:00,87.8,-75.25,102.78,-30.4,36.09,-16.9,Construction_Drilling,Critical
+640,Chiranjibpur Market Area,Commercial,22.03312,88.07725,2026-11-21 18:51:00,88.1,-109.73,87.93,-23.34,26.39,-11.42,Traffic_Horn,Critical
+641,Kshudiram Nagar Colony,Residential,22.06048,88.08839,2026-11-19 13:12:00,63.7,-161.42,75.37,-15.68,17.29,-8.13,Crowd_Speech,Moderate
+642,Haldia Petrochemicals Sector,Industrial,22.04774,88.10606,2026-11-18 16:22:00,92.1,-95.4,97.72,-23.25,33.61,-17.01,Heavy_Machinery,Critical
+643,Ranichak Flyover Construction,Industrial,22.04435,88.09332,2026-11-16 03:25:00,78.3,-107.59,98.0,-22.04,23.57,-11.91,Traffic_Horn,High
+644,Manjushree More Bus Stand,Commercial,22.0573,88.08216,2026-11-18 19:13:00,80.1,-122.71,74.5,-14.73,17.95,-7.88,Crowd_Speech,High
+645,City Centre Mall Junction,Commercial,22.05626,88.07781,2026-11-21 05:14:00,50.1,-139.27,64.53,-12.55,13.48,-5.54,Crowd_Speech,Safe
+646,Sutahata Road Residential,Residential,22.07961,88.12294,2026-11-19 16:41:00,77.5,-147.74,68.58,-15.99,23.38,-5.52,Crowd_Speech,High
+647,Sutahata Road Residential,Residential,22.07752,88.12345,2026-11-19 04:52:00,65.2,-148.04,70.02,-11.75,18.8,-10.17,Crowd_Speech,Moderate
+648,City Centre Mall Junction,Commercial,22.05397,88.07996,2026-11-22 05:37:00,77.3,-114.99,84.59,-13.06,29.9,-11.3,Traffic_Horn,High
+649,Haldia Township Market,Commercial,22.06048,88.08129,2026-11-15 13:22:00,76.1,-96.12,93.42,-23.86,23.44,-11.64,Traffic_Horn,High
+650,Kshudiram Nagar Colony,Residential,22.05984,88.08801,2026-11-17 06:59:00,48.4,-239.48,33.86,-5.8,6.43,-2.9,Ambient_Calm,Safe
+651,Kshudiram Nagar Colony,Residential,22.06309,88.09003,2026-11-17 22:10:00,66.6,-165.18,68.98,-8.74,17.83,-6.01,Crowd_Speech,Moderate
+652,Ranichak Flyover Construction,Industrial,22.04071,88.09489,2026-11-20 19:11:00,95.2,-68.55,99.43,-30.66,36.84,-16.79,Construction_Drilling,Critical
+653,Haldia Institute of Technology Campus,Silence_Zone,22.04965,88.0711,2026-11-15 10:30:00,43.3,-242.94,42.55,-6.59,6.62,-1.78,Ambient_Calm,Safe
+654,Durgachak Crossing,Commercial,22.06418,88.11896,2026-11-16 20:23:00,82.3,-135.51,76.58,-9.59,19.65,-8.61,Crowd_Speech,High
+655,Haldia Dock Complex Gate,Industrial,22.03037,88.0625,2026-11-19 07:08:00,85.2,-86.78,102.1,-25.21,31.27,-12.26,Heavy_Machinery,Critical
+656,Manjushree More Bus Stand,Commercial,22.0573,88.08418,2026-11-22 02:22:00,78.2,-113.74,96.83,-24.92,21.38,-9.26,Traffic_Horn,High
+657,Sutahata Road Residential,Residential,22.07872,88.12294,2026-11-20 02:51:00,44.4,-137.53,69.04,-13.74,16.71,-5.75,Crowd_Speech,Safe
+658,Haldia Dock Complex Gate,Industrial,22.02798,88.06161,2026-11-21 11:13:00,88.4,-76.83,102.89,-24.79,29.63,-14.77,Heavy_Machinery,Critical
+659,Chiranjibpur Market Area,Commercial,22.03616,88.08042,2026-11-20 20:25:00,70.4,-153.85,58.28,-13.23,18.8,-8.99,Crowd_Speech,High
+660,Haldia Institute of Technology Campus,Silence_Zone,22.04963,88.07057,2026-11-15 12:54:00,68.3,-144.74,80.04,-12.32,15.54,-7.56,Crowd_Speech,Moderate
+661,Manjushree More Bus Stand,Commercial,22.05918,88.08324,2026-11-17 17:04:00,82.7,-123.64,88.35,-17.39,26.56,-9.1,Traffic_Horn,High
+662,Durgachak Crossing,Commercial,22.06933,88.11799,2026-11-18 10:46:00,67.3,-166.72,83.27,-7.45,20.16,-6.51,Crowd_Speech,Moderate
+663,Haldia Dock Complex Gate,Industrial,22.03006,88.06189,2026-11-20 07:23:00,86.0,-71.57,97.74,-32.31,34.24,-16.94,Construction_Drilling,Critical
+664,Haldia Petrochemicals Sector,Industrial,22.04899,88.10955,2026-11-15 11:47:00,91.3,-72.8,83.81,-27.11,30.94,-11.33,Heavy_Machinery,Critical
+665,Haldia Dock Complex Gate,Industrial,22.02774,88.06029,2026-11-16 19:54:00,77.9,-120.22,84.87,-20.11,25.2,-9.34,Traffic_Horn,High
+666,Haldia Institute of Technology Campus,Silence_Zone,22.04919,88.07238,2026-11-17 11:26:00,58.4,-122.61,79.17,-15.47,12.96,-9.08,Crowd_Speech,Moderate
+667,Ranichak Flyover Construction,Industrial,22.04283,88.09895,2026-11-21 09:40:00,72.6,-101.3,91.19,-20.61,22.54,-14.27,Traffic_Horn,High
+668,Chiranjibpur Market Area,Commercial,22.03422,88.07805,2026-11-17 07:44:00,57.8,-134.94,68.66,-15.94,15.34,-7.91,Crowd_Speech,Moderate
+669,Haldia Institute of Technology Campus,Silence_Zone,22.04939,88.0723,2026-11-19 11:43:00,49.6,-271.81,46.84,-1.96,10.46,-2.08,Ambient_Calm,Safe
+670,Haldia Petrochemicals Sector,Industrial,22.0443,88.10865,2026-11-20 06:11:00,91.5,-85.59,96.41,-24.86,27.4,-13.03,Heavy_Machinery,Critical
+671,BC Roy Hospital Road,Silence_Zone,22.05908,88.07437,2026-11-21 16:31:00,51.4,-261.31,45.25,-6.18,12.93,-1.12,Ambient_Calm,Safe
+672,Haldia Institute of Technology Campus,Silence_Zone,22.04979,88.06972,2026-11-18 04:50:00,47.5,-236.18,50.78,-4.25,9.35,-2.99,Ambient_Calm,Safe
+673,Chiranjibpur Market Area,Commercial,22.037,88.07997,2026-11-20 13:32:00,49.9,-253.92,34.7,-7.09,7.49,-2.12,Ambient_Calm,Safe
+674,Haldia Township Market,Commercial,22.06161,88.08063,2026-11-20 19:34:00,85.0,-96.25,95.1,-18.61,23.58,-12.47,Traffic_Horn,Critical
+675,Kshudiram Nagar Colony,Residential,22.05919,88.08802,2026-11-18 13:06:00,60.7,-119.4,71.31,-10.94,17.43,-5.07,Crowd_Speech,Moderate
+676,Ranichak Flyover Construction,Industrial,22.04083,88.09366,2026-11-21 23:45:00,49.6,-259.65,47.97,-1.5,13.79,-1.62,Ambient_Calm,Safe
+677,Haldia Petrochemicals Sector,Industrial,22.04634,88.1077,2026-11-19 00:43:00,88.9,-60.41,102.37,-29.54,36.75,-15.63,Construction_Drilling,Critical
+678,City Centre Mall Junction,Commercial,22.05692,88.0793,2026-11-17 07:49:00,80.9,-98.77,89.12,-20.06,20.43,-12.58,Traffic_Horn,High
+679,Ranichak Flyover Construction,Industrial,22.04063,88.09597,2026-11-15 11:18:00,98.1,-66.86,101.23,-30.54,30.64,-17.17,Construction_Drilling,Critical
+680,Haldia Petrochemicals Sector,Industrial,22.04669,88.1091,2026-11-20 03:23:00,71.3,-120.72,81.33,-17.73,22.91,-11.86,Traffic_Horn,High
+681,BC Roy Hospital Road,Silence_Zone,22.0577,88.07505,2026-11-18 11:36:00,72.9,-155.71,73.54,-8.96,15.13,-7.99,Crowd_Speech,High
+682,Haldia Institute of Technology Campus,Silence_Zone,22.05163,88.07181,2026-11-21 12:04:00,40.6,-248.38,54.88,-3.91,14.33,-2.53,Ambient_Calm,Safe
+683,Ranichak Flyover Construction,Industrial,22.04133,88.09551,2026-11-21 19:12:00,84.1,-78.14,99.8,-23.19,31.81,-13.73,Heavy_Machinery,High
+684,Haldia Township Market,Commercial,22.06402,88.08354,2026-11-19 05:03:00,85.8,-56.19,99.66,-29.33,36.74,-15.52,Construction_Drilling,Critical
+685,BC Roy Hospital Road,Silence_Zone,22.05581,88.07557,2026-11-19 10:41:00,56.7,-235.82,30.46,-5.97,11.54,-1.35,Ambient_Calm,Moderate
+686,Manjushree More Bus Stand,Commercial,22.06072,88.08152,2026-11-21 00:01:00,67.6,-111.67,90.58,-25.27,18.28,-13.84,Traffic_Horn,Moderate
+687,Ranichak Flyover Construction,Industrial,22.03867,88.09783,2026-11-16 18:36:00,77.2,-110.39,78.08,-17.17,29.58,-14.69,Traffic_Horn,High
+688,Ranichak Flyover Construction,Industrial,22.04198,88.09522,2026-11-20 00:09:00,78.4,-89.06,111.38,-24.28,34.45,-12.8,Heavy_Machinery,High
+689,Ranichak Flyover Construction,Industrial,22.04232,88.0945,2026-11-16 08:03:00,95.7,-92.77,104.52,-20.52,23.57,-12.81,Traffic_Horn,Critical
+690,Ranichak Flyover Construction,Industrial,22.04178,88.09364,2026-11-15 21:49:00,94.6,-100.19,99.88,-27.98,28.26,-13.47,Heavy_Machinery,Critical
+691,Haldia Township Market,Commercial,22.06636,88.08396,2026-11-16 23:42:00,87.6,-117.91,82.28,-22.61,24.6,-13.79,Traffic_Horn,Critical
+692,Sutahata Road Residential,Residential,22.0791,88.12526,2026-11-15 20:34:00,66.5,-125.23,64.98,-7.59,24.77,-6.74,Crowd_Speech,Moderate
+693,Durgachak Crossing,Commercial,22.06893,88.12008,2026-11-18 16:51:00,70.7,-130.33,60.53,-14.96,13.28,-8.82,Crowd_Speech,High
+694,Sutahata Road Residential,Residential,22.07721,88.12527,2026-11-18 09:43:00,93.4,-93.9,98.38,-30.34,31.44,-17.76,Construction_Drilling,Critical
+695,BC Roy Hospital Road,Silence_Zone,22.0557,88.07164,2026-11-16 09:45:00,52.4,-260.65,40.23,-1.13,10.65,-1.53,Ambient_Calm,Safe
+696,Chiranjibpur Market Area,Commercial,22.03466,88.07766,2026-11-21 09:03:00,91.5,-111.65,89.89,-21.02,21.97,-12.45,Traffic_Horn,Critical
+697,Sutahata Road Residential,Residential,22.07936,88.12489,2026-11-16 09:00:00,49.8,-266.37,43.55,-7.97,11.68,-2.02,Ambient_Calm,Safe
+698,Durgachak Crossing,Commercial,22.06605,88.11802,2026-11-18 06:07:00,86.8,-111.32,83.51,-21.87,19.65,-14.46,Traffic_Horn,Critical
+699,Ranichak Flyover Construction,Industrial,22.04383,88.09535,2026-11-16 21:16:00,82.7,-105.22,102.98,-20.03,20.37,-12.88,Traffic_Horn,High
+700,Kshudiram Nagar Colony,Residential,22.06053,88.0872,2026-11-16 07:36:00,49.3,-229.47,35.05,-5.38,14.18,-1.57,Ambient_Calm,Safe
+701,City Centre Mall Junction,Commercial,22.05697,88.07851,2026-11-17 22:39:00,74.7,-109.12,59.37,-10.72,18.58,-7.67,Crowd_Speech,High
+702,Ranichak Flyover Construction,Industrial,22.03844,88.09675,2026-11-19 21:19:00,90.0,-66.27,96.84,-27.19,32.04,-17.87,Construction_Drilling,Critical
+703,BC Roy Hospital Road,Silence_Zone,22.0605,88.07353,2026-11-16 21:25:00,59.9,-121.18,79.88,-15.57,15.83,-5.06,Crowd_Speech,Moderate
+704,Haldia Dock Complex Gate,Industrial,22.02821,88.06124,2026-11-16 13:59:00,81.7,-123.03,89.25,-22.51,21.0,-11.22,Traffic_Horn,High
+705,Kshudiram Nagar Colony,Residential,22.0589,88.08882,2026-11-16 01:02:00,39.9,-251.24,30.8,-5.08,11.36,-1.35,Ambient_Calm,Safe
+706,Chiranjibpur Market Area,Commercial,22.03794,88.07587,2026-11-21 21:56:00,88.1,-91.73,87.4,-21.01,24.86,-9.97,Traffic_Horn,Critical
+707,Sutahata Road Residential,Residential,22.07808,88.12299,2026-11-17 02:14:00,35.0,-244.25,28.44,-7.37,9.19,-3.11,Ambient_Calm,Safe
+708,Sutahata Road Residential,Residential,22.07849,88.1246,2026-11-15 20:43:00,55.3,-283.44,45.65,-4.99,11.97,-1.12,Ambient_Calm,Moderate
+709,BC Roy Hospital Road,Silence_Zone,22.05972,88.07464,2026-11-16 03:48:00,44.7,-254.49,46.67,-2.96,9.43,-1.5,Ambient_Calm,Safe
+710,Kshudiram Nagar Colony,Residential,22.06013,88.08925,2026-11-16 08:36:00,81.3,-180.76,67.27,-13.4,21.98,-6.48,Crowd_Speech,High
+711,Haldia Institute of Technology Campus,Silence_Zone,22.05207,88.07254,2026-11-17 02:45:00,74.4,-94.38,97.76,-26.46,33.99,-11.79,Heavy_Machinery,High
+712,Kshudiram Nagar Colony,Residential,22.06077,88.08828,2026-11-20 17:44:00,42.4,-267.52,45.98,-5.37,11.35,-3.42,Ambient_Calm,Safe
+713,Ranichak Flyover Construction,Industrial,22.04122,88.09526,2026-11-16 21:00:00,91.7,-78.69,100.33,-32.73,34.34,-16.26,Construction_Drilling,Critical
+714,Sutahata Road Residential,Residential,22.07809,88.12396,2026-11-16 18:00:00,73.7,-109.61,58.8,-11.37,17.54,-8.62,Crowd_Speech,High
+715,Haldia Petrochemicals Sector,Industrial,22.04833,88.11024,2026-11-21 16:52:00,91.8,-97.26,102.1,-20.51,28.77,-13.46,Heavy_Machinery,Critical
+716,Chiranjibpur Market Area,Commercial,22.03687,88.07956,2026-11-17 19:19:00,76.7,-96.51,85.42,-23.6,18.88,-11.52,Traffic_Horn,High
+717,Chiranjibpur Market Area,Commercial,22.03711,88.07578,2026-11-16 08:54:00,73.4,-135.14,83.48,-5.54,14.02,-7.79,Crowd_Speech,High
+718,Durgachak Crossing,Commercial,22.06471,88.11943,2026-11-17 11:36:00,62.3,-125.66,71.63,-10.02,18.61,-10.68,Crowd_Speech,Moderate
+719,Haldia Petrochemicals Sector,Industrial,22.04889,88.10825,2026-11-20 06:29:00,84.0,-84.09,98.98,-26.65,35.54,-15.38,Construction_Drilling,High
+720,Haldia Dock Complex Gate,Industrial,22.02724,88.06223,2026-11-20 03:49:00,78.3,-88.54,102.38,-28.84,29.56,-12.63,Heavy_Machinery,High
+721,Manjushree More Bus Stand,Commercial,22.05818,88.081,2026-11-18 11:41:00,74.4,-142.82,68.68,-11.85,15.72,-8.3,Crowd_Speech,High
+722,Ranichak Flyover Construction,Industrial,22.04251,88.09674,2026-11-17 23:09:00,78.2,-87.94,92.42,-20.17,23.08,-13.08,Heavy_Machinery,High
+723,Ranichak Flyover Construction,Industrial,22.04149,88.09811,2026-11-18 23:34:00,89.6,-64.59,106.79,-28.12,40.47,-17.54,Construction_Drilling,Critical
+724,Haldia Petrochemicals Sector,Industrial,22.04721,88.10811,2026-11-20 11:19:00,68.0,-147.19,73.86,-16.25,21.02,-7.39,Crowd_Speech,Moderate
+725,Ranichak Flyover Construction,Industrial,22.04353,88.09557,2026-11-15 15:41:00,96.2,-84.61,101.43,-31.74,36.85,-17.47,Construction_Drilling,Critical
+726,Durgachak Crossing,Commercial,22.06459,88.11842,2026-11-18 20:52:00,88.9,-75.7,99.19,-23.74,19.67,-10.71,Traffic_Horn,Critical
+727,Haldia Township Market,Commercial,22.06317,88.08415,2026-11-19 01:27:00,76.2,-103.09,93.88,-22.86,19.27,-10.96,Traffic_Horn,High
+728,Chiranjibpur Market Area,Commercial,22.03857,88.07976,2026-11-21 19:37:00,86.6,-106.44,103.27,-18.14,21.15,-8.42,Traffic_Horn,Critical
+729,Haldia Petrochemicals Sector,Industrial,22.0459,88.10902,2026-11-18 11:29:00,88.4,-62.64,97.8,-28.53,33.01,-18.01,Construction_Drilling,Critical
+730,Haldia Dock Complex Gate,Industrial,22.02887,88.06229,2026-11-18 06:50:00,86.4,-106.21,96.52,-28.41,27.03,-14.01,Heavy_Machinery,Critical
+731,City Centre Mall Junction,Commercial,22.05583,88.07853,2026-11-19 21:23:00,88.1,-80.93,102.5,-17.29,23.31,-11.82,Traffic_Horn,Critical
+732,Kshudiram Nagar Colony,Residential,22.06209,88.09035,2026-11-18 12:42:00,49.0,-234.69,48.74,-4.1,6.57,-1.99,Ambient_Calm,Safe
+733,Kshudiram Nagar Colony,Residential,22.06158,88.09163,2026-11-16 21:58:00,69.3,-99.45,92.0,-22.86,23.92,-10.21,Traffic_Horn,Moderate
+734,Haldia Institute of Technology Campus,Silence_Zone,22.05018,88.07112,2026-11-16 06:42:00,53.2,-253.74,42.19,-6.25,5.91,-1.66,Ambient_Calm,Safe
+735,Haldia Institute of Technology Campus,Silence_Zone,22.05054,88.06752,2026-11-16 16:18:00,77.3,-160.49,63.04,-13.72,17.71,-5.81,Crowd_Speech,High
+736,Manjushree More Bus Stand,Commercial,22.05851,88.08209,2026-11-18 15:23:00,80.8,-145.86,82.62,-16.88,21.76,-5.31,Crowd_Speech,High
+737,Durgachak Crossing,Commercial,22.06674,88.11618,2026-11-18 21:09:00,76.2,-142.13,85.34,-15.77,16.98,-6.5,Crowd_Speech,High
+738,BC Roy Hospital Road,Silence_Zone,22.05704,88.07641,2026-11-20 17:36:00,55.5,-266.94,28.79,-6.02,11.56,-2.56,Ambient_Calm,Moderate
+739,BC Roy Hospital Road,Silence_Zone,22.05652,88.07304,2026-11-20 10:47:00,54.9,-272.31,35.98,-2.98,10.29,-1.78,Ambient_Calm,Safe
+740,Haldia Township Market,Commercial,22.06365,88.08312,2026-11-20 10:45:00,73.6,-129.43,82.02,-12.19,13.19,-8.05,Crowd_Speech,High
+741,Haldia Dock Complex Gate,Industrial,22.02616,88.06432,2026-11-18 10:37:00,95.0,-70.68,103.32,-34.17,36.05,-15.43,Construction_Drilling,Critical
+742,Durgachak Crossing,Commercial,22.06802,88.11751,2026-11-16 21:29:00,79.3,-118.25,84.07,-24.11,21.8,-9.07,Traffic_Horn,High
+743,City Centre Mall Junction,Commercial,22.05454,88.08297,2026-11-19 09:10:00,79.0,-125.99,74.6,-14.24,13.83,-3.7,Crowd_Speech,High
+744,Sutahata Road Residential,Residential,22.078,88.12454,2026-11-18 01:51:00,46.8,-258.75,33.68,-4.3,13.71,-2.73,Ambient_Calm,Safe
+745,Chiranjibpur Market Area,Commercial,22.03857,88.07813,2026-11-21 08:32:00,74.8,-113.22,94.65,-19.78,21.6,-13.65,Traffic_Horn,High
+746,BC Roy Hospital Road,Silence_Zone,22.05763,88.07331,2026-11-20 20:22:00,77.3,-167.93,94.23,-12.21,19.98,-8.59,Crowd_Speech,High
+747,Manjushree More Bus Stand,Commercial,22.06112,88.08162,2026-11-19 06:23:00,64.1,-129.0,63.24,-6.81,21.34,-6.57,Crowd_Speech,Moderate
+748,Kshudiram Nagar Colony,Residential,22.06172,88.08731,2026-11-18 21:09:00,85.3,-83.05,92.29,-17.58,22.85,-11.51,Traffic_Horn,Critical
+749,Durgachak Crossing,Commercial,22.06645,88.1189,2026-11-19 16:31:00,62.2,-211.69,76.37,-19.15,14.97,-8.13,Crowd_Speech,Moderate
+750,Haldia Institute of Technology Campus,Silence_Zone,22.04997,88.07125,2026-11-16 13:18:00,51.4,-269.79,38.07,-3.88,8.27,-1.96,Ambient_Calm,Safe
+751,BC Roy Hospital Road,Silence_Zone,22.05731,88.07509,2026-11-18 15:48:00,51.7,-275.54,47.35,-0.18,9.98,-2.07,Ambient_Calm,Safe
+752,Chiranjibpur Market Area,Commercial,22.03649,88.07742,2026-11-18 18:26:00,96.0,-91.5,99.17,-28.78,35.61,-18.52,Construction_Drilling,Critical
+753,Haldia Institute of Technology Campus,Silence_Zone,22.05002,88.07153,2026-11-22 00:51:00,70.9,-87.46,85.76,-25.82,21.48,-10.66,Traffic_Horn,High
+754,Sutahata Road Residential,Residential,22.07759,88.12369,2026-11-20 09:53:00,53.5,-241.59,49.38,-6.83,13.61,-1.96,Ambient_Calm,Safe
+755,Haldia Petrochemicals Sector,Industrial,22.04829,88.10965,2026-11-18 10:44:00,98.6,-84.24,107.77,-34.02,32.82,-14.85,Construction_Drilling,Critical
+756,Haldia Township Market,Commercial,22.06186,88.08283,2026-11-18 22:14:00,79.4,-100.1,89.82,-28.42,20.31,-9.79,Traffic_Horn,High
+757,Durgachak Crossing,Commercial,22.06774,88.11796,2026-11-22 04:21:00,62.2,-106.51,99.35,-20.16,26.76,-11.05,Traffic_Horn,Moderate
+758,Durgachak Crossing,Commercial,22.06622,88.1187,2026-11-18 15:02:00,64.6,-131.92,78.0,-17.58,14.86,-8.48,Crowd_Speech,Moderate
+759,City Centre Mall Junction,Commercial,22.05628,88.07682,2026-11-17 08:07:00,81.1,-115.07,95.1,-21.63,20.04,-14.27,Traffic_Horn,High
+760,Haldia Petrochemicals Sector,Industrial,22.04828,88.11067,2026-11-18 11:54:00,66.1,-165.64,67.56,-12.1,17.59,-8.1,Crowd_Speech,Moderate
+761,Ranichak Flyover Construction,Industrial,22.04115,88.09462,2026-11-21 07:22:00,88.2,-85.58,100.57,-20.37,28.05,-10.74,Traffic_Horn,Critical
+762,Kshudiram Nagar Colony,Residential,22.05822,88.08964,2026-11-19 09:41:00,56.8,-279.41,40.94,-2.42,9.3,-0.71,Ambient_Calm,Moderate
+763,Sutahata Road Residential,Residential,22.07788,88.12328,2026-11-21 09:55:00,57.3,-269.94,36.29,-6.38,7.34,-1.75,Ambient_Calm,Moderate
+764,Durgachak Crossing,Commercial,22.06681,88.11679,2026-11-22 01:07:00,50.7,-169.7,72.44,-8.8,19.32,-8.26,Crowd_Speech,Safe
+765,Haldia Township Market,Commercial,22.06151,88.08401,2026-11-19 23:24:00,58.3,-176.44,82.11,-11.36,17.9,-4.74,Crowd_Speech,Moderate
+766,Manjushree More Bus Stand,Commercial,22.05925,88.08145,2026-11-19 18:07:00,86.2,-104.68,91.77,-18.31,22.03,-11.97,Traffic_Horn,Critical
+767,Kshudiram Nagar Colony,Residential,22.06013,88.08689,2026-11-16 06:14:00,48.7,-243.27,49.82,-3.91,6.49,-2.31,Ambient_Calm,Safe
+768,City Centre Mall Junction,Commercial,22.05317,88.07865,2026-11-16 04:25:00,53.9,-123.91,71.63,-14.59,17.95,-7.95,Crowd_Speech,Safe
+769,Haldia Township Market,Commercial,22.06171,88.08371,2026-11-16 02:17:00,76.3,-83.07,81.12,-19.4,22.09,-11.96,Traffic_Horn,High
+770,Manjushree More Bus Stand,Commercial,22.05992,88.08184,2026-11-18 14:41:00,83.5,-106.32,93.11,-21.75,26.87,-13.15,Heavy_Machinery,High
+771,Manjushree More Bus Stand,Commercial,22.06065,88.08256,2026-11-18 09:49:00,78.7,-109.06,97.61,-25.62,18.29,-11.07,Traffic_Horn,High
+772,Ranichak Flyover Construction,Industrial,22.04066,88.09568,2026-11-15 21:09:00,84.0,-51.51,98.51,-32.54,38.98,-17.5,Construction_Drilling,High
+773,Haldia Township Market,Commercial,22.06317,88.08216,2026-11-21 22:46:00,88.8,-133.9,93.56,-22.85,28.62,-10.99,Traffic_Horn,Critical
+774,Haldia Township Market,Commercial,22.06275,88.08116,2026-11-20 11:43:00,79.1,-110.78,88.98,-20.62,26.75,-14.22,Traffic_Horn,High
+775,Haldia Dock Complex Gate,Industrial,22.02943,88.05941,2026-11-21 09:11:00,83.0,-154.42,84.79,-22.95,26.1,-12.41,Traffic_Horn,High
+776,Manjushree More Bus Stand,Commercial,22.06069,88.08285,2026-11-16 09:25:00,74.8,-188.08,63.14,-12.82,12.03,-7.76,Crowd_Speech,High
+777,Chiranjibpur Market Area,Commercial,22.03693,88.07807,2026-11-22 00:25:00,86.9,-101.27,97.31,-22.01,20.57,-14.66,Traffic_Horn,Critical
+778,Haldia Petrochemicals Sector,Industrial,22.04752,88.1097,2026-11-18 16:07:00,90.7,-67.99,103.4,-32.35,34.03,-16.09,Construction_Drilling,Critical
+779,Chiranjibpur Market Area,Commercial,22.03524,88.07858,2026-11-17 13:43:00,85.7,-86.23,84.08,-16.81,22.04,-9.85,Traffic_Horn,Critical
+780,Kshudiram Nagar Colony,Residential,22.05943,88.09067,2026-11-20 02:08:00,45.0,-223.57,30.0,-4.29,9.98,-2.36,Ambient_Calm,Safe
+781,City Centre Mall Junction,Commercial,22.05287,88.07678,2026-11-15 19:45:00,90.0,-85.21,89.53,-20.9,23.02,-11.06,Traffic_Horn,Critical
+782,Haldia Petrochemicals Sector,Industrial,22.05087,88.10898,2026-11-18 02:16:00,82.1,-78.38,107.27,-31.72,35.91,-16.39,Construction_Drilling,High
+783,Haldia Petrochemicals Sector,Industrial,22.04893,88.10864,2026-11-18 19:10:00,88.0,-87.47,99.53,-27.07,31.4,-14.02,Heavy_Machinery,Critical
+784,Ranichak Flyover Construction,Industrial,22.03977,88.09888,2026-11-16 02:51:00,83.6,-82.96,96.09,-24.02,24.21,-11.56,Heavy_Machinery,High
+785,Haldia Township Market,Commercial,22.06123,88.08591,2026-11-16 00:46:00,79.1,-101.36,85.5,-17.16,23.21,-9.17,Traffic_Horn,High
+786,Manjushree More Bus Stand,Commercial,22.05824,88.08202,2026-11-22 05:28:00,76.5,-114.18,89.38,-17.93,26.66,-10.45,Traffic_Horn,High
+787,Haldia Institute of Technology Campus,Silence_Zone,22.05033,88.07375,2026-11-22 02:14:00,44.3,-258.06,45.89,-4.42,11.72,-0.94,Ambient_Calm,Safe
+788,Haldia Petrochemicals Sector,Industrial,22.04474,88.10999,2026-11-17 14:44:00,83.3,-80.31,98.44,-19.84,27.99,-14.54,Heavy_Machinery,High
+789,Ranichak Flyover Construction,Industrial,22.04096,88.09457,2026-11-18 05:29:00,81.6,-72.72,90.25,-20.45,27.19,-14.3,Heavy_Machinery,High
+790,Ranichak Flyover Construction,Industrial,22.04025,88.0945,2026-11-18 09:06:00,92.0,-70.88,108.31,-27.2,35.84,-17.29,Construction_Drilling,Critical
+791,BC Roy Hospital Road,Silence_Zone,22.05916,88.07428,2026-11-15 22:37:00,82.6,-93.68,77.86,-17.31,23.95,-8.76,Traffic_Horn,High
+792,Manjushree More Bus Stand,Commercial,22.05668,88.08075,2026-11-22 02:55:00,69.4,-94.8,100.07,-17.73,27.66,-10.13,Traffic_Horn,Moderate
+793,City Centre Mall Junction,Commercial,22.05382,88.07871,2026-11-21 06:24:00,83.2,-96.42,83.0,-22.89,20.88,-12.53,Traffic_Horn,High
+794,Chiranjibpur Market Area,Commercial,22.03939,88.07717,2026-11-20 07:01:00,74.7,-113.0,86.25,-23.35,27.08,-9.98,Traffic_Horn,High
+795,Durgachak Crossing,Commercial,22.06821,88.11957,2026-11-22 05:37:00,89.1,-108.96,85.45,-19.58,22.75,-10.6,Traffic_Horn,Critical
+796,Sutahata Road Residential,Residential,22.08034,88.12438,2026-11-16 16:22:00,44.0,-258.82,49.36,-4.62,10.55,-1.42,Ambient_Calm,Safe
+797,City Centre Mall Junction,Commercial,22.05751,88.0805,2026-11-18 13:49:00,87.2,-75.28,88.43,-26.53,24.08,-14.27,Heavy_Machinery,Critical
+798,Manjushree More Bus Stand,Commercial,22.06057,88.08145,2026-11-20 01:28:00,69.1,-110.8,80.07,-23.65,25.67,-12.96,Traffic_Horn,Moderate
+799,Sutahata Road Residential,Residential,22.07821,88.12468,2026-11-15 16:13:00,73.0,-127.77,74.85,-11.69,17.26,-6.22,Crowd_Speech,High
+800,Sutahata Road Residential,Residential,22.07667,88.12674,2026-11-21 07:59:00,48.3,-262.32,36.52,-3.52,13.48,-0.73,Ambient_Calm,Safe
+801,Haldia Petrochemicals Sector,Industrial,22.04747,88.10821,2026-11-22 04:25:00,80.5,-59.82,101.91,-28.56,33.55,-16.82,Construction_Drilling,High
+802,Haldia Township Market,Commercial,22.06212,88.08255,2026-11-21 04:17:00,70.6,-105.15,87.59,-20.68,26.89,-10.77,Traffic_Horn,High
+803,City Centre Mall Junction,Commercial,22.05432,88.08201,2026-11-15 10:35:00,71.0,-120.5,89.89,-16.21,21.12,-12.48,Traffic_Horn,High
+804,Chiranjibpur Market Area,Commercial,22.036,88.07739,2026-11-20 09:06:00,79.0,-120.45,72.2,-8.21,19.78,-5.12,Crowd_Speech,High
+805,City Centre Mall Junction,Commercial,22.05439,88.07712,2026-11-19 23:06:00,70.5,-164.9,68.12,-8.85,18.12,-7.46,Crowd_Speech,High
+806,City Centre Mall Junction,Commercial,22.05363,88.0803,2026-11-19 00:15:00,60.8,-192.76,58.63,-15.3,14.25,-8.85,Crowd_Speech,Moderate
+807,Haldia Dock Complex Gate,Industrial,22.02862,88.06168,2026-11-18 00:20:00,80.1,-105.72,97.94,-29.1,32.57,-11.48,Heavy_Machinery,High
+808,Haldia Township Market,Commercial,22.06009,88.08398,2026-11-20 05:42:00,76.6,-115.77,90.32,-21.49,25.47,-10.33,Traffic_Horn,High
+809,Kshudiram Nagar Colony,Residential,22.05919,88.09182,2026-11-19 11:19:00,47.7,-257.61,56.18,-5.03,11.5,-0.95,Ambient_Calm,Safe
+810,Kshudiram Nagar Colony,Residential,22.05884,88.08739,2026-11-18 04:31:00,83.4,-122.87,93.07,-18.63,27.96,-11.11,Traffic_Horn,High
+811,City Centre Mall Junction,Commercial,22.05282,88.07908,2026-11-15 19:25:00,98.8,-115.18,84.54,-24.27,21.33,-11.48,Traffic_Horn,Critical
+812,BC Roy Hospital Road,Silence_Zone,22.06128,88.07597,2026-11-22 02:27:00,41.3,-254.66,35.01,-0.96,12.82,-2.05,Ambient_Calm,Safe
+813,Haldia Petrochemicals Sector,Industrial,22.04509,88.10829,2026-11-16 06:44:00,79.5,-82.97,97.47,-18.3,23.52,-8.22,Traffic_Horn,High
+814,Chiranjibpur Market Area,Commercial,22.03629,88.07836,2026-11-19 13:02:00,80.5,-106.57,80.35,-17.85,27.36,-10.02,Traffic_Horn,High
+815,BC Roy Hospital Road,Silence_Zone,22.05933,88.07305,2026-11-22 05:06:00,39.0,-273.84,38.25,-5.53,8.86,-1.43,Ambient_Calm,Safe
+816,Kshudiram Nagar Colony,Residential,22.06173,88.08376,2026-11-19 00:22:00,47.1,-252.6,44.57,-1.83,11.29,-3.82,Ambient_Calm,Safe
+817,Haldia Dock Complex Gate,Industrial,22.02696,88.05972,2026-11-18 02:07:00,86.8,-63.7,113.64,-30.76,32.2,-14.67,Construction_Drilling,Critical
+818,City Centre Mall Junction,Commercial,22.05169,88.07943,2026-11-19 14:26:00,76.9,-129.49,89.28,-25.48,28.21,-12.54,Traffic_Horn,High
+819,Haldia Petrochemicals Sector,Industrial,22.04779,88.10798,2026-11-16 22:33:00,78.2,-116.17,89.86,-25.9,25.67,-10.91,Traffic_Horn,High
+820,City Centre Mall Junction,Commercial,22.05474,88.07832,2026-11-15 07:44:00,75.3,-156.01,83.26,-11.81,17.91,-3.93,Crowd_Speech,High
+821,Chiranjibpur Market Area,Commercial,22.03908,88.07824,2026-11-20 17:53:00,85.8,-85.51,88.95,-20.25,26.89,-9.42,Traffic_Horn,Critical
+822,Haldia Township Market,Commercial,22.06244,88.08189,2026-11-20 05:50:00,83.7,-72.1,107.51,-29.21,30.97,-15.72,Construction_Drilling,High
+823,Durgachak Crossing,Commercial,22.06656,88.1183,2026-11-16 20:38:00,88.1,-85.91,97.57,-23.36,30.28,-13.75,Heavy_Machinery,Critical
+824,Manjushree More Bus Stand,Commercial,22.05667,88.08047,2026-11-16 07:20:00,91.9,-76.35,94.44,-23.69,37.97,-18.27,Construction_Drilling,Critical
+825,Ranichak Flyover Construction,Industrial,22.04321,88.09488,2026-11-21 06:13:00,89.5,-90.3,103.24,-33.8,37.05,-16.11,Construction_Drilling,Critical
+826,Manjushree More Bus Stand,Commercial,22.05717,88.07971,2026-11-18 16:26:00,63.5,-127.64,56.6,-16.72,14.12,-6.83,Crowd_Speech,Moderate
+827,Manjushree More Bus Stand,Commercial,22.05871,88.08218,2026-11-20 23:43:00,88.4,-109.94,85.01,-19.6,23.73,-9.29,Traffic_Horn,Critical
+828,BC Roy Hospital Road,Silence_Zone,22.06036,88.07632,2026-11-20 18:55:00,55.7,-250.07,48.55,-5.42,13.36,-3.56,Ambient_Calm,Moderate
+829,Chiranjibpur Market Area,Commercial,22.03364,88.07914,2026-11-19 05:39:00,80.2,-74.3,110.31,-29.86,37.84,-16.15,Construction_Drilling,High
+830,Manjushree More Bus Stand,Commercial,22.06011,88.08088,2026-11-15 06:14:00,68.7,-123.04,77.47,-6.85,25.72,-7.06,Crowd_Speech,Moderate
+831,Kshudiram Nagar Colony,Residential,22.05834,88.09018,2026-11-16 16:51:00,78.9,-170.59,82.24,-14.77,16.08,-7.05,Crowd_Speech,High
+832,Kshudiram Nagar Colony,Residential,22.0611,88.08819,2026-11-17 18:03:00,88.1,-93.0,96.31,-27.39,26.49,-14.01,Heavy_Machinery,Critical
+833,City Centre Mall Junction,Commercial,22.05282,88.07958,2026-11-17 07:38:00,86.8,-113.46,86.16,-17.94,23.73,-10.83,Traffic_Horn,Critical
+834,Haldia Petrochemicals Sector,Industrial,22.04867,88.10948,2026-11-21 14:10:00,74.3,-87.36,86.15,-22.46,26.48,-13.34,Traffic_Horn,High
+835,Haldia Petrochemicals Sector,Industrial,22.04446,88.10929,2026-11-20 12:30:00,90.8,-59.28,99.97,-33.24,36.05,-17.52,Construction_Drilling,Critical
+836,Durgachak Crossing,Commercial,22.06788,88.11854,2026-11-17 11:58:00,85.6,-101.93,88.46,-22.25,27.7,-10.62,Traffic_Horn,Critical
+837,Haldia Petrochemicals Sector,Industrial,22.04741,88.10716,2026-11-20 06:48:00,89.1,-88.02,99.94,-21.87,28.03,-15.63,Heavy_Machinery,Critical
+838,Durgachak Crossing,Commercial,22.06499,88.12009,2026-11-19 13:14:00,47.3,-261.22,33.69,-3.71,16.35,-1.12,Ambient_Calm,Safe
+839,Kshudiram Nagar Colony,Residential,22.06248,88.08959,2026-11-16 08:32:00,52.1,-249.31,37.19,-4.1,12.1,-2.51,Ambient_Calm,Safe
+840,Haldia Township Market,Commercial,22.06175,88.08044,2026-11-17 11:58:00,74.5,-186.51,68.82,-11.93,18.49,-6.09,Crowd_Speech,High
+841,Sutahata Road Residential,Residential,22.07822,88.12555,2026-11-19 09:11:00,69.4,-120.99,77.91,-12.2,18.31,-8.19,Crowd_Speech,Moderate
+842,Kshudiram Nagar Colony,Residential,22.05836,88.09177,2026-11-20 07:52:00,49.9,-247.02,43.82,-3.61,7.42,-3.07,Ambient_Calm,Safe
+843,Durgachak Crossing,Commercial,22.06658,88.11961,2026-11-16 07:16:00,56.5,-92.11,74.96,-16.28,17.34,-8.39,Crowd_Speech,Moderate
+844,Haldia Dock Complex Gate,Industrial,22.02858,88.06068,2026-11-18 21:47:00,50.1,-254.91,58.14,-1.37,6.25,-2.8,Ambient_Calm,Safe
+845,Haldia Dock Complex Gate,Industrial,22.02771,88.05811,2026-11-21 08:41:00,87.2,-90.06,95.48,-24.04,36.73,-15.36,Heavy_Machinery,Critical
+846,Durgachak Crossing,Commercial,22.06641,88.11817,2026-11-22 00:45:00,61.7,-121.79,89.2,-9.14,17.75,-3.14,Crowd_Speech,Moderate
+847,Sutahata Road Residential,Residential,22.07696,88.12319,2026-11-19 09:47:00,46.2,-256.89,45.01,-6.84,9.73,-1.1,Ambient_Calm,Safe
+848,Haldia Dock Complex Gate,Industrial,22.02923,88.06107,2026-11-16 12:45:00,91.9,-62.02,100.55,-29.01,32.85,-19.08,Construction_Drilling,Critical
+849,City Centre Mall Junction,Commercial,22.05282,88.07849,2026-11-15 19:51:00,93.1,-74.01,104.38,-32.27,35.82,-17.41,Construction_Drilling,Critical
+850,Haldia Township Market,Commercial,22.06284,88.08516,2026-11-19 00:31:00,71.5,-93.97,80.5,-24.34,24.3,-10.37,Traffic_Horn,High
+851,Sutahata Road Residential,Residential,22.07993,88.12517,2026-11-17 14:32:00,42.4,-256.66,29.04,-3.97,9.43,0.04,Ambient_Calm,Safe
+852,Haldia Petrochemicals Sector,Industrial,22.04715,88.10995,2026-11-21 21:32:00,87.3,-103.8,100.21,-26.31,30.97,-12.36,Heavy_Machinery,Critical
+853,Haldia Township Market,Commercial,22.06248,88.08481,2026-11-15 17:56:00,77.9,-92.81,88.15,-22.48,19.52,-11.59,Traffic_Horn,High
+854,Kshudiram Nagar Colony,Residential,22.05968,88.08813,2026-11-17 18:26:00,81.9,-156.85,77.12,-13.21,17.3,-7.13,Crowd_Speech,High
+855,Ranichak Flyover Construction,Industrial,22.04084,88.09413,2026-11-21 11:27:00,66.4,-128.7,69.55,-13.02,18.55,-6.85,Crowd_Speech,Moderate
+856,Chiranjibpur Market Area,Commercial,22.03534,88.07866,2026-11-20 06:29:00,84.7,-73.07,84.28,-19.57,19.23,-10.52,Traffic_Horn,High
+857,Haldia Institute of Technology Campus,Silence_Zone,22.04932,88.07022,2026-11-17 05:20:00,38.9,-243.29,47.55,-4.45,8.04,-0.31,Ambient_Calm,Safe
+858,Chiranjibpur Market Area,Commercial,22.03588,88.08141,2026-11-20 21:31:00,81.8,-108.57,91.12,-21.68,24.33,-9.46,Traffic_Horn,High
+859,Kshudiram Nagar Colony,Residential,22.05819,88.08879,2026-11-16 16:20:00,46.5,-243.46,24.1,-1.5,12.7,-1.69,Ambient_Calm,Safe
+860,Ranichak Flyover Construction,Industrial,22.04129,88.09344,2026-11-18 05:37:00,76.1,-82.9,89.02,-22.75,27.32,-11.8,Heavy_Machinery,High
+861,Haldia Township Market,Commercial,22.06143,88.08198,2026-11-16 00:24:00,74.2,-134.72,84.87,-13.69,22.72,-8.54,Traffic_Horn,High
+862,Chiranjibpur Market Area,Commercial,22.03511,88.07962,2026-11-22 04:38:00,67.1,-130.49,79.24,-13.48,21.62,-5.47,Crowd_Speech,Moderate
+863,Manjushree More Bus Stand,Commercial,22.05727,88.08246,2026-11-21 15:56:00,68.0,-98.65,97.81,-22.94,21.37,-10.31,Traffic_Horn,Moderate
+864,Manjushree More Bus Stand,Commercial,22.05658,88.07992,2026-11-20 19:01:00,78.8,-79.24,92.97,-20.39,29.63,-9.65,Traffic_Horn,High
+865,Chiranjibpur Market Area,Commercial,22.03483,88.07751,2026-11-15 19:54:00,90.1,-94.06,92.83,-15.75,25.5,-10.23,Traffic_Horn,Critical
+866,Kshudiram Nagar Colony,Residential,22.06188,88.09074,2026-11-17 00:43:00,43.8,-224.18,41.53,-2.02,9.11,-2.21,Ambient_Calm,Safe
+867,BC Roy Hospital Road,Silence_Zone,22.05819,88.07531,2026-11-19 19:01:00,43.7,-234.11,49.4,-5.39,16.97,-0.67,Ambient_Calm,Safe
+868,Haldia Institute of Technology Campus,Silence_Zone,22.0508,88.07373,2026-11-17 22:49:00,54.4,-255.35,40.21,-6.48,8.76,-2.21,Ambient_Calm,Safe
+869,Haldia Institute of Technology Campus,Silence_Zone,22.05077,88.07166,2026-11-16 03:41:00,71.9,-108.33,83.8,-20.46,24.99,-8.75,Traffic_Horn,High
+870,Haldia Dock Complex Gate,Industrial,22.02876,88.06027,2026-11-17 11:26:00,87.8,-81.32,105.25,-29.35,27.54,-13.79,Heavy_Machinery,Critical
+871,City Centre Mall Junction,Commercial,22.05279,88.07854,2026-11-19 11:54:00,83.5,-106.77,86.38,-17.57,21.29,-10.68,Traffic_Horn,High
+872,Haldia Township Market,Commercial,22.06104,88.08328,2026-11-18 20:30:00,87.3,-135.78,77.21,-9.86,13.03,-4.05,Crowd_Speech,Critical
+873,Chiranjibpur Market Area,Commercial,22.03648,88.0791,2026-11-17 08:04:00,69.4,-148.67,71.9,-16.63,12.76,-5.89,Crowd_Speech,Moderate
+874,Haldia Dock Complex Gate,Industrial,22.02597,88.06257,2026-11-17 08:55:00,93.7,-79.12,112.03,-34.23,32.68,-17.71,Construction_Drilling,Critical
+875,Sutahata Road Residential,Residential,22.07916,88.12389,2026-11-16 03:21:00,75.7,-106.7,81.38,-17.46,21.09,-13.11,Traffic_Horn,High
+876,BC Roy Hospital Road,Silence_Zone,22.05738,88.07608,2026-11-16 01:05:00,40.5,-243.69,39.16,-2.29,11.46,-0.11,Ambient_Calm,Safe
+877,City Centre Mall Junction,Commercial,22.0532,88.08165,2026-11-20 10:03:00,83.1,-94.63,90.57,-21.85,23.56,-12.73,Traffic_Horn,High
+878,Sutahata Road Residential,Residential,22.07967,88.12224,2026-11-20 07:29:00,49.8,-252.98,55.99,-7.44,12.19,-0.24,Ambient_Calm,Safe
+879,Chiranjibpur Market Area,Commercial,22.03355,88.07733,2026-11-21 20:31:00,89.9,-100.57,99.26,-25.58,30.07,-14.14,Heavy_Machinery,Critical
+880,City Centre Mall Junction,Commercial,22.05653,88.0797,2026-11-20 11:38:00,86.0,-126.47,82.26,-20.21,19.44,-9.95,Traffic_Horn,Critical
+881,Sutahata Road Residential,Residential,22.07872,88.12471,2026-11-15 15:38:00,71.2,-152.41,65.59,-21.0,18.24,-5.15,Crowd_Speech,High
+882,Manjushree More Bus Stand,Commercial,22.05941,88.08092,2026-11-18 21:12:00,92.8,-123.6,88.38,-23.81,29.28,-12.08,Traffic_Horn,Critical
+883,Haldia Institute of Technology Campus,Silence_Zone,22.05002,88.07143,2026-11-22 04:03:00,73.3,-130.4,73.74,-12.19,22.95,-8.77,Crowd_Speech,High
+884,Chiranjibpur Market Area,Commercial,22.03793,88.07872,2026-11-17 11:51:00,77.7,-132.53,77.48,-13.03,19.83,-8.64,Crowd_Speech,High
+885,Ranichak Flyover Construction,Industrial,22.04138,88.09225,2026-11-17 22:31:00,92.8,-91.21,95.16,-24.74,27.2,-12.51,Heavy_Machinery,Critical
+886,Chiranjibpur Market Area,Commercial,22.0353,88.07703,2026-11-17 20:47:00,80.4,-82.72,89.79,-18.02,30.65,-12.24,Traffic_Horn,High
+887,Ranichak Flyover Construction,Industrial,22.04066,88.09233,2026-11-18 01:35:00,87.7,-65.52,105.17,-28.87,39.63,-18.03,Construction_Drilling,Critical
+888,BC Roy Hospital Road,Silence_Zone,22.05779,88.07459,2026-11-19 01:29:00,38.5,-245.74,40.58,-5.46,12.74,-1.71,Ambient_Calm,Safe
+889,Chiranjibpur Market Area,Commercial,22.03659,88.07858,2026-11-18 21:08:00,77.7,-94.8,97.6,-24.36,23.47,-9.49,Traffic_Horn,High
+890,Manjushree More Bus Stand,Commercial,22.05529,88.08187,2026-11-20 10:17:00,78.2,-170.62,61.77,-12.78,20.2,-7.74,Crowd_Speech,High
+891,Kshudiram Nagar Colony,Residential,22.06233,88.08803,2026-11-18 18:43:00,50.5,-222.6,46.86,-5.3,6.22,-0.58,Ambient_Calm,Safe
+892,Haldia Dock Complex Gate,Industrial,22.02944,88.05918,2026-11-21 06:04:00,93.6,-85.27,97.66,-28.05,38.53,-17.64,Construction_Drilling,Critical
+893,Manjushree More Bus Stand,Commercial,22.0598,88.07848,2026-11-16 15:02:00,69.1,-158.29,87.52,-17.47,15.81,-9.22,Crowd_Speech,Moderate
+894,Manjushree More Bus Stand,Commercial,22.0566,88.0834,2026-11-18 06:42:00,90.4,-73.11,105.92,-29.36,37.03,-15.25,Construction_Drilling,Critical
+895,Kshudiram Nagar Colony,Residential,22.0588,88.08777,2026-11-17 07:51:00,73.7,-175.06,62.81,-12.43,19.81,-9.44,Crowd_Speech,High
+896,Haldia Township Market,Commercial,22.06314,88.08134,2026-11-17 04:44:00,66.6,-145.42,67.36,-17.82,22.97,-6.13,Crowd_Speech,Moderate
+897,Durgachak Crossing,Commercial,22.06727,88.1186,2026-11-21 14:56:00,73.0,-156.37,69.67,-13.91,17.65,-8.31,Crowd_Speech,High
+898,BC Roy Hospital Road,Silence_Zone,22.05787,88.07351,2026-11-18 12:17:00,45.0,-240.18,46.34,-5.53,6.28,-2.73,Ambient_Calm,Safe
+899,Haldia Township Market,Commercial,22.06312,88.08203,2026-11-20 00:10:00,35.0,-289.41,53.85,-3.44,10.2,-2.3,Ambient_Calm,Safe
+900,Haldia Petrochemicals Sector,Industrial,22.04639,88.10636,2026-11-18 18:42:00,84.6,-104.73,81.19,-24.11,25.67,-11.08,Traffic_Horn,High
+901,Haldia Petrochemicals Sector,Industrial,22.04731,88.10801,2026-11-15 23:04:00,78.9,-73.96,83.95,-22.58,31.07,-15.58,Heavy_Machinery,High
+902,Chiranjibpur Market Area,Commercial,22.03401,88.07974,2026-11-21 22:47:00,61.7,-141.47,68.4,-15.95,20.57,-9.97,Crowd_Speech,Moderate
+903,BC Roy Hospital Road,Silence_Zone,22.05877,88.07328,2026-11-16 03:57:00,41.4,-252.94,32.31,-3.35,10.06,-0.99,Ambient_Calm,Safe
+904,Durgachak Crossing,Commercial,22.06716,88.11809,2026-11-17 06:48:00,56.6,-167.79,79.3,-9.25,14.56,-9.08,Crowd_Speech,Moderate
+905,Haldia Township Market,Commercial,22.06336,88.08217,2026-11-20 07:56:00,77.2,-89.38,92.02,-18.44,21.97,-10.64,Traffic_Horn,High
+906,Sutahata Road Residential,Residential,22.0787,88.12486,2026-11-19 16:25:00,53.4,-232.55,43.78,-5.69,12.39,-3.01,Ambient_Calm,Safe
+907,City Centre Mall Junction,Commercial,22.05367,88.07997,2026-11-22 05:53:00,63.8,-150.58,58.1,-18.48,16.61,-9.22,Crowd_Speech,Moderate
+908,Chiranjibpur Market Area,Commercial,22.03555,88.08094,2026-11-17 12:26:00,83.0,-88.28,84.04,-18.85,24.22,-10.52,Traffic_Horn,High
+909,Sutahata Road Residential,Residential,22.07796,88.12444,2026-11-21 23:30:00,78.1,-83.1,86.65,-16.36,22.52,-9.21,Traffic_Horn,High
+910,BC Roy Hospital Road,Silence_Zone,22.05726,88.07691,2026-11-16 14:47:00,48.0,-262.53,36.5,-4.24,7.51,-2.09,Ambient_Calm,Safe
+911,City Centre Mall Junction,Commercial,22.05725,88.0787,2026-11-22 02:03:00,68.1,-117.44,87.96,-20.62,21.88,-9.24,Traffic_Horn,Moderate
+912,City Centre Mall Junction,Commercial,22.05283,88.08223,2026-11-17 13:58:00,87.1,-81.76,84.89,-18.26,26.8,-9.59,Traffic_Horn,Critical
+913,City Centre Mall Junction,Commercial,22.05631,88.079,2026-11-21 03:26:00,74.5,-90.28,90.83,-17.29,25.53,-13.15,Traffic_Horn,High
+914,Ranichak Flyover Construction,Industrial,22.04048,88.09662,2026-11-17 18:07:00,91.6,-71.14,107.35,-25.79,31.66,-16.05,Construction_Drilling,Critical
+915,BC Roy Hospital Road,Silence_Zone,22.05655,88.07582,2026-11-21 03:39:00,44.2,-267.04,52.05,-2.77,8.14,-4.0,Ambient_Calm,Safe
+916,Chiranjibpur Market Area,Commercial,22.03586,88.07887,2026-11-20 04:41:00,88.9,-70.77,94.33,-31.94,35.04,-17.88,Construction_Drilling,Critical
+917,Ranichak Flyover Construction,Industrial,22.04001,88.09117,2026-11-20 07:59:00,97.5,-79.24,109.33,-30.91,33.52,-18.25,Construction_Drilling,Critical
+918,Haldia Petrochemicals Sector,Industrial,22.04706,88.10815,2026-11-17 18:51:00,88.2,-106.66,88.85,-23.52,24.24,-12.67,Heavy_Machinery,Critical
+919,Haldia Petrochemicals Sector,Industrial,22.04727,88.10796,2026-11-21 00:28:00,70.5,-94.64,99.51,-22.12,25.74,-12.99,Traffic_Horn,High
+920,Ranichak Flyover Construction,Industrial,22.04176,88.09752,2026-11-21 06:16:00,91.4,-113.07,88.42,-23.31,24.75,-14.98,Heavy_Machinery,Critical
+921,Manjushree More Bus Stand,Commercial,22.06017,88.08166,2026-11-17 22:52:00,79.7,-116.6,88.93,-19.0,24.18,-12.68,Traffic_Horn,High
+922,Durgachak Crossing,Commercial,22.06825,88.11798,2026-11-17 09:47:00,80.2,-108.15,88.9,-18.67,31.64,-11.12,Traffic_Horn,High
+923,Ranichak Flyover Construction,Industrial,22.0428,88.09584,2026-11-20 05:14:00,78.6,-101.54,98.07,-22.59,29.09,-12.58,Heavy_Machinery,High
+924,Ranichak Flyover Construction,Industrial,22.04138,88.09431,2026-11-16 05:21:00,82.7,-106.59,91.57,-21.05,27.69,-15.19,Heavy_Machinery,High
+925,Chiranjibpur Market Area,Commercial,22.03947,88.07906,2026-11-21 19:11:00,64.4,-147.47,71.41,-16.0,21.06,-9.97,Crowd_Speech,Moderate
+926,Durgachak Crossing,Commercial,22.06731,88.11949,2026-11-17 10:54:00,75.9,-131.84,80.15,-8.36,21.84,-6.85,Crowd_Speech,High
+927,Durgachak Crossing,Commercial,22.0642,88.11834,2026-11-21 18:04:00,86.7,-109.34,96.94,-21.32,21.66,-11.22,Traffic_Horn,Critical
+928,Durgachak Crossing,Commercial,22.06734,88.12058,2026-11-18 05:44:00,68.1,-160.67,75.49,-16.61,18.86,-6.18,Crowd_Speech,Moderate
+929,BC Roy Hospital Road,Silence_Zone,22.05766,88.07381,2026-11-19 13:32:00,45.6,-226.73,39.03,-0.31,9.48,-1.19,Ambient_Calm,Safe
+930,Haldia Township Market,Commercial,22.06358,88.08436,2026-11-22 05:05:00,66.1,-170.33,81.39,-14.71,22.4,-8.16,Crowd_Speech,Moderate
+931,Durgachak Crossing,Commercial,22.06755,88.11887,2026-11-19 13:49:00,80.7,-104.93,78.74,-19.4,24.23,-8.78,Traffic_Horn,High
+932,City Centre Mall Junction,Commercial,22.05809,88.07723,2026-11-15 08:15:00,89.3,-83.84,89.45,-27.82,33.8,-11.52,Heavy_Machinery,Critical
+933,Manjushree More Bus Stand,Commercial,22.05946,88.08145,2026-11-20 08:31:00,84.0,-136.62,81.95,-17.76,22.49,-13.29,Traffic_Horn,High
+934,Haldia Dock Complex Gate,Industrial,22.02789,88.06346,2026-11-18 05:58:00,81.9,-106.63,93.33,-26.77,27.78,-12.83,Traffic_Horn,High
+935,Haldia Township Market,Commercial,22.06135,88.08268,2026-11-18 06:32:00,85.7,-93.64,94.19,-27.41,37.7,-18.0,Construction_Drilling,Critical
+936,Durgachak Crossing,Commercial,22.06712,88.11948,2026-11-15 12:17:00,80.9,-116.71,84.44,-18.98,26.61,-11.82,Traffic_Horn,High
+937,City Centre Mall Junction,Commercial,22.05354,88.07738,2026-11-21 15:54:00,86.4,-101.28,93.35,-25.91,30.57,-14.89,Heavy_Machinery,Critical
+938,Chiranjibpur Market Area,Commercial,22.03456,88.07903,2026-11-17 02:16:00,71.6,-80.52,86.39,-24.18,25.16,-11.91,Traffic_Horn,High
+939,Durgachak Crossing,Commercial,22.0661,88.11795,2026-11-17 12:20:00,82.7,-86.15,85.34,-21.59,16.72,-11.34,Traffic_Horn,High
+940,Durgachak Crossing,Commercial,22.06322,88.11655,2026-11-16 00:59:00,70.7,-89.54,85.09,-25.73,23.23,-10.6,Traffic_Horn,High
+941,Haldia Institute of Technology Campus,Silence_Zone,22.05091,88.07301,2026-11-20 20:03:00,65.0,-129.56,73.68,-21.57,19.5,-6.49,Crowd_Speech,Moderate
+942,Haldia Institute of Technology Campus,Silence_Zone,22.05044,88.07313,2026-11-19 18:26:00,50.2,-279.94,32.27,-2.94,9.49,-2.32,Ambient_Calm,Safe
+943,BC Roy Hospital Road,Silence_Zone,22.05829,88.07291,2026-11-19 19:13:00,49.0,-271.22,37.57,-3.92,12.49,-1.01,Ambient_Calm,Safe
+944,Chiranjibpur Market Area,Commercial,22.03732,88.07842,2026-11-19 01:15:00,85.0,-88.71,101.84,-28.92,33.02,-17.09,Construction_Drilling,Critical
+945,City Centre Mall Junction,Commercial,22.05373,88.08064,2026-11-19 20:14:00,84.9,-91.28,81.59,-20.22,27.48,-9.61,Traffic_Horn,High
+946,Haldia Institute of Technology Campus,Silence_Zone,22.04973,88.07149,2026-11-20 17:02:00,45.9,-249.21,35.82,-2.24,10.76,-1.29,Ambient_Calm,Safe
+947,City Centre Mall Junction,Commercial,22.05433,88.07959,2026-11-15 13:34:00,66.5,-138.56,70.34,-8.81,20.07,-6.51,Crowd_Speech,Moderate
+948,Durgachak Crossing,Commercial,22.0669,88.1187,2026-11-16 10:08:00,63.2,-100.89,79.91,-21.69,22.67,-9.84,Crowd_Speech,Moderate
+949,BC Roy Hospital Road,Silence_Zone,22.05783,88.07537,2026-11-15 12:06:00,70.5,-111.0,72.74,-16.82,22.12,-8.24,Crowd_Speech,High
+950,Kshudiram Nagar Colony,Residential,22.06216,88.08954,2026-11-15 13:29:00,68.3,-148.74,57.96,-16.71,21.93,-6.43,Crowd_Speech,Moderate
+951,Chiranjibpur Market Area,Commercial,22.03458,88.07816,2026-11-17 07:55:00,78.8,-110.8,87.24,-21.75,26.1,-13.87,Traffic_Horn,High
+952,Haldia Dock Complex Gate,Industrial,22.02598,88.06288,2026-11-16 01:36:00,74.8,-100.06,91.02,-23.08,27.27,-11.05,Heavy_Machinery,High
+953,Ranichak Flyover Construction,Industrial,22.03987,88.09653,2026-11-15 12:15:00,50.2,-243.77,45.14,-5.5,8.87,-1.26,Ambient_Calm,Safe
+954,Haldia Petrochemicals Sector,Industrial,22.04628,88.1107,2026-11-20 02:29:00,36.8,-258.32,45.05,-0.71,7.21,-2.33,Ambient_Calm,Safe
+955,City Centre Mall Junction,Commercial,22.05762,88.07945,2026-11-21 21:41:00,82.7,-95.18,99.83,-26.08,26.41,-14.11,Heavy_Machinery,High
+956,Sutahata Road Residential,Residential,22.07905,88.12144,2026-11-20 15:56:00,47.6,-240.33,42.67,-5.58,9.13,-2.03,Ambient_Calm,Safe
+957,Durgachak Crossing,Commercial,22.0665,88.11977,2026-11-16 19:14:00,89.0,-105.8,87.39,-21.74,23.39,-10.86,Traffic_Horn,Critical
+958,Haldia Dock Complex Gate,Industrial,22.02803,88.06258,2026-11-18 05:14:00,74.7,-88.42,88.61,-18.14,22.42,-11.85,Traffic_Horn,High
+959,Kshudiram Nagar Colony,Residential,22.06075,88.08753,2026-11-16 03:09:00,36.8,-244.9,44.38,-5.79,11.15,-2.07,Ambient_Calm,Safe
+960,Haldia Petrochemicals Sector,Industrial,22.04825,88.10835,2026-11-16 15:06:00,82.3,-82.48,88.26,-18.42,24.06,-9.59,Traffic_Horn,High
+961,BC Roy Hospital Road,Silence_Zone,22.0573,88.07543,2026-11-22 02:24:00,40.7,-268.25,48.91,-6.63,12.76,-1.31,Ambient_Calm,Safe
+962,Chiranjibpur Market Area,Commercial,22.03457,88.07866,2026-11-17 00:35:00,49.7,-269.96,47.2,-5.95,8.27,-1.23,Ambient_Calm,Safe
+963,Ranichak Flyover Construction,Industrial,22.03896,88.09734,2026-11-15 21:38:00,84.3,-84.77,96.15,-24.11,28.29,-12.95,Heavy_Machinery,High
+964,Kshudiram Nagar Colony,Residential,22.06226,88.0869,2026-11-20 02:06:00,37.6,-262.79,41.3,-5.13,8.61,-2.53,Ambient_Calm,Safe
+965,BC Roy Hospital Road,Silence_Zone,22.05897,88.0748,2026-11-20 20:41:00,57.4,-287.79,42.59,-4.35,9.86,-2.61,Ambient_Calm,Moderate
+966,Ranichak Flyover Construction,Industrial,22.04104,88.09616,2026-11-18 06:43:00,88.7,-52.65,102.9,-29.89,39.61,-14.22,Construction_Drilling,Critical
+967,Haldia Dock Complex Gate,Industrial,22.02935,88.06038,2026-11-19 11:38:00,60.1,-153.45,78.21,-9.22,15.51,-5.21,Crowd_Speech,Moderate
+968,BC Roy Hospital Road,Silence_Zone,22.05632,88.07516,2026-11-19 12:48:00,46.0,-260.22,52.7,-5.89,12.13,-2.36,Ambient_Calm,Safe
+969,BC Roy Hospital Road,Silence_Zone,22.05617,88.07405,2026-11-21 00:11:00,43.3,-267.95,44.8,-3.22,8.41,-0.67,Ambient_Calm,Safe
+970,Haldia Institute of Technology Campus,Silence_Zone,22.04989,88.07258,2026-11-21 12:47:00,51.3,-278.06,32.13,-3.73,11.54,-0.69,Ambient_Calm,Safe
+971,Haldia Petrochemicals Sector,Industrial,22.04594,88.1077,2026-11-22 02:10:00,87.4,-60.53,104.46,-32.11,40.07,-17.34,Construction_Drilling,Critical
+972,Durgachak Crossing,Commercial,22.07043,88.11793,2026-11-20 01:05:00,88.4,-64.62,99.97,-25.8,34.41,-16.19,Construction_Drilling,Critical
+973,Chiranjibpur Market Area,Commercial,22.03398,88.07829,2026-11-19 01:29:00,68.1,-100.23,95.9,-24.91,25.72,-10.33,Traffic_Horn,Moderate
+974,Haldia Petrochemicals Sector,Industrial,22.04599,88.10774,2026-11-19 09:50:00,99.0,-61.5,104.02,-31.08,33.37,-17.05,Construction_Drilling,Critical
+975,City Centre Mall Junction,Commercial,22.0549,88.08101,2026-11-19 17:16:00,77.0,-121.79,73.85,-5.76,24.93,-9.73,Crowd_Speech,High
+976,Manjushree More Bus Stand,Commercial,22.06041,88.08144,2026-11-20 17:54:00,68.0,-138.36,56.48,-10.29,20.06,-9.62,Crowd_Speech,Moderate
+977,Manjushree More Bus Stand,Commercial,22.05791,88.08456,2026-11-21 00:33:00,74.1,-113.69,88.59,-24.44,24.27,-8.95,Traffic_Horn,High
+978,Kshudiram Nagar Colony,Residential,22.05799,88.08856,2026-11-20 04:21:00,40.8,-263.43,37.88,-4.91,10.43,-2.31,Ambient_Calm,Safe
+979,Haldia Institute of Technology Campus,Silence_Zone,22.05278,88.07237,2026-11-16 03:55:00,42.8,-258.52,41.18,-4.34,11.93,-1.2,Ambient_Calm,Safe
+980,Haldia Township Market,Commercial,22.06021,88.08459,2026-11-19 20:59:00,91.0,-110.86,90.12,-21.26,23.28,-11.37,Traffic_Horn,Critical
+981,Haldia Dock Complex Gate,Industrial,22.02939,88.06294,2026-11-18 23:57:00,81.5,-60.59,110.77,-31.58,40.46,-15.73,Construction_Drilling,High
+982,Ranichak Flyover Construction,Industrial,22.03942,88.09632,2026-11-17 16:10:00,73.5,-113.21,93.56,-18.36,23.1,-11.55,Traffic_Horn,High
+983,BC Roy Hospital Road,Silence_Zone,22.05776,88.07588,2026-11-20 15:56:00,67.8,-103.12,76.88,-13.78,15.74,-9.02,Crowd_Speech,Moderate
+984,Sutahata Road Residential,Residential,22.07892,88.12397,2026-11-16 14:26:00,52.8,-231.22,33.76,-1.68,13.03,-3.04,Ambient_Calm,Safe
+985,Durgachak Crossing,Commercial,22.06527,88.118,2026-11-15 23:08:00,77.9,-85.69,98.06,-28.04,32.32,-11.67,Heavy_Machinery,High
+986,Ranichak Flyover Construction,Industrial,22.04256,88.09618,2026-11-16 11:43:00,86.9,-83.35,87.97,-21.11,33.05,-15.24,Heavy_Machinery,Critical
+987,Sutahata Road Residential,Residential,22.07879,88.12316,2026-11-15 21:54:00,74.0,-136.07,65.08,-17.23,12.89,-6.86,Crowd_Speech,High
+988,BC Roy Hospital Road,Silence_Zone,22.06031,88.07437,2026-11-20 13:59:00,46.6,-236.56,37.85,-4.2,7.51,-1.56,Ambient_Calm,Safe
+989,Kshudiram Nagar Colony,Residential,22.06001,88.09083,2026-11-16 02:42:00,36.6,-275.91,44.12,-5.03,10.78,-0.08,Ambient_Calm,Safe
+990,Ranichak Flyover Construction,Industrial,22.04065,88.09573,2026-11-16 22:46:00,80.1,-90.55,93.34,-20.03,30.62,-13.27,Heavy_Machinery,High
+991,Haldia Petrochemicals Sector,Industrial,22.04591,88.10877,2026-11-18 22:31:00,81.5,-84.12,86.49,-23.49,30.04,-11.15,Heavy_Machinery,High
+992,Haldia Township Market,Commercial,22.06328,88.08049,2026-11-20 13:10:00,73.3,-137.62,73.53,-16.56,15.93,-4.96,Crowd_Speech,High
+993,Haldia Petrochemicals Sector,Industrial,22.04735,88.10846,2026-11-19 12:47:00,90.7,-81.96,107.68,-26.54,31.8,-15.34,Heavy_Machinery,Critical
+994,Kshudiram Nagar Colony,Residential,22.06008,88.08884,2026-11-22 04:07:00,44.3,-255.79,34.01,-6.39,10.28,-2.99,Ambient_Calm,Safe
+995,Haldia Township Market,Commercial,22.0611,88.08384,2026-11-20 09:07:00,87.5,-109.2,85.56,-17.95,23.23,-12.01,Traffic_Horn,Critical
+996,Haldia Dock Complex Gate,Industrial,22.03031,88.06212,2026-11-16 23:42:00,73.3,-108.95,101.99,-17.55,27.57,-9.45,Traffic_Horn,High
+997,Haldia Dock Complex Gate,Industrial,22.02925,88.06411,2026-11-17 11:14:00,87.1,-90.86,96.48,-23.37,27.18,-12.54,Heavy_Machinery,Critical
+998,Ranichak Flyover Construction,Industrial,22.04306,88.09544,2026-11-18 15:00:00,89.2,-67.49,99.21,-30.92,37.5,-14.33,Construction_Drilling,Critical
+999,Chiranjibpur Market Area,Commercial,22.03833,88.07895,2026-11-20 21:25:00,51.7,-272.17,41.75,-4.56,11.0,-1.78,Ambient_Calm,Safe
+1000,BC Roy Hospital Road,Silence_Zone,22.05555,88.07254,2026-11-16 20:16:00,53.4,-240.42,38.98,-2.89,12.58,-1.99,Ambient_Calm,Safe

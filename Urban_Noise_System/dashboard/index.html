@@ -1,0 +1,306 @@
+<title>Haldia noise map</title>
+<meta name="claude:search" content="Interactive urban noise pollution dashboard for Haldia, West Bengal. A map of 1,000 smartphone noise readings by location with filters for risk level, hour and zone, hotspot rings, CPCB limit compliance, hourly charts, a reading checker and model results. Also called noise heatmap or sound level monitor.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: summary strip on top, then map beside a location panel, then charts, checker and model notes.
+   Palette: teal-slate accent, four fixed risk colours that always mean Safe / Moderate / High / Critical. */
+:root{
+  --bg:#f3f6f5; --surface:#ffffff; --fg:#13211f; --muted:#566864; --line:#dbe3e0; --accent:#1d5566; --accent-soft:#e1eef1;
+  --map:#eaf0ee; --grid:#d3dcd9;
+  --safe:#2a9d8f; --mod:#d9a520; --high:#e8702a; --crit:#c1121f;
+  --font-display:"Space Grotesk",system-ui,sans-serif; --font-body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1514; --surface:#16211f; --fg:#e5eeeb; --muted:#93a8a3; --line:#293935; --accent:#7ec6d6; --accent-soft:#1c3237;
+  --map:#111b19; --grid:#1f2e2b;
+  --safe:#3fc2b2; --mod:#eec04a; --high:#f58a45; --crit:#ef4b5a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1514; --surface:#16211f; --fg:#e5eeeb; --muted:#93a8a3; --line:#293935; --accent:#7ec6d6; --accent-soft:#1c3237;
+  --map:#111b19; --grid:#1f2e2b;
+  --safe:#3fc2b2; --mod:#eec04a; --high:#f58a45; --crit:#ef4b5a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14px;line-height:1.5;
+  padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:28px;line-height:1.15} h2{font-size:17px} h3{font-size:14px}
+.sub{color:var(--muted);margin:6px 0 0;max-width:68ch}
+.eyebrow{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+.kpi b{display:block;font-family:var(--font-display);font-size:24px;line-height:1.2;margin-top:2px}
+.kpi span.l{font-size:12px;color:var(--muted)}
+.main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;min-width:0}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:transparent;color:var(--fg);
+  border-radius:999px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--c,var(--muted))}
+.chip[aria-pressed="false"]{opacity:.45}
+.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.chip:focus-visible,select:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+label.f{display:flex;flex-direction:column;gap:2px;font-size:11px;color:var(--muted)}
+select,input[type=number]{font:inherit;font-size:13px;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:5px 8px;min-width:0}
+input[type=range]{accent-color:var(--accent);width:150px}
+.mapbox{position:relative;background:var(--map);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1.25;touch-action:manipulation}
+.tip{position:absolute;pointer-events:none;background:var(--fg);color:var(--bg);font-size:12px;padding:6px 8px;border-radius:6px;max-width:220px;display:none;z-index:2}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);margin-top:10px;align-items:center}
+.legend .sw{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:-1px;margin-right:4px}
+.legend .ring{display:inline-block;width:12px;height:12px;border:1.5px dashed var(--crit);border-radius:50%;vertical-align:-2px;margin-right:4px}
+.toggle{display:flex;gap:14px;font-size:12px;color:var(--muted)}
+.toggle label{display:flex;gap:5px;align-items:center;cursor:pointer}
+.loclist{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:2px;max-height:360px;overflow:auto}
+.loc{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:7px 8px;border-radius:6px;cursor:pointer;border:1px solid transparent;background:none;color:inherit;font:inherit;text-align:left;width:100%}
+.loc:hover{background:var(--accent-soft)} .loc[aria-current="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.loc .nm{font-weight:500;min-width:0;overflow-wrap:anywhere} .loc .v{font-variant-numeric:tabular-nums;font-weight:600}
+.bar{grid-column:1/-1;height:5px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar>div{height:100%;border-radius:3px}
+.small{font-size:12px;color:var(--muted)}
+.detail{margin-top:12px;border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}
+.kv div{display:flex;justify-content:space-between;gap:8px;font-size:13px;border-bottom:1px dotted var(--line);padding-bottom:3px}
+.kv span{color:var(--muted)} .kv b{font-variant-numeric:tabular-nums;text-align:right}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+svg text{fill:var(--muted);font-size:11px;font-family:var(--font-body)}
+svg .ax{stroke:var(--grid)} svg .ln{stroke:var(--accent);fill:none;stroke-width:2}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:600;font-size:12px;color:#fff}
+.check{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:10px}
+.result{margin-top:12px;padding:12px;border-radius:6px;background:var(--accent-soft);display:flex;flex-direction:column;gap:6px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600}
+td.n{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.scroll{overflow-x:auto}
+.note{border-left:3px solid var(--high);padding:8px 12px;background:var(--accent-soft);border-radius:0 6px 6px 0;margin:12px 0 0;max-width:80ch}
+@media (max-width:820px){.main{grid-template-columns:minmax(0,1fr)} h1{font-size:23px} .loclist{max-height:none}}
+@media (prefers-reduced-motion:no-preference){.bar>div{transition:width .3s}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Smartphone noise monitoring · Haldia, West Bengal · 15–22 Nov 2026</div>
+    <h1>Haldia noise map</h1>
+    <p class="sub">1,000 smartphone readings (decibels, audio features, GPS) across 12 sites, scored against the CPCB ambient noise limits and grouped into risk levels.</p>
+  </header>
+
+  <section class="kpis" id="kpis" aria-label="Summary of current filter"></section>
+
+  <section class="main">
+    <div class="panel">
+      <div class="controls">
+        <div class="chips" id="riskChips" role="group" aria-label="Risk levels"></div>
+        <label class="f">Zone type<select id="zone"><option value="">All zones</option></select></label>
+        <label class="f">Hours <span class="num" id="hrLabel">0 – 23</span>
+          <span style="display:flex;gap:6px"><input type="range" id="h0" min="0" max="23" value="0" aria-label="From hour"><input type="range" id="h1" min="0" max="23" value="23" aria-label="To hour"></span></label>
+      </div>
+      <div class="mapbox"><canvas id="map" width="900" height="720" role="img" aria-label="Noise map of Haldia monitoring sites"></canvas><div class="tip" id="tip"></div></div>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--safe)"></i>Safe &lt;55 dB</span>
+        <span><i class="sw" style="background:var(--mod)"></i>Moderate 55–70</span>
+        <span><i class="sw" style="background:var(--high)"></i>High 70–85</span>
+        <span><i class="sw" style="background:var(--crit)"></i>Critical ≥85</span>
+        <span><i class="ring"></i>Hotspot (300 m cluster)</span>
+        <span class="toggle" style="margin-left:auto">
+          <label><input type="checkbox" id="tHeat" checked>Heat</label>
+          <label><input type="checkbox" id="tPts">Readings</label>
+          <label><input type="checkbox" id="tHot" checked>Hotspots</label>
+        </span>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Sites ranked by noise</h2>
+      <p class="small" style="margin:4px 0 0">Share of readings above the CPCB limit for the zone and time of day. Select a site to see details.</p>
+      <ul class="loclist" id="locs"></ul>
+      <div class="detail" id="detail"></div>
+    </div>
+  </section>
+
+  <section class="row2">
+    <div class="panel"><h2>Noise through the day</h2><p class="small" style="margin:4px 0 8px">Mean dB by hour for the current filter. Shaded bands are night (22:00–06:00).</p><div id="hourly"></div></div>
+    <div class="panel"><h2>What is making the noise</h2><p class="small" style="margin:4px 0 8px">Risk mix for each recognised source in the current filter.</p><div id="sources"></div></div>
+  </section>
+
+  <section class="panel">
+    <h2>Check a reading</h2>
+    <p class="small" style="margin:4px 0 0">Enter a calibrated dB reading to get its risk level and see whether it breaks the CPCB limit for that zone.</p>
+    <div class="check">
+      <label class="f">Zone<select id="cZone"></select></label>
+      <label class="f">Level (dB)<input type="number" id="cDb" value="78" min="20" max="130" step="0.1"></label>
+      <label class="f">Hour of day<input type="number" id="cHr" value="21" min="0" max="23" step="1"></label>
+    </div>
+    <div class="result" id="cOut" aria-live="polite"></div>
+  </section>
+
+  <section class="panel">
+    <h2>How the models perform</h2>
+    <p class="note"><b>Why dB is not fed to the risk model.</b> The risk label in this dataset is set by dB thresholds, so a threshold rule on dB alone scores <b class="num" id="mRule"></b>. A model given dB would only relearn that rule. The system therefore uses the rule when a calibrated dB value exists and uses ML only where dB is not trustworthy.</p>
+    <div class="scroll" style="margin-top:12px"><table>
+      <thead><tr><th>Module</th><th>Used when</th><th>Inputs</th><th>Result (5-fold CV)</th></tr></thead>
+      <tbody id="mTable"></tbody></table></div>
+  </section>
+</div>
+
+<script>
+const RISK=["Safe","Moderate","High","Critical"], RC={Safe:"--safe",Moderate:"--mod",High:"--high",Critical:"--crit"};
+const SRC_NAME={Ambient_Calm:"Ambient calm",Construction_Drilling:"Construction drilling",Crowd_Speech:"Crowd and speech",Heavy_Machinery:"Heavy machinery",Traffic_Horn:"Traffic horns"};
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const $=id=>document.getElementById(id);
+const riskOf=db=>db<55?"Safe":db<70?"Moderate":db<85?"High":"Critical";
+const pct=x=>Math.round(x*100)+"%";
+let D,state={risk:new Set(RISK),zone:"",h0:0,h1:23,sel:null,heat:true,pts:false,hot:true};
+let view,hit=[];
+
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;init();render();}).catch(()=>{document.querySelector(".wrap").insertAdjacentHTML("beforeend","<p>Data could not be loaded.</p>")});
+
+function init(){
+  $("riskChips").innerHTML=RISK.map(r=>`<button class="chip" aria-pressed="true" data-r="${r}" style="--c:var(${RC[r]})"><i></i>${r}</button>`).join("");
+  $("riskChips").onclick=e=>{const b=e.target.closest("button");if(!b)return;const r=b.dataset.r;
+    state.risk.has(r)?state.risk.delete(r):state.risk.add(r);b.setAttribute("aria-pressed",state.risk.has(r));render()};
+  const zones=Object.keys(D.cpcb);
+  $("zone").innerHTML+=zones.map(z=>`<option value="${z}">${z.replace("_"," ")}</option>`).join("");
+  $("cZone").innerHTML=zones.map(z=>`<option value="${z}">${z.replace("_"," ")}</option>`).join("");
+  $("zone").onchange=e=>{state.zone=e.target.value;render()};
+  const hr=()=>{let a=+$("h0").value,b=+$("h1").value;if(a>b)[a,b]=[b,a];state.h0=a;state.h1=b;$("hrLabel").textContent=a+" – "+b;render()};
+  $("h0").oninput=hr;$("h1").oninput=hr;
+  ["Heat","Pts","Hot"].forEach(k=>$("t"+k).onchange=e=>{state[k.toLowerCase()]=e.target.checked;drawMap()});
+  ["cZone","cDb","cHr"].forEach(i=>$(i).oninput=check);check();
+  const m=D.metrics;$("mRule").textContent=pct(m.rule_acc);
+  $("mTable").innerHTML=[
+   ["Calibrated rule","Phone microphone is calibrated","dB","dB thresholds → risk",pct(m.rule_acc)+" (exact by definition)"],
+   ["Risk from audio","Gain unknown, no dB available","5 MFCCs, zone type, hour","Random forest classifier",`${pct(m.risk_nodb_acc)} exact, ${pct(m.risk_nodb_within1)} within one level`],
+   ["dB estimator","Same case, gives a number to show users","5 MFCCs, zone type, hour","Gradient boosting regression → rule",`${m.reg_mae.toFixed(1)} dB mean error, ${pct(m.reg_risk_acc)} risk accuracy`],
+   ["Source recognition","Always","dB and 5 MFCCs","Random forest classifier",pct(m.source_acc)+" accuracy"]
+  ].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}<br><span class="small">${r[3]}</span></td><td class="n">${r[4]}</td></tr>`).join("");
+  const cv=$("map");
+  cv.addEventListener("mousemove",onMove);cv.addEventListener("mouseleave",()=>$("tip").style.display="none");
+  cv.addEventListener("click",e=>{const h=pick(e);if(h){state.sel=h.loc.location_name;render()}});
+  new ResizeObserver(drawMap).observe(cv.parentElement);
+  matchMedia("(prefers-color-scheme:dark)").addEventListener("change",()=>setTimeout(render,50));
+  new MutationObserver(()=>setTimeout(render,50)).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+}
+
+const filtered=()=>D.readings.filter(r=>state.risk.has(r.risk_level)&&(!state.zone||r.zone_type===state.zone)&&r.hour>=state.h0&&r.hour<=state.h1);
+
+function render(){
+  const rows=filtered();
+  const ex=rows.filter(r=>r.decibel_db>r.limit_db).length, crit=rows.filter(r=>r.risk_level==="Critical").length;
+  const mean=rows.length?rows.reduce((s,r)=>s+r.decibel_db,0)/rows.length:0;
+  const kp=[["Readings",rows.length.toLocaleString()],["Mean level",rows.length?mean.toFixed(1)+" dB":"–"],
+    ["Above CPCB limit",rows.length?pct(ex/rows.length):"–"],["Critical readings",crit.toLocaleString()],["Hotspots found",D.hotspots.length]];
+  $("kpis").innerHTML=kp.map(k=>`<div class="kpi"><span class="l">${k[0]}</span><b class="num">${k[1]}</b></div>`).join("");
+  locList(rows);drawMap();hourly(rows);sources(rows);detail(rows);
+}
+
+function locStats(rows){
+  const by={};rows.forEach(r=>{(by[r.location_name]??=[]).push(r)});
+  return D.locations.map(l=>{const g=by[l.location_name]||[];
+    return {...l,fn:g.length,fmean:g.length?g.reduce((s,r)=>s+r.decibel_db,0)/g.length:null,fex:g.length?g.filter(r=>r.decibel_db>r.limit_db).length/g.length:null,g}});
+}
+function locList(rows){
+  const s=locStats(rows).filter(l=>l.fn>0).sort((a,b)=>b.fex-a.fex);
+  $("locs").innerHTML=s.length?s.map(l=>`<li><button class="loc" data-n="${l.location_name}" ${state.sel===l.location_name?'aria-current="true"':''}>
+    <span class="nm">${l.location_name}<br><span class="small">${l.zone_type.replace("_"," ")} · ${l.fmean.toFixed(1)} dB mean · ${l.fn} readings</span></span><span class="v">${pct(l.fex)}</span>
+    <span class="bar"><div style="width:${l.fex*100}%;background:var(${RC[riskOf(l.fmean)]})"></div></span></button></li>`).join(""):'<li class="small">No readings match the current filter.</li>';
+  $("locs").onclick=e=>{const b=e.target.closest(".loc");if(b){state.sel=state.sel===b.dataset.n?null:b.dataset.n;render()}};
+}
+function detail(rows){
+  const el=$("detail");if(!state.sel){el.innerHTML='<span class="small">Select a site on the map or in the list.</span>';return}
+  const l=locStats(rows).find(x=>x.location_name===state.sel);const [dl,nl]=D.cpcb[l.zone_type];
+  if(!l.fn){el.innerHTML=`<h3>${l.location_name}</h3><span class="small">No readings in the current filter.</span>`;return}
+  const src={};l.g.forEach(r=>src[r.noise_source]=(src[r.noise_source]||0)+1);
+  const top=Object.entries(src).sort((a,b)=>b[1]-a[1]);
+  const sorted=l.g.map(r=>r.decibel_db).sort((a,b)=>a-b),p90=sorted[Math.floor(sorted.length*.9)];
+  el.innerHTML=`<h3>${l.location_name}</h3>
+  <div class="kv"><div><span>Zone</span><b>${l.zone_type.replace("_"," ")}</b></div><div><span>CPCB limit</span><b>${dl} day / ${nl} night</b></div>
+  <div><span>Mean</span><b>${l.fmean.toFixed(1)} dB</b></div><div><span>Loudest 10%</span><b>≥ ${p90.toFixed(1)} dB</b></div>
+  <div><span>Above limit</span><b>${pct(l.fex)}</b></div><div><span>Readings</span><b>${l.fn}</b></div></div>
+  <div class="small">Main sources: ${top.slice(0,3).map(([k,v])=>`${SRC_NAME[k]||k} ${pct(v/l.fn)}`).join(", ")}</div>`;
+}
+
+/* ---- map ---- */
+function project(w,h){
+  const la=D.locations.map(l=>l.lat),lo=D.locations.map(l=>l.lon);
+  const pad=.12,lat0=Math.min(...la),lat1=Math.max(...la),lon0=Math.min(...lo),lon1=Math.max(...lo);
+  const k=Math.cos(lat0*Math.PI/180),spanX=(lon1-lon0)*k,spanY=lat1-lat0;
+  const sc=Math.min(w*(1-2*pad)/spanX,h*(1-2*pad)/spanY),ox=(w-spanX*sc)/2,oy=(h-spanY*sc)/2;
+  return {x:lon=>ox+(lon-lon0)*k*sc,y:lat=>h-oy-(lat-lat0)*sc,mpp:1/(sc/111320)}; // mpp: metres per pixel
+}
+function drawMap(){
+  if(!D)return;const cv=$("map"),box=cv.parentElement,w=box.clientWidth,h=Math.round(w/1.25),dpr=devicePixelRatio||1;
+  cv.width=w*dpr;cv.height=h*dpr;const c=cv.getContext("2d");c.setTransform(dpr,0,0,dpr,0,0);
+  c.fillStyle=css("--map");c.fillRect(0,0,w,h);
+  const P=view=project(w,h);
+  c.strokeStyle=css("--grid");c.lineWidth=1;c.beginPath();
+  for(let x=0;x<w;x+=w/10){c.moveTo(x,0);c.lineTo(x,h)}for(let y=0;y<h;y+=h/8){c.moveTo(0,y);c.lineTo(w,y)}c.stroke();
+  const rows=filtered();
+  if(state.heat){
+    c.save();rows.forEach(r=>{const x=P.x(r.longitude),y=P.y(r.latitude),rad=Math.max(16,45/P.mpp*1.0*3);
+      const col=css(RC[r.risk_level]),g=c.createRadialGradient(x,y,0,x,y,rad);
+      g.addColorStop(0,col+"55");g.addColorStop(1,col+"00");c.fillStyle=g;c.fillRect(x-rad,y-rad,rad*2,rad*2)});c.restore();
+  }
+  if(state.pts)rows.forEach(r=>{c.fillStyle=css(RC[r.risk_level]);c.globalAlpha=.7;c.beginPath();c.arc(P.x(r.longitude),P.y(r.latitude),2.2,0,7);c.fill()});
+  c.globalAlpha=1;
+  if(state.hot){c.setLineDash([5,4]);c.lineWidth=1.8;c.strokeStyle=css("--crit");
+    D.hotspots.forEach(hs=>{c.beginPath();c.arc(P.x(hs.lon),P.y(hs.lat),300/P.mpp,0,7);c.stroke()});c.setLineDash([])}
+  hit=[];const stats=locStats(rows);
+  stats.forEach(l=>{const x=P.x(l.lon),y=P.y(l.lat),on=l.fn>0,rad=7+Math.sqrt(l.n)*.6,sel=state.sel===l.location_name;
+    c.beginPath();c.arc(x,y,rad,0,7);c.fillStyle=on?css(RC[riskOf(l.fmean)]):css("--map");c.globalAlpha=on?1:.9;c.fill();c.globalAlpha=1;
+    c.lineWidth=sel?3:1.5;c.strokeStyle=sel?css("--fg"):css("--surface");c.stroke();
+    if(!on){c.setLineDash([2,2]);c.strokeStyle=css("--muted");c.lineWidth=1;c.stroke();c.setLineDash([])}
+    hit.push({x,y,r:rad+3,loc:l});
+    if(sel||w>620){c.font="600 11px Inter,system-ui,sans-serif";c.fillStyle=css("--fg");c.textAlign="center";
+      const t=l.location_name.length>20?l.location_name.slice(0,19)+"…":l.location_name;
+      c.lineWidth=3;c.strokeStyle=css("--map");c.lineJoin="round";c.strokeText(t,x,y-rad-5);c.fillText(t,x,y-rad-5)}});
+  // scale bar 500 m
+  const m=500/P.mpp;c.strokeStyle=css("--fg");c.lineWidth=2;c.beginPath();c.moveTo(14,h-16);c.lineTo(14+m,h-16);c.moveTo(14,h-20);c.lineTo(14,h-12);c.moveTo(14+m,h-20);c.lineTo(14+m,h-12);c.stroke();
+  c.font="11px Inter,system-ui,sans-serif";c.fillStyle=css("--muted");c.textAlign="left";c.fillText("500 m",14,h-24);
+}
+function pick(e){const r=$("map").getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  return hit.slice().reverse().find(p=>(p.x-x)**2+(p.y-y)**2<=p.r*p.r)}
+function onMove(e){const h=pick(e),t=$("tip"),cv=$("map");
+  if(!h){t.style.display="none";cv.style.cursor="default";return}
+  cv.style.cursor="pointer";const l=h.loc;
+  t.innerHTML=`<b>${l.location_name}</b><br>${l.fn?l.fmean.toFixed(1)+" dB mean · "+pct(l.fex)+" above limit":"No readings in filter"}`;
+  t.style.display="block";const r=cv.getBoundingClientRect();
+  t.style.left=Math.min(e.clientX-r.left+12,r.width-230)+"px";t.style.top=(e.clientY-r.top+12)+"px"}
+
+/* ---- charts ---- */
+function hourly(rows){
+  const W=520,H=210,m={l:36,r:10,t:10,b:28},iw=W-m.l-m.r,ih=H-m.t-m.b;
+  const agg=Array.from({length:24},()=>[0,0]);rows.forEach(r=>{agg[r.hour][0]+=r.decibel_db;agg[r.hour][1]++});
+  const pts=agg.map((a,h)=>a[1]>=3?{h,v:a[0]/a[1]}:null);
+  const x=h=>m.l+h/23*iw,y=v=>m.t+(1-(v-30)/(100-30))*ih;
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Mean noise level by hour">`;
+  s+=`<rect x="${x(0)}" y="${m.t}" width="${x(6)-x(0)}" height="${ih}" fill="var(--accent-soft)"/><rect x="${x(22)}" y="${m.t}" width="${x(23)-x(22)}" height="${ih}" fill="var(--accent-soft)"/>`;
+  for(const v of [40,55,70,85,100]){s+=`<line class="ax" x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`}
+  for(const h of [0,6,12,18,23])s+=`<text x="${x(h)}" y="${H-8}" text-anchor="${h===23?"end":"middle"}">${String(h).padStart(2,"0")}:00</text>`;
+  const seg=[];let cur=[];pts.forEach(p=>{if(p)cur.push(p);else if(cur.length){seg.push(cur);cur=[]}});if(cur.length)seg.push(cur);
+  seg.forEach(g=>{s+=`<path class="ln" d="${g.map((p,i)=>(i?"L":"M")+x(p.h).toFixed(1)+" "+y(p.v).toFixed(1)).join("")}"/>`});
+  pts.forEach(p=>{if(p)s+=`<circle cx="${x(p.h)}" cy="${y(p.v)}" r="3" fill="var(--accent)"><title>${String(p.h).padStart(2,"0")}:00 · ${p.v.toFixed(1)} dB</title></circle>`});
+  $("hourly").innerHTML=s+`<text x="${m.l}" y="${m.t+8}" style="font-size:10px">dB</text></svg>`;
+}
+function sources(rows){
+  const by={};rows.forEach(r=>{(by[r.noise_source]??={n:0,Safe:0,Moderate:0,High:0,Critical:0});by[r.noise_source].n++;by[r.noise_source][r.risk_level]++});
+  const ent=Object.entries(by).sort((a,b)=>b[1].n-a[1].n);
+  if(!ent.length){$("sources").innerHTML='<span class="small">No readings in the current filter.</span>';return}
+  $("sources").innerHTML=ent.map(([k,v])=>`<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;gap:8px;font-size:13px"><span>${SRC_NAME[k]||k}</span><span class="small num">${v.n} readings</span></div>
+   <div style="display:flex;height:12px;border-radius:3px;overflow:hidden;background:var(--line)">${RISK.map(r=>v[r]?`<div title="${r}: ${v[r]}" style="width:${v[r]/v.n*100}%;background:var(${RC[r]})"></div>`:"").join("")}</div></div>`).join("")
+   +`<div class="small">Bar colours follow the risk legend above the map.</div>`;
+}
+
+/* ---- checker ---- */
+function check(){
+  const z=$("cZone").value,db=parseFloat($("cDb").value),hr=parseInt($("cHr").value),out=$("cOut");
+  if(isNaN(db)||isNaN(hr)||hr<0||hr>23){out.innerHTML='<span class="small">Enter a level in dB and an hour from 0 to 23.</span>';return}
+  const night=hr>=22||hr<6,lim=D.cpcb[z][night?1:0],r=riskOf(db),d=db-lim;
+  const advice={Safe:"Comfortable. No action needed.",Moderate:"Noticeable. Long exposure can disturb sleep and concentration.",High:"Loud. Hearing protection advised for long exposure and sleep is likely disturbed.",Critical:"Harmful at sustained exposure. Flag this site for inspection and enforcement."}[r];
+  out.innerHTML=`<div><span class="pill" style="background:var(${RC[r]});${r==="Moderate"?"color:#1a1a1a":""}">${r}</span> <b class="num">${db.toFixed(1)} dB</b></div>
+  <div>${night?"Night":"Day"} limit for ${z.replace("_"," ").toLowerCase()} zones is <b class="num">${lim} dB</b>. This reading is <b class="num">${d>0?d.toFixed(1)+" dB over":Math.abs(d).toFixed(1)+" dB under"}</b> the limit.</div>
+  <div class="small">${advice}</div>`;
+}
+</script>

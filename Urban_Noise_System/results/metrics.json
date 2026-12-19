@@ -1,0 +1,208 @@
+{
+  "leakage_audit": {
+    "threshold_rule_on_dB_accuracy": 1.0,
+    "note": "risk_level is a deterministic function of decibel_db; ML with dB as input only relearns the rule."
+  },
+  "source_classifier": {
+    "features": [
+      "decibel_db",
+      "mfcc_1",
+      "mfcc_2",
+      "mfcc_3",
+      "mfcc_4",
+      "mfcc_5"
+    ],
+    "cv_accuracy": 0.967,
+    "cv_macro_f1": 0.9593573008028949,
+    "report": {
+      "Ambient_Calm": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 239.0
+      },
+      "Construction_Drilling": {
+        "precision": 0.9734513274336283,
+        "recall": 0.9649122807017544,
+        "f1-score": 0.9691629955947136,
+        "support": 114.0
+      },
+      "Crowd_Speech": {
+        "precision": 0.9954545454545455,
+        "recall": 0.9909502262443439,
+        "f1-score": 0.9931972789115646,
+        "support": 221.0
+      },
+      "Heavy_Machinery": {
+        "precision": 0.9067796610169492,
+        "recall": 0.8492063492063492,
+        "f1-score": 0.8770491803278688,
+        "support": 126.0
+      },
+      "Traffic_Horn": {
+        "precision": 0.9419354838709677,
+        "recall": 0.9733333333333334,
+        "f1-score": 0.9573770491803278,
+        "support": 300.0
+      },
+      "accuracy": 0.967,
+      "macro avg": {
+        "precision": 0.9635242035552182,
+        "recall": 0.9556804378971562,
+        "f1-score": 0.9593573008028949,
+        "support": 1000.0
+      },
+      "weighted avg": {
+        "precision": 0.9668037883223142,
+        "recall": 0.967,
+        "f1-score": 0.9667024916126631,
+        "support": 1000.0
+      }
+    }
+  },
+  "risk_without_dB": {
+    "features": [
+      "mfcc_1",
+      "mfcc_2",
+      "mfcc_3",
+      "mfcc_4",
+      "mfcc_5",
+      "hour",
+      "is_night",
+      "zone_type"
+    ],
+    "direct_classifier": {
+      "cv_accuracy": 0.718,
+      "macro_f1": 0.7075752655723722,
+      "within_one_level": 0.998,
+      "leave_locations_out_accuracy": 0.716
+    },
+    "dB_regression_then_rule": {
+      "dB_MAE": 4.562043460030582,
+      "dB_R2": 0.8682147148969318,
+      "risk_accuracy": 0.703,
+      "macro_f1": 0.6913039484625626,
+      "within_one_level": 0.997
+    },
+    "report": {
+      "Critical": {
+        "precision": 0.7815533980582524,
+        "recall": 0.6680497925311203,
+        "f1-score": 0.7203579418344519,
+        "support": 241.0
+      },
+      "High": {
+        "precision": 0.6528117359413202,
+        "recall": 0.7315068493150685,
+        "f1-score": 0.689922480620155,
+        "support": 365.0
+      },
+      "Moderate": {
+        "precision": 0.5578231292517006,
+        "recall": 0.4659090909090909,
+        "f1-score": 0.5077399380804953,
+        "support": 176.0
+      },
+      "Safe": {
+        "precision": 0.8739495798319328,
+        "recall": 0.9541284403669725,
+        "f1-score": 0.9122807017543859,
+        "support": 218.0
+      },
+      "accuracy": 0.718,
+      "macro avg": {
+        "precision": 0.7165344607708015,
+        "recall": 0.704898543280563,
+        "f1-score": 0.7075752655723722,
+        "support": 1000.0
+      },
+      "weighted avg": {
+        "precision": 0.7153285317022815,
+        "recall": 0.718,
+        "f1-score": 0.7136673914930828,
+        "support": 1000.0
+      }
+    }
+  },
+  "hotspots": {
+    "method": "DBSCAN, eps=300 m, min_samples=8 on High/Critical readings",
+    "count": 8,
+    "top": [
+      {
+        "id": 0,
+        "lat": 22.041252142857143,
+        "lon": 88.09551464285713,
+        "n": 84,
+        "mean_db": 86.7,
+        "critical_share": 0.595,
+        "top_source": "Heavy_Machinery",
+        "place": "Ranichak Flyover Construction"
+      },
+      {
+        "id": 2,
+        "lat": 22.028549487179486,
+        "lon": 88.06145435897436,
+        "n": 78,
+        "mean_db": 85.6,
+        "critical_share": 0.603,
+        "top_source": "Heavy_Machinery",
+        "place": "Haldia Dock Complex Gate"
+      },
+      {
+        "id": 4,
+        "lat": 22.04681142857143,
+        "lon": 88.10863675324677,
+        "n": 77,
+        "mean_db": 85.6,
+        "critical_share": 0.532,
+        "top_source": "Heavy_Machinery",
+        "place": "Haldia Petrochemicals Sector"
+      },
+      {
+        "id": 1,
+        "lat": 22.0357903030303,
+        "lon": 88.07862606060607,
+        "n": 66,
+        "mean_db": 81.2,
+        "critical_share": 0.303,
+        "top_source": "Traffic_Horn",
+        "place": "Chiranjibpur Market Area"
+      },
+      {
+        "id": 5,
+        "lat": 22.067256779661015,
+        "lon": 88.11885694915256,
+        "n": 59,
+        "mean_db": 81.0,
+        "critical_share": 0.305,
+        "top_source": "Traffic_Horn",
+        "place": "Durgachak Crossing"
+      }
+    ]
+  },
+  "compliance": {
+    "overall_exceed_rate": 0.8,
+    "night_exceed_rate": 0.853448275862069,
+    "day_exceed_rate": 0.7714723926380368,
+    "by_zone": {
+      "Commercial": 0.863,
+      "Industrial": 0.911,
+      "Residential": 0.51,
+      "Silence_Zone": 0.712
+    },
+    "worst_locations": [
+      {
+        "location_name": "Haldia Dock Complex Gate",
+        "exceed_rate": 0.94
+      },
+      {
+        "location_name": "Ranichak Flyover Construction",
+        "exceed_rate": 0.9
+      },
+      {
+        "location_name": "Haldia Petrochemicals Sector",
+        "exceed_rate": 0.893
+      }
+    ]
+  }
+}
