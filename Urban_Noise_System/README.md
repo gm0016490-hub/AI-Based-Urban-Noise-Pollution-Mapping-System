@@ -54,16 +54,14 @@ python backend/app.py
 
 Open **http://127.0.0.1:5000**. Microphone and GPS permissions are supported on localhost; public deployment requires HTTPS.
 
-## Development administrator
+## Administrator bootstrap
 
-- Email: `admin@noise.local`
-- Password: `Admin@12345`
-
-This is a development-only account. Set environment variables before first database creation:
+Set environment variables before first database creation to create an administrator explicitly:
 
 ```powershell
 $env:NOISE_ADMIN_PASSWORD = "Use-A-Strong-Unique-Password"
 $env:NOISE_SECRET_KEY = "Use-A-Long-Random-Secret"
+$env:NOISE_ADMIN_EMAIL = "admin@example.com"
 python backend/app.py
 ```
 

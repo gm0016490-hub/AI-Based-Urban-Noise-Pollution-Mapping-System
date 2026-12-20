@@ -1,1 +1,73 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smartphone monitoring</title><link rel="stylesheet" href="/static/style.css"></head><body><nav class="nav"><a class="brand" href="/dashboard">◉ NoiseWatch AI</a><div class="navlinks"><a href="/map">Map</a><a href="/analytics">Analytics</a><a href="/logout">Logout</a></div></nav><main class="wrap"><div class="card"><h1>Smartphone noise monitoring</h1><p class="muted">Capture five seconds of microphone audio and GPS. The backend extracts MFCC features and runs the supplied ML models.</p><label>Environmental zone</label><select id="zone"><option>Residential</option><option>Commercial</option><option>Industrial</option><option>Silence_Zone</option></select><p><button class="btn" id="start">Record 5 seconds and predict</button></p><div class="grid"><div class="card"><small>Microphone</small><div class="stat" id="mic">Idle</div></div><div class="card"><small>GPS</small><div id="gps">Waiting for location permission…</div></div></div><p id="status" class="muted">Allow microphone and location access. Use HTTPS or localhost.</p><div class="card" id="result" style="display:none"></div><p><small>Important: estimated dB is a model output, not calibrated dB(A). Audio is processed in memory and is not saved. Model predictions and CPCB comparisons are indicative research outputs only.</small></p></div></main><script>let position=null;navigator.geolocation.getCurrentPosition(p=>{position={latitude:p.coords.latitude,longitude:p.coords.longitude};gps.textContent=position.latitude.toFixed(5)+', '+position.longitude.toFixed(5)},e=>gps.textContent='Location unavailable: '+e.message,{enableHighAccuracy:true,timeout:15000});const delay=t=>new Promise(r=>setTimeout(r,t));start.onclick=async()=>{start.disabled=true;result.style.display='none';let stream,ctx;try{if(!navigator.mediaDevices?.getUserMedia)throw Error('Microphone requires HTTPS or localhost.');if(!position)throw Error('GPS not ready. Enable location and retry.');mic.textContent='Recording';status.textContent='Recording audio for five seconds…';stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});ctx=new (window.AudioContext||window.webkitAudioContext)();let src=ctx.createMediaStreamSource(stream),proc=ctx.createScriptProcessor(4096,1,1),chunks=[];proc.onaudioprocess=e=>chunks.push(new Float32Array(e.inputBuffer.getChannelData(0)));src.connect(proc);let mute=ctx.createGain();mute.gain.value=0;proc.connect(mute);mute.connect(ctx.destination);await delay(5000);proc.disconnect();src.disconnect();stream.getTracks().forEach(t=>t.stop());let audio=new Float32Array(chunks.reduce((a,b)=>a+b.length,0)),off=0;chunks.forEach(c=>{audio.set(c,off);off+=c.length});let sampleRate=ctx.sampleRate;await ctx.close();const res=await fetch('/api/audio-predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({samples:Array.from(audio),sample_rate:sampleRate,zone_type:zone.value,latitude:position.latitude,longitude:position.longitude})});const d=await res.json();if(!res.ok)throw Error(d.error||'Prediction failed');result.style.display='block';result.innerHTML=`<h2>Saved ML prediction #${d.measurement_id}</h2><p><b>Risk category:</b> ${d.risk}</p><p><b>Estimated level:</b> ${d.predicted_db} dB (not calibrated)</p><p><b>Predicted source:</b> ${d.source}</p><p><b>Reference:</b> ${d.cpcb_limit} dB (${d.period}); estimate ${d.exceeds_limit?'exceeds':'does not exceed'} this reference.</p><p class="muted">${d.warning}</p>`;status.textContent='Prediction stored. Open map or analytics to review.';mic.textContent='Complete'}catch(e){status.textContent=e.message;mic.textContent='Error';if(stream)stream.getTracks().forEach(t=>t.stop());if(ctx)await ctx.close()}finally{start.disabled=false}};</script></body></html>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smartphone monitoring</title><link rel="stylesheet" href="/static/style.css"></head><body><nav class="nav"><a class="brand" href="/dashboard">◉ NoiseWatch AI</a><div class="navlinks"><a href="/map">Map</a><a href="/analytics">Analytics</a><a href="/logout">Logout</a></div></nav><main class="wrap"><div class="card"><h1>Smartphone noise monitoring</h1><p class="muted">Capture five seconds of microphone audio and GPS. The backend extracts MFCC features and runs the supplied ML models.</p><label>Environmental zone</label><select id="zone"><option>Residential</option><option>Commercial</option><option>Industrial</option><option>Silence_Zone</option></select><p><button class="btn" id="start">Record 5 seconds and predict</button></p><div class="grid"><div class="card"><small>Microphone</small><div class="stat" id="mic">Idle</div></div><div class="card"><small>GPS</small><div id="gps">Waiting for location permission…</div></div></div><p id="status" class="muted">Allow microphone and location access. Use HTTPS or localhost.</p><div class="card" id="result" style="display:none"></div><p><small>Important: estimated dB is a model output, not calibrated dB(A). Audio is processed in memory and is not saved. Model predictions and CPCB comparisons are indicative research outputs only.</small></p></div></main><script>
+let position=null;
+let recordingRequestId=null;
+navigator.geolocation.getCurrentPosition(p=>{
+  position={latitude:p.coords.latitude,longitude:p.coords.longitude};
+  gps.textContent=position.latitude.toFixed(5)+', '+position.longitude.toFixed(5);
+},e=>gps.textContent='Location unavailable: '+e.message,{enableHighAccuracy:true,timeout:15000});
+const delay=t=>new Promise(r=>setTimeout(r,t));
+start.onclick=async()=>{
+  start.disabled=true;
+  result.style.display='none';
+  let stream=null,ctx=null,src=null,proc=null,mute=null;
+  try{
+    if(!navigator.mediaDevices?.getUserMedia) throw Error('Microphone requires HTTPS or localhost.');
+    if(!position) throw Error('GPS not ready. Enable location and retry.');
+    recordingRequestId=(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(16).slice(2));
+    mic.textContent='Recording';
+    status.textContent='Requesting microphone access…';
+    stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false},video:false});
+    const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+    if(!AudioContextClass) throw Error('This browser does not support audio recording.');
+    ctx=new AudioContextClass();
+    if(ctx.state==='suspended') await ctx.resume();
+    src=ctx.createMediaStreamSource(stream);
+    proc=ctx.createScriptProcessor(4096,1,1);
+    const chunks=[];
+    proc.onaudioprocess=e=>chunks.push(new Float32Array(e.inputBuffer.getChannelData(0)));
+    src.connect(proc);
+    mute=ctx.createGain();
+    mute.gain.value=0;
+    proc.connect(mute);
+    mute.connect(ctx.destination);
+    status.textContent='Recording audio for five seconds…';
+    await delay(5000);
+    proc.disconnect();
+    src.disconnect();
+    if(mute) mute.disconnect();
+    stream.getTracks().forEach(t=>t.stop());
+    stream=null;
+    const total=chunks.reduce((sum,chunk)=>sum+chunk.length,0);
+    if(total<4000) throw Error('No usable microphone audio was captured.');
+    const audio=new Float32Array(total);
+    let offset=0;
+    for(const chunk of chunks){audio.set(chunk,offset);offset+=chunk.length}
+    let rms=0;
+    for(let i=0;i<audio.length;i++) rms+=audio[i]*audio[i];
+    rms=Math.sqrt(rms/audio.length);
+    if(rms<0.0001) throw Error('The microphone appears silent. Check its input level and retry.');
+    const sampleRate=ctx.sampleRate;
+    await ctx.close();
+    ctx=null;
+    status.textContent='Analyzing the recording…';
+    const res=await fetch('/api/audio-predict',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':'{{ csrf_token }}'},body:JSON.stringify({samples:Array.from(audio),sample_rate:sampleRate,zone_type:zone.value,latitude:position.latitude,longitude:position.longitude,request_id:recordingRequestId})});
+    const d=await res.json();
+    if(!res.ok) throw Error(d.error||'Prediction failed');
+    result.style.display='block';
+    result.innerHTML=`<h2>${d.duplicate?'Existing prediction':'Saved ML prediction'} #${d.measurement_id}</h2><p><b>Risk category:</b> ${d.risk}</p><p><b>Estimated level:</b> ${d.predicted_db} dB (not calibrated)</p><p><b>Predicted source:</b> ${d.source}</p><p><b>Reference:</b> ${d.cpcb_limit} dB (${d.period}); estimate ${d.exceeds_limit?'exceeds':'does not exceed'} this reference.</p><p class="muted">${d.warning}</p>`;
+    status.textContent=d.duplicate?'Duplicate submission prevented. The existing measurement is unchanged.':'Prediction stored. Open map or analytics to review.';
+    mic.textContent='Complete';
+  }catch(e){
+    status.textContent=e.message;
+    mic.textContent='Error';
+  }finally{
+    if(proc) try{proc.disconnect()}catch(_){}
+    if(src) try{src.disconnect()}catch(_){}
+    if(mute) try{mute.disconnect()}catch(_){}
+    if(stream) stream.getTracks().forEach(t=>t.stop());
+    if(ctx && ctx.state!=='closed') ctx.close().catch(()=>{});
+    start.disabled=false;
+  }
+};
+</script>
+</body></html>

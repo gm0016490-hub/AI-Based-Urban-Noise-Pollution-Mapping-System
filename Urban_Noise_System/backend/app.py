@@ -1,5 +1,5 @@
-import os, sqlite3, math, json, io, csv
-from datetime import datetime, timezone
+import os, sqlite3, math, json, io, csv, secrets, hashlib
+from datetime import datetime, timezone, timedelta
 from functools import wraps
 from pathlib import Path
 from flask import Flask, request, jsonify, session, redirect, url_for, render_template, send_from_directory, flash
@@ -42,7 +42,7 @@ def extract_mfcc_from_samples(samples, sample_rate, count=5):
     power = (np.abs(np.fft.rfft(frames, n=nfft)) ** 2) / nfft
     def hz_to_mel(h): return 2595.0 * np.log10(1.0 + h / 700.0)
     def mel_to_hz(m): return 700.0 * (10.0 ** (m / 2595.0) - 1.0)
-    mel_pts = np.linspace(hz_to_mel(0), hz_to_mel(8000), 27)
+    mel_pts = np.linspace(hz_to_mel(0), hz_to_mel(8000), 28)
     bins = np.floor((nfft+1) * mel_to_hz(mel_pts) / target_rate).astype(int)
     fb = np.zeros((26, nfft//2+1), dtype=np.float32)
     for m in range(1, 27):
@@ -65,14 +65,42 @@ def load_models():
         "source": joblib.load(MODELS / required[2])
     }
 app = Flask(__name__, template_folder="templates", static_folder="static")
-app.config["SECRET_KEY"] = os.environ.get("NOISE_SECRET_KEY", "change-this-development-secret")
+app.config["SECRET_KEY"] = os.environ.get("NOISE_SECRET_KEY") or secrets.token_hex(32)
 app.config["SESSION_COOKIE_HTTPONLY"] = True
 app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
+app.config["SESSION_COOKIE_SECURE"] = os.environ.get("NOISE_COOKIE_SECURE", "").lower() in ("1", "true", "yes")
+
+def csrf_token():
+    token = session.get("csrf_token")
+    if not token:
+        token = secrets.token_urlsafe(32)
+        session["csrf_token"] = token
+    return token
+
+@app.context_processor
+def inject_csrf():
+    return {"csrf_token": csrf_token()}
+
+@app.before_request
+def enforce_csrf():
+    if request.method not in ("GET", "HEAD", "OPTIONS"):
+        supplied = request.headers.get("X-CSRF-Token") or request.form.get("csrf_token")
+        if not supplied or not secrets.compare_digest(supplied, csrf_token()):
+            if request.is_json:
+                return jsonify({"error": "Invalid or missing CSRF token."}), 403
+            return ("Invalid or missing CSRF token.", 403)
 
 def db():
     con = sqlite3.connect(DB_PATH)
     con.row_factory = sqlite3.Row
     return con
+
+def audit(action, target_type=None, target_id=None, details=None):
+    with db() as con:
+        con.execute("""INSERT INTO audit_log(actor_user_id,action,target_type,target_id,details,created_at)
+            VALUES(?,?,?,?,?,?)""",
+            (session.get("user_id"), action, target_type, target_id, details,
+             datetime.now(timezone.utc).isoformat()))
 
 def init_db():
     DB_PATH.parent.mkdir(exist_ok=True)
@@ -97,13 +125,30 @@ def init_db():
           model_name TEXT NOT NULL, created_at TEXT NOT NULL,
           FOREIGN KEY(measurement_id) REFERENCES measurements(id)
         );
+        CREATE TABLE IF NOT EXISTS password_reset_tokens(
+          id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER NOT NULL,
+          token_hash TEXT NOT NULL, expires_at TEXT NOT NULL, used_at TEXT,
+          FOREIGN KEY(user_id) REFERENCES users(id)
+        );
+        CREATE TABLE IF NOT EXISTS audit_log(
+          id INTEGER PRIMARY KEY AUTOINCREMENT, actor_user_id INTEGER,
+          action TEXT NOT NULL, target_type TEXT, target_id INTEGER,
+          details TEXT, created_at TEXT NOT NULL
+        );
         """)
-        # Development convenience: create an admin only when none exists.
+        columns = {row["name"] for row in con.execute("PRAGMA table_info(measurements)").fetchall()}
+        if "request_id" not in columns:
+            con.execute("ALTER TABLE measurements ADD COLUMN request_id TEXT")
+        con.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_measurements_request_user ON measurements(user_id, request_id)")
+        # Create an administrator only from explicitly supplied bootstrap credentials.
         if not con.execute("SELECT id FROM users WHERE role='admin'").fetchone():
-            con.execute("INSERT INTO users(name,email,password_hash,role,created_at) VALUES(?,?,?,?,?)",
-                        ("Administrator", "admin@noise.local",
-                         generate_password_hash(os.environ.get("NOISE_ADMIN_PASSWORD", "Admin@12345")),
-                         "admin", datetime.now(timezone.utc).isoformat()))
+            bootstrap_email = os.environ.get("NOISE_ADMIN_EMAIL", "").strip().lower()
+            bootstrap_password = os.environ.get("NOISE_ADMIN_PASSWORD", "")
+            if bootstrap_email and "@" in bootstrap_email and len(bootstrap_password) >= 12:
+                con.execute("INSERT INTO users(name,email,password_hash,role,created_at) VALUES(?,?,?,?,?)",
+                            ("Administrator", bootstrap_email,
+                             generate_password_hash(bootstrap_password),
+                             "admin", datetime.now(timezone.utc).isoformat()))
 
 def category(db_value):
     if db_value is None: return "Uncalibrated"
@@ -154,7 +199,9 @@ def login():
         email, password = request.form.get("email","").lower().strip(), request.form.get("password","")
         with db() as con: user = con.execute("SELECT * FROM users WHERE email=?",(email,)).fetchone()
         if user and check_password_hash(user["password_hash"],password):
-            session.clear(); session["user_id"]=user["id"]; session["name"]=user["name"]; session["role"]=user["role"]
+            session.clear()
+            csrf_token()
+            session["user_id"]=user["id"]; session["name"]=user["name"]; session["role"]=user["role"]
             return redirect(url_for("dashboard"))
         flash("Incorrect email or password.")
     return render_template("auth.html", mode="login")
@@ -163,6 +210,53 @@ def login():
 def logout():
     session.clear()
     return redirect(url_for("home"))
+
+@app.route("/forgot-password", methods=["GET","POST"])
+def forgot_password():
+    if request.method == "POST":
+        email = request.form.get("email","").strip().lower()
+        with db() as con:
+            user = con.execute("SELECT id,email FROM users WHERE email=?", (email,)).fetchone()
+        if user:
+            raw_token = secrets.token_urlsafe(32)
+            token_hash = hashlib.sha256(raw_token.encode()).hexdigest()
+            expires = (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat()
+            with db() as con:
+                con.execute("UPDATE password_reset_tokens SET used_at=? WHERE user_id=? AND used_at IS NULL",
+                            (datetime.now(timezone.utc).isoformat(), user["id"]))
+                con.execute("INSERT INTO password_reset_tokens(user_id,token_hash,expires_at) VALUES(?,?,?)",
+                            (user["id"],token_hash,expires))
+            flash("If that account exists, password reset instructions have been prepared.")
+            if os.environ.get("NOISE_RESET_LINKS", "").lower() in ("1","true","yes"):
+                flash(url_for("reset_password", token=raw_token, _external=True))
+        else:
+            flash("If that account exists, password reset instructions have been prepared.")
+    return render_template("auth.html", mode="forgot")
+
+@app.route("/reset-password/<token>", methods=["GET","POST"])
+def reset_password(token):
+    token_hash = hashlib.sha256(token.encode()).hexdigest()
+    with db() as con:
+        record = con.execute("""SELECT r.id,r.user_id,r.expires_at,r.used_at
+            FROM password_reset_tokens r WHERE r.token_hash=?""",(token_hash,)).fetchone()
+    valid = bool(record and record["used_at"] is None and
+                 datetime.fromisoformat(record["expires_at"]) > datetime.now(timezone.utc))
+    if not valid:
+        flash("This password reset link is invalid or has expired.")
+        return redirect(url_for("login"))
+    if request.method == "POST":
+        password = request.form.get("password","")
+        if len(password) < 8:
+            flash("Password must be at least 8 characters.")
+        else:
+            with db() as con:
+                con.execute("UPDATE users SET password_hash=? WHERE id=?",
+                            (generate_password_hash(password), record["user_id"]))
+                con.execute("UPDATE password_reset_tokens SET used_at=? WHERE id=?",
+                            (datetime.now(timezone.utc).isoformat(), record["id"]))
+            flash("Password updated. Please log in.")
+            return redirect(url_for("login"))
+    return render_template("auth.html", mode="reset")
 
 @app.route("/dashboard")
 @login_required
@@ -197,6 +291,7 @@ def measurements():
                 (session["user_id"],datetime.now(timezone.utc).isoformat(),lat,lon,dbv,
                  "dB(A)" if calibrated else "relative microphone level",cat,source,int(calibrated),audio_level))
                 mid = cur.lastrowid
+            audit("create_manual_measurement","measurement",mid,"Uncalibrated sensor observation")
             return jsonify({"ok":True,"id":mid,"category":cat,
                             "message":"Calibrated dB(A) saved." if calibrated else
                             "Uncalibrated microphone level saved; it is not a dB reading."}),201
@@ -217,7 +312,7 @@ def summary():
         args = () if session.get("role") == "admin" else (session["user_id"],)
         row = con.execute("SELECT COUNT(*) n, AVG(CASE WHEN calibrated=1 THEN decibel_db END) avg_db, MAX(CASE WHEN calibrated=1 THEN decibel_db END) max_db, COUNT(DISTINCT printf('%.3f,%.3f',latitude,longitude)) locations FROM measurements" + scope, args).fetchone()
         cats = con.execute("SELECT noise_category,COUNT(*) n FROM measurements" + scope + " GROUP BY noise_category", args).fetchall()
-        recent = con.execute("SELECT timestamp,decibel_db,noise_category,latitude,longitude,calibrated,source FROM measurements" + scope + " ORDER BY id DESC LIMIT 100", args).fetchall()
+        recent = con.execute("SELECT id,timestamp,decibel_db,noise_category,latitude,longitude,calibrated,source FROM measurements" + scope + " ORDER BY id DESC LIMIT 100", args).fetchall()
     return jsonify({"count":row["n"],"avg_db":row["avg_db"],"max_db":row["max_db"],
                     "locations":row["locations"],"categories":[dict(x) for x in cats],"recent":[dict(x) for x in recent]})
 
@@ -321,6 +416,7 @@ def delete_measurement(measurement_id):
             else:
                 cur = None
     if cur is None or cur.rowcount == 0: return jsonify({"error":"Measurement not found or access denied."}),404
+    audit("delete_measurement","measurement",measurement_id)
     return jsonify({"ok":True})
 
 @app.route("/api/admin/user/<int:user_id>/role", methods=["POST"])
@@ -334,6 +430,7 @@ def update_user_role(user_id):
     with db() as con:
         cur=con.execute("UPDATE users SET role=? WHERE id=?",(role,user_id))
     if not cur.rowcount: return jsonify({"error":"User not found."}),404
+    audit("change_user_role","user",user_id,role)
     return jsonify({"ok":True})
 
 @app.route("/api/admin/measurement/<int:measurement_id>", methods=["DELETE"])
@@ -346,6 +443,7 @@ def admin_delete_measurement(measurement_id):
         con.execute("DELETE FROM predictions WHERE measurement_id=?",(measurement_id,))
         cur=con.execute("DELETE FROM measurements WHERE id=?",(measurement_id,))
     if not cur.rowcount: return jsonify({"error":"Measurement not found."}),404
+    audit("delete_measurement","measurement",measurement_id)
     return jsonify({"ok":True})
 
 @app.route("/admin")
@@ -364,9 +462,27 @@ def audio_predict():
     try:
         samples=payload.get('samples'); rate=int(payload.get('sample_rate',0)); zone=payload.get('zone_type','Residential')
         lat,lon=float(payload['latitude']),float(payload['longitude'])
+        request_id=payload.get('request_id')
+        if not isinstance(request_id,str) or not request_id.strip():
+            request_id=None
+        else:
+            request_id=request_id.strip()[:64]
         if not (-90<=lat<=90 and -180<=lon<=180): raise ValueError('Invalid GPS coordinates.')
         if zone not in CPCB: raise ValueError('Invalid zone type.')
         if not isinstance(samples,list) or len(samples)>500000 or len(samples)<4000: raise ValueError('Audio sample length is invalid.')
+        if request_id:
+            with db() as con:
+                existing=con.execute("""SELECT m.id,m.decibel_db,m.noise_category,p.predicted_category,p.predicted_db,p.model_name
+                    FROM measurements m LEFT JOIN predictions p ON p.measurement_id=m.id
+                    WHERE m.user_id=? AND m.request_id=? ORDER BY m.id DESC LIMIT 1""",(session['user_id'],request_id)).fetchone()
+            if existing:
+                limit=CPCB[zone][int(datetime.now().hour>=22 or datetime.now().hour<6)]
+                period='night' if datetime.now().hour>=22 or datetime.now().hour<6 else 'day'
+                predicted_db=float(existing['decibel_db']) if existing['decibel_db'] is not None else 0.0
+                return jsonify({'measurement_id':existing['id'],'predicted_db':round(predicted_db,1),
+                    'risk':existing['noise_category'],'source':'smartphone_mfcc_ml','cpcb_limit':limit,
+                    'period':period,'exceeds_limit':predicted_db>limit,'duplicate':True,
+                    'warning':'Model-estimated level from smartphone audio features; not calibrated dB(A). Reference-limit comparison is indicative only.'})
         features=extract_mfcc_from_samples(samples,rate)
         hour=datetime.now().hour; night=int(hour>=22 or hour<6)
         models=load_models()
@@ -376,11 +492,12 @@ def audio_predict():
         src_input=pd.DataFrame([{'decibel_db':predicted_db,**{k:row[k] for k in [f'mfcc_{i}' for i in range(1,6)]}}])
         source=str(models['source'].predict(src_input)[0]); limit=CPCB[zone][night]
         with db() as con:
-            cur=con.execute('''INSERT INTO measurements(user_id,timestamp,latitude,longitude,decibel_db,level_type,noise_category,source,calibrated,audio_level) VALUES(?,?,?,?,?,?,?,?,?,?)''',
-                (session['user_id'],datetime.now(timezone.utc).isoformat(),lat,lon,round(predicted_db,2),'ML-estimated dB (not calibrated)',risk,'smartphone_mfcc_ml',0,None))
+            cur=con.execute('''INSERT INTO measurements(user_id,timestamp,latitude,longitude,decibel_db,level_type,noise_category,source,calibrated,audio_level,request_id) VALUES(?,?,?,?,?,?,?,?,?,?,?)''',
+                (session['user_id'],datetime.now(timezone.utc).isoformat(),lat,lon,round(predicted_db,1),'ML-estimated dB (not calibrated)',risk,'smartphone_mfcc_ml',0,None,request_id))
             mid=cur.lastrowid
             con.execute('INSERT INTO predictions(measurement_id,predicted_category,predicted_db,model_name,created_at) VALUES(?,?,?,?,?)',
                 (mid,risk,round(predicted_db,2),'Random Forest + Gradient Boosting',datetime.now(timezone.utc).isoformat()))
+        audit("create_audio_measurement","measurement",mid,"ML-estimated")
         return jsonify({'measurement_id':mid,'predicted_db':round(predicted_db,1),'risk':risk,'source':source,'cpcb_limit':limit,
             'period':'night' if night else 'day','exceeds_limit':predicted_db>limit,
             'warning':'Model-estimated level from smartphone audio features; not calibrated dB(A). Reference-limit comparison is indicative only.'})
